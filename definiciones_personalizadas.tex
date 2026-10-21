@@ -1,0 +1,201 @@
+\usepackage[utf8]{inputenc}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage[spanish]{babel}
+\usepackage{enumerate}
+\usepackage{graphicx}
+\usepackage{subfig}
+\usepackage{hyperref}
+\usepackage{tasks}
+\usepackage{soul}
+\usepackage{mathrsfs}
+\usepackage{multicol}
+\usepackage{stackengine}
+\usepackage{bbm}
+\usepackage{xcolor}
+\usepackage{natbib}
+\usepackage{lipsum}
+\usepackage[nottoc]{tocbibind}
+\usepackage[autostyle=true]{csquotes} 
+\usepackage[breakable,many, listings, skins]{tcolorbox}
+\tcbuselibrary{theorems}
+\usepackage{cleveref}
+\usepackage[normalem]{ulem}
+
+
+\geometry{margin=0.6in}
+\setlength\parindent{0pt}
+\raggedbottom
+
+%\DeclareMathAlphabet{\mathbbold}{U}{bbold}{m}{n}
+%\newcommand*{\id}{\mathbbold{1}}
+\stackMath
+\newcommand\frightarrow{\scalebox{1}[.4]{$\rightarrow$}}
+\newcommand\darrow[1][]{\mathrel{\stackon[1pt]{\stackanchor[1pt]{\frightarrow}{\frightarrow}}{\scriptstyle#1}}}
+\renewcommand{\Re}{\operatorname{\mathbb{R}e}}
+\renewcommand{\Im}{\operatorname{\mathbb{I}m}}
+\DeclarePairedDelimiter\abs{\lvert}{\rvert}
+\newcommand{\vectorproj}[2][]{\textit{proj}_{\vect{#1}}\vect{#2}}
+\newcommand{\vect}{\mathbf}
+\newcommand\norm[1]{\left\lVert#1\right\rVert}
+\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\bigslant}[2]{{\raisebox{.2em}{$#1$}\left/\raisebox{-.2em}{$#2$}\right.}}
+
+\def\upint{\mathchoice%
+	{\mkern13mu\overline{\vphantom{\intop}\mkern7mu}\mkern-20mu}%
+	{\mkern7mu\overline{\vphantom{\intop}\mkern7mu}\mkern-14mu}%
+	{\mkern7mu\overline{\vphantom{\intop}\mkern7mu}\mkern-14mu}%
+	{\mkern7mu\overline{\vphantom{\intop}\mkern7mu}\mkern-14mu}%
+	\int}
+\def\lowint{\mkern3mu\underline{\vphantom{\intop}\mkern7mu}\mkern-10mu\int}
+
+\newcommand\restr[2]{{% we make the whole thing an ordinary symbol
+		\left.\kern-\nulldelimiterspace % automatically resize the bar with \right
+		#1 % the function
+		\vphantom{\big|} % pretend it's a little taller at normal size
+		\right|_{#2} % this is the delimiter
+}}
+
+\makeatletter
+\def\moverlay{\mathpalette\mov@rlay}
+\def\mov@rlay#1#2{\leavevmode\vtop{%
+		\baselineskip\z@skip \lineskiplimit-\maxdimen
+		\ialign{\hfil$\m@th#1##$\hfil\cr#2\crcr}}}
+\newcommand{\charfusion}[3][\mathord]{
+	#1{\ifx#1\mathop\vphantom{#2}\fi
+		\mathpalette\mov@rlay{#2\cr#3}
+	}
+	\ifx#1\mathop\expandafter\displaylimits\fi}
+\makeatother
+
+\newcommand{\cupdot}{\charfusion[\mathbin]{\cup}{\cdot}}
+\newcommand{\bigcupdot}{\charfusion[\mathop]{\bigcup}{\cdot}}
+
+\decimalpoint
+
+\pdfinfo{%
+	/Title    (Matemáticas para la Ciencia)
+	/Author   (Giancarlo Marte Peralta)
+	/Creator  (Giancarlo Marte Peralta)
+	/Producer (Giancarlo Marte Peralta)
+	/Subject  (Matemáticas para la Ciencias)
+	/Keywords (Matemáticas para la Ciencia)
+}
+
+% Define colors
+\definecolor{titlebg}{RGB}{230, 240, 255}
+\definecolor{titleframe}{RGB}{0, 51, 102}
+\definecolor{airforceblue}{rgb}{0.36, 0.54, 0.66}
+\definecolor{amethyst}{rgb}{0.6, 0.4, 0.8}
+\definecolor{byzantium}{rgb}{0.44, 0.16, 0.39}
+
+
+\crefname{problem}{\itshape\bfseries{Problema}}{Problemas}
+\crefname{equation}{\itshape\bfseries{Ec.}}{Ecs.}
+
+\newtcbtheorem
+%[number within=section]% init options
+{definition}% name
+{Definición}% title
+{%
+	colback=green!5,
+	colframe=green!35!black,
+	fonttitle=\bfseries,
+	%breakable ,
+	drop shadow ,
+}% options
+{def}% prefix
+
+\newtcbtheorem
+[number within=section]% init options
+{theorem}% name
+{Teorema}% title
+{%
+	colback=blue!5,
+	colframe=blue!35!black,
+	fonttitle=\bfseries,
+	%breakable ,
+	drop shadow ,
+	add to list={toc}{subsubsection}
+}% options
+{teo}% prefix
+
+
+\newtcbtheorem
+%[number within=section]% init options
+{lemma}% name
+{Lema}% title
+{%
+	colback=RoyalPurple!5,
+	colframe=RoyalPurple!35!black,
+	fonttitle=\bfseries,
+	%breakable ,
+	drop shadow ,
+}% options
+{lem}% prefix
+
+\newtcbtheorem
+%[number within=tcb@cnt@theorem]% init options
+{corollary}% name
+{Corolario}% title
+{%
+	colback=red!5,
+	colframe=red!35!black,
+	fonttitle=\bfseries,
+	%breakable ,
+	drop shadow ,
+}% options
+{cor}% prefix
+
+\newtcbtheorem
+[number within=section]% init options
+{question}% name
+{Pregunta}% title
+{%
+	colback=white,
+	breakable,
+	colframe=blue,
+	boxrule=1.5pt, 
+	enhanced, 
+	title style={left color=blue,right color=byzantium,middle color=amethyst},
+	arc=0mm, 
+	titlerule=1.5pt, 
+	fonttitle=\bfseries\sffamily,
+	add to list={toc}{subsubsection}
+}% options
+{ques}% prefix
+
+\newtcbtheorem
+[number within=section]% init options
+{suggestion}% name
+{Sugerencia}% title
+{%
+	colback=white,
+	breakable,
+	colframe=white,
+	boxrule=0pt, 
+	enhanced, 
+	title style={left color=blue,right color=white,middle color=blue},
+	arc=0mm, 
+	titlerule=0pt, 
+	fonttitle=\bfseries\sffamily,
+	add to list={toc}{subsubsection}
+}% options
+{sug}% prefix
+
+\newtheorem{remark}{Observación}[section]
+
+\newtcolorbox{highlight}{colback=green!5!white, colframe=green!75!black, center, hbox}
+
+\crefname{tcb@cnt@theorem}{\itshape\bfseries{Teorema}}{Teoemas}
+\crefname{tcb@cnt@definition}{\itshape\bfseries{Definición}}{Definiciones}
+\crefname{tcb@cnt@lemma}{\itshape\bfseries{Lema}}{Lemas}
+\crefname{tcb@cnt@corollary}{\itshape\bfseries{Corolario}}{Corolarios}
+\crefname{tcb@cnt@question}{\itshape\bfseries{Ejercicio}}{Ejercicios}
+\crefname{tcb@cnt@suggestion}{\itshape\bfseries{Sugerencia}}{Sugerencias}
+
+\renewcommand\qedsymbol{$\blacksquare$}
+
+\AddToHook{cmd/section/before}{\clearpage}
