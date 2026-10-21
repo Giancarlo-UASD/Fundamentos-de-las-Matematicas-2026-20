@@ -2,7 +2,7 @@
 *.log
 *.out
 *.toc
-*.gz
+*.synctex.gz
 *.bbl
 *.blg
 *.pdf
