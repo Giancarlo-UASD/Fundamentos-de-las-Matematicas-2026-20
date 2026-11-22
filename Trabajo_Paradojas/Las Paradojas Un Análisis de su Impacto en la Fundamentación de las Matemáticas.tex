@@ -1,31 +1,18 @@
-\documentclass[12pt]{article}
-\usepackage{graphicx} % Required for inserting images
-\usepackage[utf8]{inputenc}
-\usepackage{amsmath, amssymb}
-\usepackage{amsmath,amssymb,amsthm}
-\usepackage{mathtools}
-\usepackage[spanish]{babel}
-\usepackage{geometry}
-\usepackage[T1]{fontenc}
-\geometry{a4paper, margin=0.8in}
-\spanishdecimal{.}
-\renewcommand\qedsymbol{$\blacksquare$}
-\newtheorem{theorem}{Teorema}
-\newtheorem{definition}{Definición}
-\newtheorem{lema}{Lema}[section]
-\usepackage{enumerate}
-\usepackage{enumitem}
+\documentclass[a4paper,12pt, dvipsnames, titlepage]{article}
+%\documentclass[a4paper,10pt]{scrartcl}
 
-\title{\textbf{Las Paradojas: Un Análisis de su Impacto en la Fundamentación de las Matemáticas}}
+\input{definiciones_personalizadas}
 
-\author{Eliandra Isabel Marte Florentino}
-
-\date{\today}
+\pagestyle{plain}
+\pagenumbering{arabic}
 
 \begin{document}
-	\maketitle
+	\input{titulo_personalizado}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
 	
-	\newpage
+	\tableofcontents
+	
 	\section{Introducción}
 	
 	Una paradoja es una declaración que conduce a una contradicción lógica o a una situación que parece contradecir el sentido común. 
@@ -39,11 +26,7 @@
 	\bigskip
 	El presente trabajo busca analizar las crisis causada por	la paradojas y su impacto en la fundamentación de la matemática.
 	
-	\newpage
 	\section{Marco teórico}
-
-	
-		
 	
 		\subsection{Paradojas Lógicas}
 	
@@ -171,13 +154,10 @@
 		\subsection{La teoría de tipos de Russell}
 	
 		
-	\newpage
 	\section{Comparación y Análisis Crítico}
 	
-	\newpage
 	\section{Conclusión}
 	
-	\newpage
 	\section{Bibliografía}
 	\begin{enumerate}
 		\item https://quillbot.com/es/blog/figuras-literarias/paradoja/
