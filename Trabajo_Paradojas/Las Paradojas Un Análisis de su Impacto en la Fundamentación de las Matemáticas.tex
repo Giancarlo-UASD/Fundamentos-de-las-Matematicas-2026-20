@@ -1,0 +1,191 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage[T1]{fontenc}
+\geometry{a4paper, margin=0.8in}
+\spanishdecimal{.}
+\renewcommand\qedsymbol{$\blacksquare$}
+\newtheorem{theorem}{Teorema}
+\newtheorem{definition}{Definición}
+\newtheorem{lema}{Lema}[section]
+\usepackage{enumerate}
+\usepackage{enumitem}
+
+\title{\textbf{Las Paradojas: Un Análisis de su Impacto en la Fundamentación de las Matemáticas}}
+
+\author{Eliandra Isabel Marte Florentino}
+
+\date{\today}
+
+\begin{document}
+	\maketitle
+	
+	\newpage
+	\section{Introducción}
+	
+	Una paradoja es una declaración que conduce a una contradicción lógica o a una situación que parece contradecir el sentido común. 
+	
+	\bigskip
+	Las paradojas pueden ser lógicas o semánticas. Las paradojas lógicas tienen su origen en la lógica formal o en el razonamiento filosófico, estas ponen de manifiesto limitaciones o problemas propios de un sistema lógico. Mientras que las paradojas semánticas son aquellas que resaltan las contradicciones en el lenguaje y el significado. 
+	
+	\bigskip
+	Las paradojas tuvieron su mayor auge después de las geometrías no euclidianas, aunque la existencia estas asciende a la antigüedad (el Mentiroso, la de Zenón de Eléa en Aquiles y la tortuga). Las paradojas, tanto lógicas como semánticas, han jugado un papel crucial en el desarrollo de la fundamentación de las matemáticas.
+	
+	\bigskip
+	El presente trabajo busca analizar las crisis causada por	la paradojas y su impacto en la fundamentación de la matemática.
+	
+	\newpage
+	\section{Marco teórico}
+
+	
+		
+	
+		\subsection{Paradojas Lógicas}
+	
+		Como mencionamos en la introducción las paradojas lógicas ponen de manifiesto contradicciones en un sistema lógico. Veamos algunos ejemplos:
+		
+		\begin{enumerate}
+			\item \textbf{\textit{La paradoja de Cantor}} afirma que no existe un conjunto de todas las cardinalidades.
+			
+			\item \textbf{\textit{La paradoja de Russell}}
+			
+			Russell propuso considerar el conjunto $R=\{x|x\notin x\}$ de todos los conjuntos que no se contienen a sí mismos como elementos. La contradicción surge al preguntarse si $R\in R$
+			
+			
+			Una versión popular de esta paradoja es: el barbero de un pueblo rasura todas personas que no se rasuran por sí mismas. Pregunta: ¿el barbero se rasura él mismo?
+		\end{enumerate}
+		
+		\bigskip
+	
+		\subsection{Paradojas Semánticas}		
+	
+		Como mencionamos en la introducción las paradojas semánticas ponen de manifiesto contradicciones en el lenguaje y significado. Veamos algunos ejemplos:
+		
+		\begin{enumerate}
+			\item \textbf{\textit{La Paradoja de Berry}}
+			
+			Suponga que tenemos un conjunto 
+			$$T := \{n \mid n \text{ es natural y se puede describir en menos de } 15 \text{ palabras}\}$$
+			
+			Note que los elementos de $T$ son números que se puede describir en menos de 15 palabras y es finito. Entonces supongamos el siguiente numero natural: existe un número natural que no se puede describir en menos de quince palabras, note que ese numero pertenece a T, porque se describe en menos de 15 palabras, pero esto es una contradicción.	
+			
+			\item \textbf{\textit{La Paradoja de Pinocho}}
+			
+			Es una paradoja basada en el personaje Pinocho, sabemos que si pinocho miente entonces le crece la nariz. 
+			
+			La paradoja surge cuando Pinocho dice: Ahora me va a crecer la nariz.
+			
+			Porque si es mentira entonces le crece la nariz a pinocho, pero eso implica que la proposición era verdadera, pero si era verdadera, entonces no le crece, lo cual implica que era mentira.
+			
+		\end{enumerate}
+		
+		\newpage
+		\subsection{El principio del círculo viscoso}
+		El principio del círculo viscoso establece que ninguna función proposicional puede definirse antes de especificar exactamente aquellos objetos a los que se aplica la función: el dominio de la función. Por ejemplo, antes de definir incógnita es un número primo, primero es necesario definir la colección de objetos que podrían satisfacerlo.
+		
+		\bigskip
+		Segun Whitehead y Russell, un análisis de las paradojas que deben evitarse muestra que todas resultan de una especie de círculo vicioso. Los círculos viciosos en cuestión surgen de suponer que una colección de objetos puede contener miembros que solo pueden definirse mediante la colección en su conjunto. 
+			
+		\bigskip
+		El principio que nos permite evitar totalidades ilegítimas puede enunciarse de la siguiente manera: «Todo aquello que involucra a la totalidad de una colección no debe ser uno de los elementos de la colección»; o, a la inversa: «Si, siempre que cierta colección tuviera un total, sus miembros solo pudieran definirse en términos de ese total, entonces dicha colección no tiene total». Lo denominaremos el \textbf{principio del círculo vicioso}, porque nos permite evitar los círculos viciosos que implica la presunción de totalidades ilegítimas. 
+		
+		
+		\vspace{0.5cm}
+		\subsection{La teoría de conjuntos de Zermelo-Fraenkel (ZFC)}
+		
+		En 1904, Ernst Zermelo, matemático y lógico alemán, formuló el axioma de elección para probar que todo conjunto puede ser bien ordenado. Zermelo recibió muchas críticas por ello y célebres colegas como Borel,	Baire y Lebesgue se opusieron al axioma, ya que este establece la existencia de un cierto conjunto sin dar una definición explícita del mismo.
+		
+		En 1908, con el fin de proteger su demostración, Zermelo publicó la primera	axiomatización de la teoría de conjuntos, donde los axiomas que postuló eran principios consonantes con su prueba, entre los que se encontraba el axioma de elección. 
+		
+		Luego en 1930 Zermelo publicó una nueva axiomatización en la que se modificó la anterior y se incluyeron las sugerencias hechas por Fraenkel unos años antes. Este sistema es muy parecido al usado hoy en día y se conoce como Zermelo-Fraenkel (ZFC). Comenzamos ahora a enunciar los axiomas que lo componen:
+		
+		\begin{itemize}
+			\item \textbf{Axioma 1 (ZF1: axioma de extensionalidad).}
+			\textit{Dos conjuntos son iguales si y solo si tienen los mismos elementos.}
+			
+			\item \textbf{Axioma 2 (ZF2: axioma del conjunto vacío).}
+			\textit{Existe un conjunto que no tiene elementos. Lo denotaremos por $\varnothing$.}
+			
+			\item \textbf{Axioma 3 (ZF3: axioma de separación).}
+			
+			\textit{Dados un conjunto $C$ y una propiedad $P(t)$ que los elementos $t$ de $C$ pueden cumplir o no, existe el conjunto
+				\[
+				X=\{t\in C : P(t)\}.
+				\]}
+			
+			\item \textbf{Axioma 4 (ZF4: axioma de pares).}
+			\textit{Dados dos conjuntos $x,y$, existe el conjunto formado únicamente por $x$ e $y$, al que denotaremos por $\{x,y\}$.}
+			
+			\item \textbf{Axioma 5 (ZF5: axioma de la unión).}			
+			\textit{Dado un conjunto $x$, existe la unión}
+			\[
+			\bigcup x:=\{t:\exists\, y\in x \text{ tal que } t\in y\}.
+			\]
+			
+			\item \textbf{Axioma 6 (ZF6: axioma de las partes).}			
+			\textit{Dado un conjunto $x$, existe el conjunto
+				\[
+				\mathcal{P}(x):=\{y:y\subseteq x\}.
+				\]}
+			
+			\item \textbf{Axioma 7 (ZF7: axioma de reemplazamiento).}			
+			\textit{Si $x$ es un conjunto y $F(t)$ una función que permite asignar a cada elemento $t\in x$ un conjunto $F(t)$, entonces existe el conjunto
+				\[
+				\{F(t):t\in x\}.
+				\]}
+			
+			\item \textbf{Axioma 8 (ZF8: axioma del infinito).}			
+			\textit{Existe un conjunto $x$ tal que}
+			
+			\begin{itemize}
+				\item $\varnothing \in x$.
+				\item $\forall\, n:\; n\in x \Rightarrow s(n)\in x$.
+			\end{itemize}
+			
+			\item \textbf{Axioma 9 (ZF9: axioma de regularidad).}	\textit{Para cualquier conjunto no vacío $X$ existe $y\in X$ tal que}
+			$X\cap Y=\varnothing.$
+			
+			
+			\item \textbf{Axioma 10 (Axioma de elección (AC)).}
+			\textit{Toda familia de conjuntos no vacíos tiene una función de elección.}
+		\end{itemize}
+		
+		\bigskip
+		\textbf{Algunas ventajas y desventajas de la Teoría de conjuntos de Zermelo-Fraenkel (ZFC)}
+		
+		Como hemos comentado anteriormente, el axioma de elección fue formulado por Zermelo en 1904 cuando buscaba una prueba de que todo conjunto puede ser bien ordenado. Fue rechazado de manera tajante	por aquellos matemáticos que identificaban la existencia de un objeto matemático con su construcción mediante una regla, puesto que el AC postula la existencia de un conjunto sin dar definición alguna de este.
+		
+		Por otro lado, a partir de él se obtienen resultados como la paradoja de Banach-Tarski y la existencia de conjuntos no medibles Lebesgue. Actualmente es empleado en área como el álgebra, análisis, topología, teoría de la medida, ...
+		
+		
+		\subsection{La teoría NBG o teoría de clases}
+	
+	
+	
+		\vspace{0.5cm}
+		\subsection{La teoría de tipos de Russell}
+	
+		
+	\newpage
+	\section{Comparación y Análisis Crítico}
+	
+	\newpage
+	\section{Conclusión}
+	
+	\newpage
+	\section{Bibliografía}
+	\begin{enumerate}
+		\item https://quillbot.com/es/blog/figuras-literarias/paradoja/
+		
+		\item https://www.scribbr.com/rhetoric/paradox/
+		
+		\item El sistema de axiomas de ZFC de González López
+	\end{enumerate}
+
+	
+\end{document}
