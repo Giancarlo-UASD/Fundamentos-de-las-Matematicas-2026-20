@@ -1,0 +1,86 @@
+\begin{frame}{Axiomas de la Teoría de Grupos}
+	\begin{block}{Definición de Grupo}
+		Un \textbf{grupo} es un par ordenado $(G, \cdot)$ compuesto por un conjunto no vacío $G$ y una operación binaria $\cdot: G \times G \to G$ que satisface los siguientes postulados:
+	\end{block}
+	
+	\begin{alertblock}{Postulados de Grupo}
+		\begin{itemize}
+			\item[\textbf{($G_1$)}] \textbf{Clausura:} $\forall a, b \in G$, $a \cdot b \in G$.
+			\item[\textbf{($G_2$)}] \textbf{Asociatividad:} $\forall a, b, c \in G$, $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
+			\item[\textbf{($G_3$)}] \textbf{Elemento Neutro:} $\exists e \in G$ tal que $\forall a \in G$, $a \cdot e = e \cdot a = a$.
+			\item[\textbf{($G_4$)}] \textbf{Elemento Inverso:} $\forall a \in G$, $\exists a^{-1} \in G$ tal que $a \cdot a^{-1} = a^{-1} \cdot a = e$.
+		\end{itemize}
+	\end{alertblock}
+\end{frame}
+
+\begin{frame}{Consistencia del Sistema Axiomático de la Teoría de Grupos}
+	\begin{block}{Criterio de Consistencia}
+		Un sistema axiomático es \textbf{consistente} (o no contradictorio) si no se puede derivar en él una contradicción ($A \land \neg A$). Por el
+		\textbf{Criterio de Consistencia:} La existencia de al menos un modelo concreto para la teoría demuestra matemáticamente su consistencia.
+	\end{block}
+	
+	\begin{exampleblock}{Demostración de Consistencia de la Teoría de Grupos}
+		Consideremos la estructura $M = (\mathbb{Z}, +)$, donde $\mathbb{Z}$ es el conjunto de los números enteros y $+$ es la suma aritmética usual:
+		\begin{enumerate}
+			\item \textbf{Clausura:} La suma de dos enteros es un entero.
+			\item \textbf{Asociatividad:} $(a+b)+c = a+(b+c)$ para todo $a,b,c \in \mathbb{Z}$.
+			\item \textbf{Neutro:} $0 \in \mathbb{Z}$ satisface $a+0 = 0+a = a$.
+			\item \textbf{Inverso:} Para cada $a \in \mathbb{Z}$, $-a \in \mathbb{Z}$ satisface $a+(-a) = (-a)+a = 0$.
+		\end{enumerate}
+		Al ser $(\mathbb{Z}, +)$ un modelo válido, la Teoría de Grupos es \textbf{consistente}.
+	\end{exampleblock}
+\end{frame}
+
+\begin{frame}{Independencia de los Axiomas de la Teoría de Grupos}
+	\begin{block}{Criterio de Independencia}
+		Un axioma $A_k$ es \textbf{independiente} del resto de axiomas $\{A_1, \dots, A_{k-1}, A_{k+1}, \dots, A_n\}$ si existe una estructura/modelo que satisface todos los demás axiomas pero \textbf{hace falso} a $A_k$.
+	\end{block}
+	
+	\begin{exampleblock}{Prueba de Independencia para $G_1, G_2, G_3, G_4$}
+		\small
+		\begin{itemize}
+			\item \textbf{Independencia de $G_1$ (Clausura):} Tomar $G = \{1, 0, -1\}$ con la suma $+$. Cumple $\neg G_1, G_2, G_3, G_4$.
+			\item \textbf{Independencia de $G_2$ (Asociatividad):} Sea $G = \{0, 1, 2\}$ nuestro conjunto y la operación $a \cdot b = \abs{a-b}$. Es claro que esta cumple $G_1, \neg G_2, G_3, G_4$.
+			\item \textbf{Independencia de $G_3$ (Neutro):} Un semigrupo inverso que tenga más de un elemento idempotente.
+			\item \textbf{Independencia de $G_4$ (Inverso):} $(\mathbb{N}, +)$ números naturales con el $0$. Cumple $G_1, G_2, G_3$, pero ningún elemento positivo tiene inverso aditivo.
+		\end{itemize}
+	\end{exampleblock}
+\end{frame}
+
+\begin{frame}{Incompletitud I: Independencia de la Conmutatividad (Teoría de Grupos)}
+	\begin{block}{Definición de Incompletitud en un Sistema Formal}
+		Un sistema axiomático es \textbf{incompleto} si existe al menos una proposición $P$ formulable en su lenguaje tal que ni $P$ ni $\neg P$ son demostrables a partir de los axiomas.
+	\end{block}
+\end{frame}
+
+\begin{frame}{Incompletitud I: Independencia de la Conmutatividad (Teoría de Grupos)}
+	\begin{proof}[Primera Demostración: Independencia del Enunciado Conmutativo ($C$)]
+		Sea $C$ la proposición de conmutatividad: $\forall a, b \in G, a \cdot b = b \cdot a$.
+		\begin{enumerate}
+			\item El grupo $(\mathbb{Z}_2, +)$ es un modelo de los axiomas $G_1-G_4$ donde $C$ es \textbf{VERDADERO} (Grupo Abeliano). Por tanto, los axiomas no pueden demostrar $\neg C$.
+			\item El grupo simétrico $S_3$ (permutaciones de 3 elementos) es un modelo de $G_1-G_4$ donde $C$ es \textbf{FALSO} ($\sigma \tau \neq \tau \sigma$). Por tanto, los axiomas no pueden demostrar $C$.
+		\end{enumerate}
+		Al ser tanto $C$ como $\neg C$ independientes de los axiomas, la Teoría de Grupos es \textbf{incompleta}.
+	\end{proof}
+\end{frame}
+
+\begin{frame}{Incompletitud II: Criterio de Categoricidad y Modelos (Teoría de Grupos)}
+	\begin{block}{Categoricidad}
+		Un sistema axiomático es \textbf{categórico} si todos sus modelos son isomórficos entre sí.
+	\end{block}
+	
+	\begin{block}{Criterio de Completez por Categoricidad}
+		Un sistema axiomático en lógica de primer orden que posee modelos de cardinalidades distintas no puede ser categórico. Puesto que un sistema no categórico admite modelos estructuradamente no equivalentes que satisfacen proposiciones de primer orden distintas, el sistema resulta ser \textbf{incompleto}.
+	\end{block}
+\end{frame}
+
+\begin{frame}{Incompletitud II: Criterio de Categoricidad y Modelos (Teoría de Grupos)}
+	\begin{proof}[Segunda Demostración de Incompletitud]
+		\begin{enumerate}
+			\item La Teoría de Grupos posee el modelo trivial $G_{(1)} = (\{e\}, \cdot)$ de cardinalidad $1$.
+			\item Posee modelos finitos de cardinalidad $n$, como $(\mathbb{Z}_n, +)$.
+			\item Posee modelos infinitos numerables $(\mathbb{Z}, +)$ e infinitos no numerables $(\mathbb{R}, +)$.
+		\end{enumerate}
+		Dado que existen modelos de diferentes cardinalidades no isomórficos entre sí, la teoría \textbf{no es categórica} y, por lo tanto, es \textbf{incompleta}.
+	\end{proof}
+\end{frame}

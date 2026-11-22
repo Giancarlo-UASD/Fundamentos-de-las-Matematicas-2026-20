@@ -1,0 +1,91 @@
+\documentclass{beamer}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\usepackage{amsthm} % Paquete para definiciones
+\pgfplotsset{compat=1.18}
+\usepackage[spanish]{babel}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usetheme{Madrid}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\renewcommand\qedsymbol{$\blacksquare$}
+\newtheorem{definicion}{Definición}
+\newtheorem{criterio}{Criterio}
+\newtheorem{demostracion}{Demostración}
+
+
+\title{Aritmetización del Análisis y su papel en la fundamentación de las matemáticas}
+\author[E. Marte, G. Marte]{
+	Eliandra Isabel Marte Florentino \\ 
+	Giancarlo Marte Peralta\\ 
+}
+\date{\today}
+
+\begin{document}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	\frame{\titlepage}
+	\begin{frame}[allowframebreaks]{Contenido} 
+		\tableofcontents 
+	\end{frame}
+	
+	%==========================================================================
+	%Sección 1
+	%==========================================================================
+	
+	\section{Características de una buena definición matemática.}
+	
+	\input{1_0-Caracteristicas-de-una-buena-definicion-matematica.tex}
+	
+	
+	%==========================================================================
+	%Sección 2
+	%==========================================================================
+	
+	\section{El rigor matemático: La vuelta al rigor.}
+	
+	\input{2_0-El-rigor-matematico.tex}
+	
+	
+	%==========================================================================
+	%Sección 3
+	%==========================================================================
+	
+	\section{Evolución del concepto de función.}
+	
+	\input{3_0-Evolucion-concepto-de-funcion.tex}
+	
+	%==========================================================================
+	%Sección 4
+	%==========================================================================
+	
+	\section{La formalización del concepto de función continua. Aportes de Cauchy.}
+	
+	\input{4_0-Formalizacion-concepto-de-funcion-continua.tex}
+	
+	%==========================================================================
+	%Sección 5
+	%==========================================================================
+	
+	\section{El continuo real según Cantor y Weierstrass.}
+	
+	\input{5_0-Continuo-real-segun-cantor-y-weierstrass.tex}
+	
+	%==========================================================================
+	%Sección 6
+	%==========================================================================
+	
+	\section{El continuo real según Dedekind.}
+	
+	\input{6_0-Continuo-real-segun-dedekind.tex}
+	
+	%==========================================================================
+	%Sección 7
+	%==========================================================================
+	
+	\section{Consecuencias de la aritmetización del análisis en la fundamentación de las matemáticas.} 
+	
+	\input{7_0-Consecuencias-de-la-aritmetizacion-del-analisis.tex}
+	
+\end{document}

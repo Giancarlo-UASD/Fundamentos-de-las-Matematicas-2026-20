@@ -1,0 +1,70 @@
+\begin{frame}{Criterio de Independencia}
+	\begin{criterio}[Criterio de Independencia]
+		Si un sistema axiomático tiene como axiomas al conjunto $\mathcal{P}$ y $P$ es un enunciado de $\mathcal{P}$ tal que existe un modelo para el conjunto $\mathcal{P}'$, entonces $P$ es independiente del resto de axiomas.
+		
+		Donde \[
+		\mathcal{P}'=(\mathcal{P}-\{P\})\cup\{\neg P\}.
+		\]
+		
+	\end{criterio}
+	
+	
+\end{frame}
+
+\begin{frame}{Demostración del Criterio de Independencia}
+	\begin{demostracion}
+		Supongamos que $P$ no es independiente, de ahí que $P$ es deducible  ($P$ es un teorema) a partir del conjunto de axiomas $(\mathcal{P}-\{P\})$.
+		
+		Sea $\mathcal{P}'=(\mathcal{P}-\{P\})\cup\{\neg P\}$, por hipótesis tenemos que este sistema tiene un modelo.
+		
+		Note que el conjunto $\mathcal{P}-\{P\}$ puede o no tener modelos, de ahí que tenemos dos casos:
+		
+		\begin{enumerate}
+			\item Si $\mathcal{P}-\{P\}$ no tiene un modelo, entonces $(\mathcal{P}-\{P\})\cup\{\neg P\}$ tampoco tiene modelos. En consecuencia,  esto contradice que $\mathcal{P}'$ tenga un modelo.
+			
+		\end{enumerate}
+	\end{demostracion}
+\end{frame}
+
+\begin{frame}
+	\begin{proof}
+		\begin{enumerate}
+			\setcounter{enumi}{1}
+			\item Si $\mathcal{P}-\{P\}$ tiene un modelo.
+			
+			Como $P$ se deduce de $\mathcal{P}-\{P\}$, entonces el modelo $\mathcal{P}-\{P\}$ debe satisfacer a $P$.
+			
+			Note que sis existe un modelo de $\mathcal{P}'$, este debe de satisfacer simultáneamente a $\mathcal{P}-\{P\}$ y $\{\neg P\}$, pero estos satisfacen a $P$ Y $\neg P$ respectivamente, pero esto es una contradicción. En consecuencia,  esto contradice que $\mathcal{P}'$ tenga un modelo.
+		\end{enumerate}
+		
+		Luego de 1) y 2) tenemos que $(\mathcal{P}-\{P\})\cup\{\neg P\}$ no puede tener modelos. 
+		
+		Esto es una contradicción puesto que por hipótesis tenemos que $(\mathcal{P}-\{P\})\cup\{\neg P\}$ tiene un modelo. Por tanto $P$ es independiente del resto de los axiomas.
+		
+	\end{proof}
+\end{frame}
+
+\begin{frame}{Impacto del criterio.}
+	
+	Como hicimos ver en la sección anterior, la consistencia de los sistemas axiomáticos es fundamental; entonces nuestro criterio de independencia puede partir de la hipótesis adicional de que el conjunto de postulados $\mathcal{P}$ deba ser consistente. Con esto, podemos modificar la redacción del criterio como:
+	
+	\begin{criterio}
+		Si los sistemas axiomáticos cuyos axiomas son $\mathcal{P}$ y $(\mathcal{P}-\{P\})\cup\{\neg P\}$ donde $P$ un enunciado de $\mathcal{P}$ son consistentes, entonces el enunciado $P$ es independiente del conjunto de axiomas $\mathcal{P}$.
+	\end{criterio}
+\end{frame}
+
+
+\begin{frame}{Hechos interesantes}
+	Por lo que un sistema es independiente, si un axioma de la teoría no puede ser deducida del resto de axiomas. Por ejemplo, los trabajos de Bolyai, Lobachesvski, Riemann y Gauss, respecto al V axioma de Euclides y que dieron origen a las Geometrías no euclidianas, han demostrado precisamente, que el V axioma, no se puede deducir de los restantes, de esta manera el V postulado es independiente.
+\end{frame}
+
+\begin{frame}
+	En realidad, no damos a la independencia la misma importancia que a la consistencia. La consistencia se desea siempre; en cambio, hay casos en los que no se desea independencia.
+	
+	Hablando en general, desde luego, es preferible que todos los axiomas sean independientes; pero si algún axioma resulta no ser independiente, ello no invalida el sistema.
+	
+	\bigskip
+	De hecho, algunos sistemas axiomáticos muy conocidos e importantes contenían, al ser publicados por vez primera, axiomas que no eran independientes. 
+	
+	Ejemplo de ello es la formulación original del conjunto de axiomas para la geometría dado por Hilbert en 1899. Este conjunto de axiomas contenía dos de los que luego se descubrió que estaban implicados por los demás. Esto no invalidó en modo alguno el sistema; bastó con pasar esos axiomas a teoremas (dando sus demostraciones, naturalmente).
+\end{frame}

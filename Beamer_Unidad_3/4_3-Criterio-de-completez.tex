@@ -1,0 +1,75 @@
+	\begin{frame}{Criterio de Completez}
+	\begin{block}{Proposición (Criterio de Completez)}
+		Si un conjunto de postulados es \textbf{categórico}, entonces es 
+		\textbf{completo}.
+	\end{block}
+	
+	\begin{exampleblock}{Estrategia de la demostración}
+		Se prueba el contrarrecíproco: si $P$ es incompleto, entonces 
+		$P$ no es categórico.
+	\end{exampleblock}
+	
+	\begin{alertblock}{Uso práctico}
+		\begin{itemize}
+			\item Para probar \textbf{incompletez}: basta exhibir dos modelos 
+			no isomorfos de $P$.
+			\item Para probar \textbf{completez}: se muestra que todo modelo de $P$ 
+			es isomorfo a un modelo dado.
+		\end{itemize}
+	\end{alertblock}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Demostración del Criterio de Completez}
+	\begin{block}{Demostración (por contrarrecíproco)}
+		Supongamos que $P$ es \textbf{incompleto}. Entonces existe un enunciado 
+		$\sigma$ tal que ni $\sigma$ ni $\neg\sigma$ son deducibles de $P$.
+	\end{block}
+	
+	\begin{enumerate}
+		\item Así, $\sigma$ y $\neg\sigma$ son \textbf{independientes} de $P$.
+		\item Por tanto existen dos modelos $M_1$ y $M_2$ de $P$ tales que 
+		$M_1$ satisface $\sigma$ y $M_2$ satisface $\neg\sigma$.
+		\item Si $M_2$ satisface $\neg\sigma$, entonces $M_2$ no satisface $\sigma$, 
+		es decir, $\sigma$ es \textbf{falsa} en $M_2$.
+	\end{enumerate}
+	
+	\begin{alertblock}{Conclusión}
+		$\sigma$ es verdadera en $M_1$ y falsa en $M_2$. Como el isomorfismo 
+		conserva la verdad, $M_1$ y $M_2$ \textbf{no son isomorfos}. Luego $P$ no 
+		es categórico. \hfill $\blacksquare$
+	\end{alertblock}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Ejemplo: el sistema SA$_2$ es incompleto}
+	\begin{exampleblock}{Argumento}
+		El sistema SA$_2$ tiene dos modelos, $M_{2.V}$ y $M_{2.VI}$, con 
+		\textbf{nueve} y \textbf{dieciséis} elementos, respectivamente.
+	\end{exampleblock}
+	
+	\begin{block}{Conclusión}
+		No existe una biyección entre ellos, por lo que no son isomorfos. 
+		Por el criterio de completez, SA$_2$ no es categórico y, de hecho, 
+		es \textbf{incompleto}.
+	\end{block}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Completez vs. rango de aplicación}
+	\begin{block}{Ventaja de la abstracción}
+		Al probar un teorema en un sistema abstracto, en realidad se prueban 
+		muchos teoremas: uno por cada interpretación que satisface el sistema. 
+		A mayor variedad de modelos, mayor rango de aplicaciones.
+	\end{block}
+	
+	\begin{alertblock}{Compromiso}
+		Mientras más \textbf{completo} sea un sistema, menos modelos 
+		esencialmente distintos tendrá y \textbf{disminuirá} su rango de aplicación.
+	\end{alertblock}
+	
+	\begin{exampleblock}{¿Cuándo conviene la completez?}
+		Si se desea estudiar un sistema particular de manera intensiva, 
+		la completez es útil.
+	\end{exampleblock}
+\end{frame}

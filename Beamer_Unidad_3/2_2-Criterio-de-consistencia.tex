@@ -1,0 +1,85 @@
+\begin{frame}{Criterio de Consistencia}
+	\begin{criterio}[Criterio de Consistencia] 
+		Si existe un modelo para un sistema axiomático, entonces el sistema es consistente. 
+	\end{criterio}
+	
+	\bigskip
+	Antes de presentar la demostración del criterio de consistencia, recordaremos las leyes de no contradicción y del tercio excluido, y estableceremos algunas pautas preliminares.
+	
+\end{frame}
+
+\begin{frame}{Las leyes de no contradicción y ley del tercio excluido}
+	\begin{block}{Principio de no contradicción}
+		Un enunciado y su negación no pueden ser verdaderos al mismo tiempo:
+		$$
+		\neg(\sigma \wedge \neg\sigma).
+		$$
+		Está ligado a la \textbf{consistencia}: un conjunto de postulados 
+		consistente no permite deducir a la vez $\sigma$ y $\neg\sigma$.
+	\end{block}
+	
+	\begin{exampleblock}{Ley del tercero excluido}
+		Todo enunciado es verdadero o su negación lo es; no existe una tercera 
+		posibilidad:
+		$$
+		\sigma \vee \neg\sigma.
+		$$
+		Está ligada a la \textbf{completez}: que $P$ sea completo significa que, 
+		para todo enunciado $\sigma$, se puede demostrar $\sigma$ o $\neg\sigma$ 
+		a partir de $P$.
+	\end{exampleblock}
+\end{frame}
+
+\begin{frame}
+	Denotemos como $\Sigma$ a un sistema axiomático.
+	
+	En cuanto se tiene una interpretación de un sistema $\Sigma$, los enunciados del sistema se convierten en enunciados acerca del modelo resultante. Supongamos lo siguiente, que puede considerarse como unos principios básicos de lógica aplicada.
+	
+	\begin{enumerate}
+		\item[2.2.1.] Todos los enunciados implicados por un sistema axiomático $\Sigma$ resultan verdaderos para todos los modelos de $\Sigma$.
+		
+		\item[2.2.2.] La Ley de Contradicción vale para todos los enunciados acerca de un modelo de un sistema axiomático $\Sigma$, siempre que sean $\Sigma$-enunciados cuyos términos técnicos tengan las significaciones dadas en la interpretación. 
+		\item[2.2.3.] Si $\Sigma$ es un sistema axiomático e $I$ denota una interpretación de $\Sigma$, entonces el resultado de atribuir a los términos técnicos de un $\Sigma$-enunciado sus significaciones en $I$ se llamará un ``I-enunciado''.
+	\end{enumerate}
+	
+	Con esta terminología, 2.2.1 y 2.2.2 se convierten, respectivamente, en:
+\end{frame}
+
+\begin{frame}
+	\begin{enumerate}
+		\item[2.2.1.] Todo I-enunciado tal que el correspondiente $\Sigma$-enunciado esté implicado por $\Sigma$, resulta verdadero para $M(I)$ (cfr. 1.2).
+		
+		\item[2.2.2.] I-enunciados contradictorios no pueden ser los dos verdaderos para $M(I)$.
+	\end{enumerate}
+	
+	
+\end{frame}
+
+\subsubsection{Demostración del Criterio de Consistencia}
+\begin{frame}{Demostración del Criterio de Consistencia}
+	
+	\begin{criterio}[Criterio de Consistencia] 
+		Si existe un modelo para un sistema axiomático, entonces el sistema es consistente. 
+	\end{criterio}
+	
+	\begin{proof}
+		Pues si un sistema axiomático $\Sigma$ implica dos $\Sigma$-enunciados contradictorios, entonces, por 2.2.1, esos enunciados, como I-$\Sigma$-enunciados, resultan los dos verdaderos para el modelo $M(I)$; pero esto último es imposible por 2.2.2. 
+		
+		Por tanto, tenemos que concluir que si son válidos 2.2.1 y 2.2.2, entonces la existencia de una interpretación para un sistema axiomático $\Sigma$ garantiza la consistencia de $\Sigma$.
+		
+		Luego como una interpretación la cual satisface todos los postulados de un sistema axiomático, es un Modelo entonces si existe un modelo para un sistema axiomático $\Sigma$, entonces el sistema es consistente $\Sigma$.
+		
+	\end{proof}
+\end{frame}
+
+
+\subsubsection{Consistencia absoluta y consistencia relativa}
+\begin{frame}{Consistencia absoluta y consistencia relativa}
+	\begin{definicion}[Consistencia Absoluta]
+		Un Sistema Axiomático se dirá que es \textit{Absolutamente Consistente}, o que su \textit{Consistencia es Absoluta}, si existe un modelo concreto de tal sistema.
+	\end{definicion}
+	
+	\begin{definicion}[Consistencia Relativa]
+		Si un Sistema Axiomático tiene un modelo abstracto diremos que el sistema tiene una \textit{Consistencia Relativa}, o dicho de forma precisa, si un sistema axiomático $\mathcal{A}$ tiene un modelo abstracto en un sistema $\mathcal{B}$, entonces la Consistencia del sistema $\mathcal{A}$ es \textit{Relativa a la Consistencia de} $\mathcal{B}$.
+	\end{definicion}
+\end{frame}

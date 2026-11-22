@@ -1,0 +1,113 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+
+\usepackage{booktabs}
+\usepackage{cancel}
+\usepackage{dirtytalk}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[spanish, es-noquoting]{babel}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage{amsthm}
+\usepackage{amsmath, amssymb}
+\usepackage{mathtools}
+\renewcommand\qedsymbol{$\blacksquare$}
+\newtheorem{definicion}{Definición}
+\newtheorem{criterio}{Criterio}
+\newtheorem{demostracion}{Demostración}
+
+
+\title{Estructura y Análisis de un Sistema Axiomático.}
+\author[E. Marte, G. Marte]{
+	Eliandra Isabel Marte Florentino \\ 
+	Giancarlo Marte Peralta\\ 
+}
+\date{\today}
+
+\DeclarePairedDelimiter\abs{\lvert}{\rvert}
+
+\begin{document}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	\frame{\titlepage}
+	\begin{frame}[allowframebreaks]{Contenido} 
+		\tableofcontents 
+	\end{frame}
+	
+	%==========================================================================
+	%Sección 1
+	%==========================================================================
+	
+	\section{Descripción del método axiomático: Los términos indefinidos y los axiomas.}
+	
+	\input{1_0-Descripcion-del-metodo-axiomatico.tex}
+	
+	\subsection{La fuente de los axiomas.}
+	
+	\input{1_1-La-fuente-de-los-axiomas.tex}
+	
+	\subsection{Ejemplos de pruebas de teoremas en sistemas axiomáticos}
+	
+	\input{1_2-Ejemplos-prueba-de-teoremas-en-sistema-axiomatico.tex}
+	
+	%==========================================================================
+	%Sección 2
+	%==========================================================================
+	
+	\section{Consistencia de un sistema axiomático.}
+	
+	\input{2_0-Consistencia-de-un-sistema-axiomatico.tex}
+	
+	\subsection{Interpretación y modelo en cualquier sistema de axioma: Modelos concretos y modelos abstractos.}
+	
+	\input{2_1-Interpretacion-y-modelo.tex}
+	
+	\subsection{ Necesidad del criterio de consistencia. Demostración del criterio de consistencia. Consistencia absoluta y consistencia relativa.}
+	
+	\input{2_2-Criterio-de-consistencia.tex}
+	
+	%==========================================================================
+	%Sección 3
+	%==========================================================================
+	
+	\section{Independencia de los axiomas.}
+	
+	\input{3_0-Independencia-de-axiomas.tex}
+	
+	\subsection{Criterio de Independencia.}
+	
+	\input{3_1-Criterio-de-independencia.tex}
+	
+	%==========================================================================
+	%Sección 4
+	%==========================================================================
+	
+	\section{Completitud de un sistema axiomático.}
+	
+	\input{4_0-Completitud-de-un-sistema-axiomatico.tex}
+	
+	\subsection{Isomorfismo entre sistemas axiomáticos.}
+	
+	\input{4_1-Isomorfismos-entre-sistemas-axiomaticos.tex}
+	
+	\subsection{Sistemas Axiomáticos Categóricos.}
+	
+	\input{4_2-Sistemas-axiomaticos-categoricos.tex}
+	
+	\subsection{Criterio de Completez.}
+	
+	\input{4_3-Criterio-de-completez.tex}
+	
+	%==========================================================================
+	%Sección 5
+	%==========================================================================
+	
+	\section{Aplicación a sistemas axiomáticos conocidos: Teoría de Grupos.}
+	
+	\input{5_0-Aplicacion-a-sistemas-axiomaticos-conocidos.tex}
+	
+\end{document}
