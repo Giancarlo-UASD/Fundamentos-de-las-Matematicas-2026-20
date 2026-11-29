@@ -1,0 +1,81 @@
+\documentclass[a4paper,12pt, dvipsnames, titlepage]{article}
+
+\input{definiciones_personalizadas}
+
+\pagestyle{plain}
+\pagenumbering{arabic}
+
+\begin{document}
+	\input{titulo_personalizado}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	
+	\tableofcontents
+	
+	\section{Introducción}
+	
+	\input{1_0-Introduccion}
+	
+	\section{Marco teórico}
+	
+	\input{2_0-Marco-teorico}
+	
+	\subsection{Paradojas Lógicas}
+	
+	\input{2_1-Paradojas-logicas}
+	
+	\subsection{Paradojas Semánticas}
+	
+	\input{2_2-Paradojas-sematicas}
+	
+	\subsection{El principio del círculo vicioso}
+	
+	\input{2_3-Principio-circulo-vicioso}
+	
+	\subsection{La teoría de conjuntos de Zermelo-Fraenkel (ZFC)}
+	
+	\input{2_4-Teorias-conjuntos-zfc}
+	
+	\subsection{La teoría NBG o teoría de clases}
+	
+	\input{2_5-Teorias-conjuntos-nbg}
+	
+	\subsection{La teoría de tipos de Russell}
+	
+	\input{2_6-Teoria-tipos-de-russell}
+	
+	\section{Comparación y Análisis Crítico}
+	
+	\input{3_0-Comparacion}
+	
+	\section{Conclusión}
+	
+	\input{4_0-Conclusion}
+	
+	
+	\section{Bibliografía}
+	\begin{enumerate}
+		\item https://quillbot.com/es/blog/figuras-literarias/paradoja/
+		
+		\item https://www.scribbr.com/rhetoric/paradox/
+		
+		\item El sistema de axiomas de ZFC de González López
+		
+		\item https://www.britannica.com/science/differential-mathematics
+		
+		\item Teoria de conjunto Carlos Ivorra castillo
+		
+		\item TeorÌas Axiom·ticas de Clases y Conjuntos de Cipri Santiago Zaragoza
+		
+		\item https://plato.stanford.edu/entries/principia-mathematica/
+		
+		\item https://plato.stanford.edu/entries/principia-mathematica/
+		
+		\item https://plato.stanford.edu/entries/russell-paradox/
+		
+		\item PARADOJAS SEMÁNTICAS Y LÓGICAS MAGDALENA PRADILLA RUEDA
+		
+		\item https://iep.utm.edu/s-truth/
+	\end{enumerate}
+	
+\end{document}
