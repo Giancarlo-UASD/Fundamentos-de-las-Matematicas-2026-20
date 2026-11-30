@@ -1,0 +1,56 @@
+\documentclass[a4paper,12pt, dvipsnames, titlepage]{article}
+
+\input{definiciones_personalizadas}
+
+\pagestyle{plain}
+\pagenumbering{arabic}
+
+\begin{document}
+	\input{titulo_personalizado}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	
+	\tableofcontents
+	
+	\section{Introducción}
+	
+	\input{1_0-Introduccion}
+	
+	\section{Corrientes de la fundamentación Matemática}
+	
+	\input{2_0-Corrientes-fundamentacion-matematica}
+	
+	\subsection{Platonismo}
+	
+	\input{2_1-Platonismo}
+	
+	\subsection{Logicismo}
+	
+	\input{2_2-Logicismo}
+	
+	
+	
+	
+	\section{Conclusión}
+	
+	\input{5_0-Conclusion}
+	
+	
+	\section{Bibliografía}
+	\begin{enumerate}
+		\item https://plato.stanford.edu/entries/structuralism-mathematics/
+		
+		\item Logicismo y Neologicismo Stanford
+		
+		\item https://plato.stanford.edu/entries/intuitionism/
+		
+		\item https://plato.stanford.edu/entries/platonism-mathematics/
+		
+		\item Grandes corrientes de las matematicas del siglo XX.pdf
+		
+		\item Alberto Duo
+		
+		\item 
+	\end{enumerate}
+	
+\end{document}
