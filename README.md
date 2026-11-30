@@ -14,5 +14,6 @@ Si se quiere compilar alguno de estos trabajos, basta con ir a la carpeta en la 
 compilar el archivo Main.tex.
 
 
+# Colaboradores
 - Eliandra Isabel Marte Florentino
 - Giancarlo Marte Peralta

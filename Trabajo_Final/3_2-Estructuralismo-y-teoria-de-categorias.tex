@@ -1,0 +1,38 @@
+\subsubsection{Teoría de categorías}
+Las categorías son estructuras algebraicas con múltiples naturalezas complementarias, como geométricas, lógicas, computacionales y combinatorias, al igual que los grupos son estructuras algebraicas multifacéticas. 
+
+\bigskip
+Eilenberg y Mac Lane (1945) introdujeron las categorías de forma puramente auxiliar. Inicialmente, Eilenberg y Mac Lane ofrecieron una definición puramente abstracta de categoría, similar a la definición axiomática de grupo. Otros, comenzando con Grothendieck (1957) y Freyd (1964), optaron, por razones prácticas, por definir las categorías en términos de teoría de conjuntos.
+
+\bigskip
+Un enfoque alternativo, el de Lawvere (1963, 1966), comienza caracterizando la categoría de categorías y luego estipula que una categoría es un objeto de ese universo. Este enfoque, en desarrollo activo por varios matemáticos, lógicos y físicos matemáticos, condujo a lo que ahora se denomina "categorías de dimensiones superiores".
+
+\textbf{Definición.} Una aplicación \(e\) se llamará una \textit{identidad} si y solo si la existencia de cualquier producto \(e\alpha\) o \(\beta e\) implica que \(e\alpha=\alpha\) y \(\beta e=\beta\).
+
+Aquí está la definición original de una categoría.
+
+\textbf{Definición} (Eilenberg y Mac Lane, 1945). Una categoría \(C\) es un agregado \(\mathbf{Ob}\) de elementos abstractos, llamados los \textit{objetos} de \(C\), y elementos abstractos \(\mathbf{Map}\), llamados las \textit{aplicaciones} de la categoría. Las aplicaciones están sujetas a los siguientes cinco axiomas:
+
+\begin{itemize}
+	\item[(C1)] Dadas tres aplicaciones \(\alpha_1\), \(\alpha_2\) y \(\alpha_3\), el producto triple
+	\[
+	\alpha_3(\alpha_2\alpha_1)
+	\]
+	está definido si y solo si
+	\[
+	(\alpha_3\alpha_2)\alpha_1
+	\]
+	está definido. Cuando cualquiera de ellos está definido, se cumple la ley asociativa
+	\[
+	\alpha_3(\alpha_2\alpha_1)=(\alpha_3\alpha_2)\alpha_1.
+	\]
+	Este producto triple se escribe \(\alpha_3\alpha_2\alpha_1\).
+	
+	\item[(C2)] El producto triple \(\alpha_3\alpha_2\alpha_1\) está definido siempre que ambos productos \(\alpha_3\alpha_2\) y \(\alpha_2\alpha_1\) estén definidos.
+	
+	\item[(C3)] Para cada aplicación \(\alpha\), existe al menos una identidad \(e_1\) tal que \(\alpha e_1\) está definido, y al menos una identidad \(e_2\) tal que \(e_2\alpha\) está definido.
+	
+	\item[(C4)] La aplicación \(e_X\) correspondiente a cada objeto \(X\) es una identidad.
+	
+	\item[(C5)] Para cada identidad \(e\) existe un único objeto \(X\) de \(C\) tal que \(e_X=e\).
+\end{itemize}
