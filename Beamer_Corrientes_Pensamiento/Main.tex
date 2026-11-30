@@ -1,0 +1,142 @@
+\documentclass{beamer}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\usepackage{amsthm} % Paquete para definiciones
+\pgfplotsset{compat=1.18}
+\usepackage[spanish]{babel}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usetheme{Madrid}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\renewcommand\qedsymbol{$\blacksquare$}
+\newtheorem{definicion}{Definición}
+\newtheorem{criterio}{Criterio}
+\newtheorem{demostracion}{Demostración}
+
+
+\title{Aritmetización del Análisis y su papel en la fundamentación de las matemáticas}
+\author[E. Marte, G. Marte]{
+	Eliandra Isabel Marte Florentino \\ 
+	Giancarlo Marte Peralta\\ 
+}
+\date{\today}
+
+\begin{document}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	\frame{\titlepage}
+	\begin{frame}[allowframebreaks]{Contenido} 
+		\tableofcontents 
+	\end{frame}
+	
+	%==========================================================================
+	%Sección 1
+	%==========================================================================
+	
+	\section{Filosofía de las matemáticas, Lógica y los Fundamentos de las Matemáticas.}
+	
+	\input{1_0-Filosofia-logica-fundamentos}
+	
+	
+	%==========================================================================
+	%Sección 2
+	%==========================================================================
+	
+	\section{Las Cuatro Escuelas.}
+	
+	\input{2_0-Cuatro-Escuelas}
+	
+	\subsection{Logicismo.}
+	
+	\input{2_1-Logicismo}
+	
+	\subsection{Intuicionismo.}
+	
+	\input{2_2-Intuicionismo}
+	
+	\subsection{Formalismo.}
+	
+	\input{2_3-Formalismo}
+	
+	\subsection{Predicativismo.}
+	
+	\input{2_4-Predicativismo}
+	
+	
+	%==========================================================================
+	%Sección 3
+	%==========================================================================
+	
+	\section{Platonismo.}
+	
+	\input{3_0-Platonismo}
+	
+	\subsection{Platonismo de Gödel.}
+	
+	\input{3_1-Platonismo-godel}
+	
+	\subsection{Naturalismo e Indispensabilidad.}
+	
+	\input{3_2-Naturalismo-e-indispensabilidad}
+	
+	\subsection{Rebajando el Platonismo.}
+	
+	\input{3_3-Rebajando-el-platonismo}
+	
+	\subsection{Problema Epistemológico de Benacerraf.}
+	
+	\input{3_4-Problema-epistemologico-benacerraf}
+	
+	\subsection{Platonismo Plenitudinous.}
+	
+	\input{3_5-Platonismo-plenitudinous}
+	
+	%==========================================================================
+	%Sección 4
+	%==========================================================================
+	
+	\section{Estructuralismo y Nominalismo.}
+	
+	\input{4_0-Estructuralismo-y-Nominalismo}
+	
+	\subsection{Lo que los Números no Pueden Ser.}
+	
+	\input{4_1-Los-numeros-no-pueden-ser}
+	
+	\subsection{Estructuralismo ante rem.}
+	
+	\input{4_2-Estructuralismo-ante-rem}
+	
+	\subsection{Matemáticas sin Entidades Abstractas.}
+	
+	\input{4_3-Matematica-sin-entidades-abstractas}
+	
+	\subsection{Estructuralismo in rebus.}
+	
+	\input{4_4-Estructuralismo-in-rebus}
+	
+	\subsection{Ficcionalismo.}
+	
+	\input{4_5-Ficcionalismo}
+	
+	%==========================================================================
+	%Sección 5
+	%==========================================================================
+	
+	\section{Temas de Interés.}
+	
+	\input{5_0-Temas-especiales}
+	
+	\subsection{Filosofía de la Teoría de Conjuntos.}
+	
+	\input{5_1-Filosofia-teoria-conjuntos}
+	
+	\subsection{Categoricidad.}
+	
+	\input{5_2-Categoricidad}
+	
+	\subsection{Computación y Demostración.}
+	
+	\input{5_3-Computacion-y-demostracion}
+\end{document}
