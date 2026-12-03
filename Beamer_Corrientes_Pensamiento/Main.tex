@@ -1,26 +1,97 @@
-\documentclass{beamer}
-\usepackage{amsmath}
-\usepackage{pgfplots}
-\usepackage{amsthm} % Paquete para definiciones
-\pgfplotsset{compat=1.18}
-\usepackage[spanish]{babel}
-\usepackage{xcolor}
-\usepackage{hyperref}
-\usetheme{Madrid}
+\documentclass[landscape,xcolor=dvipsnames,aspectratio=169]{beamer}
+% aspectratio= Other possible values are: 1610, 149, 54, 43 and 32. Default is 43
+
 \usepackage[utf8]{inputenc}
-\usepackage{amsmath, amssymb}
-\renewcommand\qedsymbol{$\blacksquare$}
-\newtheorem{definicion}{Definición}
-\newtheorem{criterio}{Criterio}
-\newtheorem{demostracion}{Demostración}
+\usepackage[spanish]{babel}
+\usepackage{ragged2e} %justifying
+\usepackage{caption}
+%\usepackage{subcaption}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{subfig}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{spy,calc}
+\usepackage{hyperref}
+\usepackage{dirtytalk}
+\usepackage{listings}
+\usepackage{tikzpagenodes}
+\usepackage[absolute,overlay]{textpos}
+\usepackage[breakable,many, listings, skins]{tcolorbox}
+\tcbuselibrary{theorems}
+\usepackage{UERJpresentation}
+
+\uselanguage{Spanish}
+\languagepath{Spanish}
+\deftranslation[to=Spanish]{Theorem}{Teorema}
+
+%New Commands
+\newcommand{\Bi}{\mathrm{Bi}}
+\newcommand{\nmax}{n_{\max}}
+\newcommand{\dd}{\mathrm{d}}
 
 
-\title{ Corrientes del Pensamiento filosófico de las Matemáticas}
-\author[E. Marte, G. Marte]{
-	Eliandra Isabel Marte Florentino \\ 
-	Giancarlo Marte Peralta\\ 
+\newcommand{\event}{Fundamentos de las Matemáticas}
+\newcommand{\eventdate}{Diciembre 2026}
+\newcommand{\mytitle}{Corrientes del Pensamiento filosófico de las Matemáticas}
+
+
+
+\author[\scriptsize 
+E. Marte, G. Marte
+]
+{
+	\textbf{Eliandra Isabel Marte Florentino} (Presentador) \\
+	\textbf{Giancarlo Marte Peralta} (Presentador)
 }
-\date{\today}
+
+\institute[UASD]{
+	
+	\begin{minipage}{\textwidth}
+		\begin{columns}
+			\column{1\textwidth}
+			\centering
+			Escuela de Matemáticas, Facultad de Ciencias,\\
+			Universidad Autónoma de Sánto Domingo, \\
+			Santo Domingo - República Dominicana
+		\end{columns}
+	\end{minipage}
+	
+	
+	\begin{minipage}{\textwidth}
+		\vspace{1em}
+		\begin{columns}
+			\column{0.15\textwidth}
+			\column{0.15\textwidth}
+			\centering
+			\includegraphics[height=3.5em]{Institutional/Logo-UASD.png}
+			\column{0.2\textwidth}
+			\centering
+			\includegraphics[height=4em]{Institutional/Logo-FC.jpg}
+			\column{0.2\textwidth}
+			\centering
+			\includegraphics[height=3.0em]{Institutional/Logo-MSE.png}
+			\column{0.1\textwidth}
+		\end{columns}
+	\end{minipage}
+	
+	\begin{minipage}{\textwidth}
+		\vspace{1em}
+		\begin{columns}
+			\column{1\textwidth}
+			\centering
+			\normalsize \emph{\event{} -- \eventdate}
+		\end{columns}
+	\end{minipage}
+	
+}
+
+\DeclarePairedDelimiter\abs{\lvert}{\rvert}
+\newcommand{\bigslant}[2]{{\raisebox{.2em}{$#1$}\left/\raisebox{-.2em}{$#2$}\right.}}
+
+\renewcommand\qedsymbol{$\blacksquare$}
 
 \begin{document}
 
