@@ -23,12 +23,8 @@
 \date{\today}
 
 \begin{document}
-	\let\oldproofname=\proofname
-	\renewcommand{\proofname}{\bfseries{\oldproofname}}
 	\frame{\titlepage}
-	\begin{frame}[allowframebreaks]{Contenido} 
-		\tableofcontents 
-	\end{frame}
+	\begin{frame}{Contenido I} \tableofcontents[sections=1-2] \end{frame} \begin{frame}{Contenido II} \tableofcontents[sections=3-4] \end{frame}
 	
 	%==========================================================================
 	%Sección 1

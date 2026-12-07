@@ -1,45 +1,37 @@
 \begin{frame}{Isomorfismo entre interpretaciones}
-	\begin{block}{Definición (Isomorfismo)}
-		Sean $I=\langle A,\{r_i\},\{e_j\}\rangle$ y $J=\langle B,\{s_i\},\{u_j\}\rangle$ 
-		dos interpretaciones de $P$. Una función $h:A\to B$ es un 
-		\textbf{isomorfismo} entre $I$ y $J$ si:
-	\end{block}
+	\begin{definicion}[Isomorfismo]
+		Sean $I=\langle A,\{r_1,r_2,\ldots\},\{e_1,e_2,\ldots\}\rangle$ y $J=\langle B,\{s_1,s_2,\ldots\},\{u_1,u_2,\ldots\}\rangle$ 
+		dos interpretaciones de un conjunto de postulados $\mathcal{P}$. 
+		
+		\bigskip
+		Si $h:A\to B$ es una función la cual cumple que:
+		\begin{enumerate}
+			\item[i)] $h$ es biyectiva.
+			
+			\item[ii)] $h$ preserva relaciones de $\mathcal{P}$, es decir,
+			\(	(a_1,a_2\dots,a_n)\in r_i \iff (h(a_1),h(a_2),\dots,h(a_n))\in s_i \)	
+			para toda $i$
+			
+			\item[iii)] $h$ preserva operaciones de $\mathcal{P}$, es decir,
+			\( e_j(a_1,a_2,\dots,a_n)=a \iff u_j(h(a_1),h(a_2),\dots,h(a_n))=h(a)\)	
+			para todo $j$
+		\end{enumerate}
+		
+		Entonces diremos que $h$ es un isomorfismo entre $I$ y $J$.
+	\end{definicion}
 	
-	\begin{enumerate}
-		\item[i)] $h$ es \textbf{biyectiva}.
-		\item[ii)] $h$ \textbf{preserva relaciones}: para todo $i$,
-		\[
-		(a_1,\dots,a_n)\in r_i \iff (h(a_1),\dots,h(a_n))\in s_i .
-		\]
-		\item[iii)] $h$ \textbf{preserva operaciones}: para todo $j$,
-		\[
-		e_j(a_1,\dots,a_n)=a \iff u_j(h(a_1),\dots,h(a_n))=h(a).
-		\]
-	\end{enumerate}
-	
-	\begin{block}{Interpretaciones isomorfas}
-		$I$ y $J$ son \textbf{isomorfas} si y solo si existe un isomorfismo entre ellas.
-	\end{block}
 \end{frame}
 
 % ------------------------------------------------------------
 \begin{frame}{Consecuencias del isomorfismo}
-	\begin{exampleblock}{Conservación de la verdad}
-		Si $I$ y $J$ son isomorfas, $P$ es una proposición en $I$ y $Q$ es la 
-		proposición correspondiente en $J$ (bajo el isomorfismo), entonces
-		\[
-		P \text{ es verdadera (falsa) en } I \iff Q \text{ es verdadera (falsa) en } J .
-		\]
-	\end{exampleblock}
 	
-	\begin{block}{Idea intuitiva}
-		Dos interpretaciones isomorfas son, salvo diferencias superficiales de 
-		terminología y notación, \textbf{idénticas}. 
-		Difieren tanto como leer en francés o en español la tabla de multiplicar del 10.
-	\end{block}
 	
-	\begin{alertblock}{Condición necesaria}
-		Un isomorfismo exige una biyección; por tanto, dos modelos con distinto 
-		número de elementos \textbf{no} pueden ser isomorfos.
-	\end{alertblock}
+	\begin{definicion}{Interpretaciones isomorfas}
+		Dos interpretaciones $I$ y $J$ de un conjunto de postulados $\mathcal{P}$, se dice que son isomorfas si y solo si existe un isomorfismo, $h$, entre $I$ y $J$. 
+	\end{definicion}
+	
+	\bigskip
+	De estas definiciones se sigue que si dos interpretaciones $I$ y $J$, de un conjunto de postulados $\mathcal{P}$, son isomorfas y que si $P$ es una proposición en $I$ y $Q$ la correspondiente proposición en $J$, bajo el isomorfismo, entonces $P$ es verdadera (falsa) en $I$ si y solo si $Q$ es verdadera (falsa) en $J$.
+
+	
 \end{frame}

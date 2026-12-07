@@ -1,66 +1,31 @@
-\begin{frame}{Motivación: ¿cuándo cortar la lista de postulados?}
-	\begin{block}{Idea central}
-		Queremos un conjunto de postulados $P$ lo bastante amplio para que, 
-		para cualquier enunciado $\sigma$ del sistema, se pueda deducir 
-		$\sigma$ o su negación $\neg\sigma$.
-	\end{block}
+\begin{frame}{¿Cuándo debemos cortar la lista creciente de postulados?}
+	Supongamos que queremos axiomatizar un conjunto de postulados. Lo primero que tenemos que hacer es seleccionar los términos primitivos. Después formular una lista creciente de enunciados mutuamente consistente acerca de los términos primitivos denominados postulados. 
 	
-	\begin{alertblock}{Cuando no es suficiente}
-		Si $P$ es insuficiente, existe un enunciado $\sigma$ tal que ni 
-		$\sigma$ ni $\neg\sigma$ son demostrables a partir de $P$.
-	\end{alertblock}
+	\bigskip
+	Surge un problema. \textbf{\textit{¿Cuándo debemos cortar la lista creciente de postulados?}}
 	
-	\begin{exampleblock}{Ejemplos}
-		\begin{itemize}
-			\item En SA1 no se puede deducir ni \emph{``existen a lo más siete puntos''} 
-			ni \emph{``existen al menos ocho puntos''}.
-			\item En la geometría absoluta plana no se decide si la suma de los 
-			ángulos interiores de un triángulo es menor o igual a dos ángulos rectos.
-		\end{itemize}
-	\end{exampleblock}
+	\bigskip
+	Queremos un número suficiente de postulados tal que si $\sigma$ es un enunciado, entonces $\sigma$ o $\neg\sigma$, sea deducido a partir de los postulados.	Si un conjunto de postulados no es suficientemente amplio, existe, pues, un enunciado y su negación los cuales no son demostrables. Esta insuficiencia de un conjunto de postulados es lo que llamaremos \textit{\textbf{incompletud}}.
 \end{frame}
+
 % ------------------------------------------------------------
-\begin{frame}{Definición de completez}
-	\begin{block}{Definición (Incompletud)}
-		Sea $P$ un conjunto de postulados consistente. Se dice que $P$ es 
-		\textbf{incompleto} si existe un enunciado $\sigma$ (escrito en el 
-		vocabulario técnico del sistema) tal que \textbf{ni} $\sigma$ \textbf{ni} 
-		$\neg\sigma$ son demostrables a partir de $P$.
-	\end{block}
+
+\begin{frame}{Completitud}
 	
-	\begin{block}{Definición (Completez)}
-		En caso contrario, $P$ es \textbf{completo}: para todo enunciado $\sigma$, 
-		$\sigma$ o $\neg\sigma$ se deduce de $P$.
-	\end{block}
-	
-	\begin{alertblock}{Observación}
-		Esta definición no es útil como criterio práctico para decidir si un 
-		conjunto de postulados es completo. Para ello se introduce el concepto de 
-		\textbf{categoricidad}.
-	\end{alertblock}
+	\begin{definicion}[Completitud]
+		Sea $\mathcal{P}$ un conjunto de postulados consistente de un sistema axiomático. Se dice que $\mathcal{P}$ es \textbf{incompleto} si es posible encontrar un enunciado $\sigma$ y  $\neg\sigma$ los cuales no sean ambos demostrables a partir $\mathcal{P}$.	En caso contrario, $\mathcal{P}$ es \textbf{completo}.
+	\end{definicion}
+
 \end{frame}
 
 % ------------------------------------------------------------
 \begin{frame}{Interpretaciones de un conjunto de postulados}
-	\begin{block}{Términos primitivos}
-		Los términos primitivos de $P$ se dividen en: un conjunto de 
-		\textbf{elementos}, un conjunto de \textbf{relaciones} 
-		$\{R_1,R_2,\dots\}$ y un conjunto de \textbf{operaciones} $\{O_1,O_2,\dots\}$.
-	\end{block}
+	Los términos primitivos de un conjunto de postulados $\mathcal{P}$ se dividen en: un conjunto de elementos, un conjunto de relaciones $\{R_1,R_2,\dots\}$ y un conjunto de operaciones $\{O_1,O_2,\dots\}$.
 	
-	\begin{block}{Interpretación}
-		Una interpretación de $P$ es una terna
-		\[
-		I=\langle A,\{r_1,r_2,\dots\},\{e_1,e_2,\dots\}\rangle
-		\]
-		donde $A$ es el conjunto de significados de los elementos, $r_i$ es la 
-		interpretación de $R_i$ y $e_j$ es la interpretación de $O_j$.
-	\end{block}
-	
-	\begin{exampleblock}{Notación}
-		\begin{itemize}
-			\item $(a_1,\dots,a_n)\in r$: los elementos están relacionados por $r$.
-			\item $e(a_1,\dots,a_n)=a$: $a$ resulta de aplicar $e$ a $a_1,\dots,a_n$.
-		\end{itemize}
-	\end{exampleblock}
+	\bigskip
+	Una interpretación I del conjunto $\mathcal{P}$ es una terna dada como:
+	\[	I=\langle A,\{r_1,r_2,\dots\},\{e_1,e_2,\dots\}\rangle \]
+		
+	donde $A$ es el conjunto de significados de los elementos, $r_i$ es la 
+	interpretación de la relación primitiva $R_i$ y $e_j$ es la interpretación de la operación $O_j$.
 \end{frame}
