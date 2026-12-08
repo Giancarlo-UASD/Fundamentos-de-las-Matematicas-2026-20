@@ -1,3 +1,263 @@
-\begin{frame}
+% Frames para Beamer: Construcción de Dedekind de los números reales (cortaduras)
+% (solo frames; usa únicamente entornos estándar de beamer: theorem, lemma,
+%  definition, example, block). Requiere babel en español y amsmath/amssymb.
+% Notación: las letras p, q, r, s, t denotan racionales; α, β, γ, δ denotan cortaduras.
+
+%==============================================================
+\subsection{Construcción de Dedekind}
+%==============================================================
+
+% ---------- Frame 7 ----------
+\begin{frame}{La idea detrás de la construcción de Dedekind}
+	La observación de partida es que todo número real $a$ determina una partición de $\mathbb{Q}$ en un par $(A, B)$, donde $A = \{ q \in \mathbb{Q} \mid q < a \}$ y $B = \{ q \in \mathbb{Q} \mid a \leq q \}$. El conjunto $A$ es no vacío y cerrado hacia abajo, $B$ es no vacío y cerrado hacia arriba, y $A$ no tiene elemento máximo. Toda partición de $\mathbb{Q}$ que cumple estas propiedades se llama una \emph{cortadura de Dedekind}, y la correspondencia entre los reales y las cortaduras es una biyección.
 	
-\end{frame} 
+	\medskip
+	La idea es, por tanto, identificar cada número real con la manera en que divide a los racionales, y definir $\mathbb{R}$ como el conjunto de todas las cortaduras. Como en una cortadura $(A, B)$ cada uno de los conjuntos determina al otro, basta concentrarse en $A$. El orden se define por inclusión, de modo que $a_1 \leq a_2$ precisamente cuando $A_1 \subseteq A_2$, y la suma se define sumando elementos de los dos conjuntos, $A_1 + A_2 = \{ a_1 + a_2 \mid a_1 \in A_1,\, a_2 \in A_2 \}$.
+\end{frame}
+
+%==============================================================
+\subsubsection{Cortaduras y orden}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Objetivo de la construcción}
+	
+	\begin{theorem}[Teorema 1.19]
+		Existe un cuerpo ordenado $\mathbb{R}$ con la propiedad de la cota superior mínima que contiene a $\mathbb{Q}$ como subcuerpo.
+	\end{theorem}
+	
+	\medskip
+	Construiremos $\mathbb{R}$ a partir de $\mathbb{Q}$ en varios pasos. Los elementos de $\mathbb{R}$ serán ciertos subconjuntos de $\mathbb{Q}$, llamados \alert{cortaduras}.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 1: cortaduras}
+	
+	\begin{definition}[Cortadura]
+		Una \alert{cortadura} es un conjunto $\alpha\subseteq\mathbb{Q}$ con las siguientes tres propiedades:
+		\begin{enumerate}
+			\item[(I)] $\alpha$ no es vacío y $\alpha\neq\mathbb{Q}$.
+			\item[(II)] Si $p\in\alpha$, $q\in\mathbb{Q}$ y $q<p$, entonces $q\in\alpha$.
+			\item[(III)] Si $p\in\alpha$, entonces $p<r$ para algún $r\in\alpha$.
+		\end{enumerate}
+	\end{definition}
+	
+	\medskip
+	La propiedad (III) dice simplemente que $\alpha$ \alert{no tiene máximo}. De (II) se obtienen dos hechos que se usan libremente:
+	\begin{itemize}
+		\item Si $p\in\alpha$ y $q\notin\alpha$, entonces $p<q$.
+		\item Si $r\notin\alpha$ y $r<s$, entonces $s\notin\alpha$.
+	\end{itemize}
+	
+	\medskip
+	$\mathbb{R}$ es el conjunto de todas las cortaduras.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 2: el orden en $\mathbb{R}$}
+	
+	\begin{definition}[Orden]
+		Para cortaduras $\alpha,\beta$, definimos
+		\[
+		\alpha<\beta \iff \alpha \text{ es un subconjunto propio de } \beta .
+		\]
+	\end{definition}
+	
+	\begin{block}{Resultado}
+		Con esta relación, $\mathbb{R}$ es un \alert{conjunto ordenado}: la relación es transitiva y, para cualquier par $\alpha,\beta$, se cumple exactamente una de
+		\[
+		\alpha<\beta,\qquad \alpha=\beta,\qquad \beta<\alpha .
+		\]
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 3: propiedad de la cota superior mínima}
+	
+	\begin{theorem}[$\mathbb{R}$ tiene la propiedad del supremo]
+		El conjunto ordenado $\mathbb{R}$ tiene la propiedad de la cota superior mínima: todo subconjunto no vacío $A\subseteq\mathbb{R}$ con una cota superior $\beta\in\mathbb{R}$ tiene supremo.
+	\end{theorem}
+	
+	\medskip
+	Más aún, el supremo es la \alert{unión} de todas las cortaduras de $A$:
+	\[
+	\gamma=\bigcup_{\alpha\in A}\alpha,\qquad \gamma\in\mathbb{R},\qquad \gamma=\sup A .
+	\]
+	Es decir, $p\in\gamma$ si y solo si $p\in\alpha$ para algún $\alpha\in A$.
+	
+\end{frame}
+
+%==============================================================
+\subsubsection{Estructura de cuerpo}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Paso 4: la suma de cortaduras}
+	
+	\begin{definition}[Suma y cero]
+		Para $\alpha,\beta\in\mathbb{R}$ definimos
+		\[
+		\alpha+\beta=\{\,r+s \;:\; r\in\alpha,\ s\in\beta\,\}.
+		\]
+		Definimos $0^*$ como el conjunto de todos los racionales negativos. Es una cortadura, y hace el papel del cero.
+	\end{definition}
+	
+	\medskip
+	Se verifican los axiomas de la suma, con $0^*$ en el papel de $0$:
+	\begin{itemize}
+		\item[(A1)] $\alpha+\beta$ es una cortadura (cerradura).
+		\item[(A2)] $\alpha+\beta=\beta+\alpha$ (conmutatividad).
+		\item[(A3)] $(\alpha+\beta)+\gamma=\alpha+(\beta+\gamma)$ (asociatividad).
+		\item[(A4)] $\alpha+0^*=\alpha$ (neutro).
+	\end{itemize}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 4: el opuesto aditivo}
+	
+	\begin{definition}[Opuesto]
+		Dada $\alpha\in\mathbb{R}$, sea $\beta$ el conjunto de todos los $p\in\mathbb{Q}$ con la propiedad:
+		\[
+		\text{existe } r>0 \text{ tal que } -p-r\notin\alpha .
+		\]
+		(En otras palabras, algún racional menor que $-p$ no está en $\alpha$.)
+	\end{definition}
+	
+	\begin{block}{(A5) Existencia del opuesto}
+		$\beta\in\mathbb{R}$ y $\alpha+\beta=0^*$. Esta cortadura $\beta$ se denota por $-\alpha$.
+	\end{block}
+	
+	\medskip
+	Con esto, la suma en $\mathbb{R}$ satisface todos los axiomas (A) de la suma, y por tanto vale en $\mathbb{R}$ la ley de cancelación.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 5: compatibilidad del orden con la suma}
+	
+	\begin{block}{Compatibilidad}
+		Si $\alpha,\beta,\gamma\in\mathbb{R}$ y $\beta<\gamma$, entonces
+		\[
+		\alpha+\beta<\alpha+\gamma .
+		\]
+	\end{block}
+	
+	\begin{block}{Signo del opuesto}
+		$\alpha>0^*$ si y solo si $-\alpha<0^*$.
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 6: producto de cortaduras positivas}
+	
+	El producto es más delicado, porque el producto de racionales negativos es positivo. Por eso lo definimos primero en $\mathbb{R}^+=\{\alpha\in\mathbb{R} : \alpha>0^*\}$.
+	
+	\begin{definition}[Producto en $\mathbb{R}^+$ y uno]
+		Si $\alpha,\beta\in\mathbb{R}^+$, definimos $\alpha\beta$ como el conjunto de todos los $p$ tales que
+		\[
+		p\le rs \quad\text{para algún } r\in\alpha,\ s\in\beta,\ \text{con } r>0,\ s>0 .
+		\]
+		Definimos $1^*$ como el conjunto de todos los racionales $q<1$.
+	\end{definition}
+	
+	\medskip
+	Los axiomas del producto (M) y el distributivo (D) valen en $\mathbb{R}^+$, con $1^*$ en el papel de $1$. Además, si $\alpha>0^*$ y $\beta>0^*$, entonces $\alpha\beta>0^*$.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 7: producto en todo $\mathbb{R}$}
+	
+	\begin{definition}[Producto en $\mathbb{R}$]
+		Ponemos $\alpha 0^*=0^*\alpha=0^*$, y
+		\[
+		\alpha\beta=\begin{cases}
+			(-\alpha)(-\beta) & \text{si } \alpha<0^*,\ \beta<0^*,\\[2pt]
+			-\bigl[(-\alpha)\beta\bigr] & \text{si } \alpha<0^*,\ \beta>0^*,\\[2pt]
+			-\bigl[\alpha(-\beta)\bigr] & \text{si } \alpha>0^*,\ \beta<0^*.
+		\end{cases}
+		\]
+		Los productos de la derecha son los del Paso 6.
+	\end{definition}
+	
+	\begin{block}{Resultado}
+		Los axiomas (M) del producto valen en $\mathbb{R}$, y también la ley distributiva
+		\[
+		\alpha(\beta+\gamma)=\alpha\beta+\alpha\gamma .
+		\]
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Conclusión: $\mathbb{R}$ es un cuerpo ordenado completo}
+	
+	\begin{theorem}
+		$\mathbb{R}$ es un \alert{cuerpo ordenado con la propiedad de la cota superior mínima}.
+	\end{theorem}
+	
+\end{frame}
+
+%==============================================================
+\subsubsection{$\mathbb{Q}$ dentro de $\mathbb{R}$}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Paso 8: las cortaduras racionales}
+	
+	\begin{definition}[Cortadura racional]
+		A cada $r\in\mathbb{Q}$ le asociamos el conjunto
+		\[
+		r^*=\{\,p\in\mathbb{Q} : p<r\,\}.
+		\]
+		Cada $r^*$ es una cortadura, es decir, $r^*\in\mathbb{R}$.
+	\end{definition}
+	
+	\begin{block}{Propiedades}
+		Para todos $r,s\in\mathbb{Q}$:
+		\begin{enumerate}
+			\item[(a)] $r^*+s^*=(r+s)^*$.
+			\item[(b)] $r^*s^*=(rs)^*$.
+			\item[(c)] $r^*<s^*$ si y solo si $r<s$.
+		\end{enumerate}
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Paso 9: identificación de $\mathbb{Q}$ con $\mathbb{Q}^*$}
+	
+	El reemplazo de cada racional $r$ por su cortadura $r^*$ preserva suma, producto y orden. Es decir, el cuerpo ordenado $\mathbb{Q}$ es \alert{isomorfo} al cuerpo ordenado $\mathbb{Q}^*$ formado por las cortaduras racionales.
+	
+	\medskip
+	Aunque $r^*$ no es lo mismo que $r$, las propiedades que nos interesan (aritmética y orden) son las mismas. Esta identificación permite considerar a $\mathbb{Q}$ como \alert{subcuerpo} de $\mathbb{R}$.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Unicidad de $\mathbb{R}$ y observación histórica}
+	
+	\begin{block}{Unicidad (sin demostración)}
+		Dos cuerpos ordenados cualesquiera con la propiedad de la cota superior mínima son isomorfos. Por tanto, el Teorema 1.19 caracteriza completamente al cuerpo $\mathbb{R}$.
+	\end{block}
+	
+	\begin{block}{Observación histórica}
+		Las cortaduras en $\mathbb{Q}$ fueron inventadas por \alert{Dedekind}. La construcción de $\mathbb{R}$ mediante sucesiones de Cauchy se debe a \alert{Cantor}. Ambos publicaron sus construcciones en \alert{1872}.
+	\end{block}
+	
+\end{frame}

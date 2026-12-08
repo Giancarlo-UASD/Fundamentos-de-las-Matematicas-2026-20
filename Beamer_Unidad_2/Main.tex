@@ -1,40 +1,114 @@
-\documentclass{beamer}
-\usepackage{amsmath}
-\usepackage{pgfplots}
-\usepackage{amsthm} % Paquete para definiciones
-\pgfplotsset{compat=1.18}
-\usepackage[spanish]{babel}
-\usepackage{xcolor}
-\usepackage{hyperref}
-\usetheme{Madrid}
+\documentclass[landscape,xcolor=dvipsnames,aspectratio=169]{beamer}
+% aspectratio= Other possible values are: 1610, 149, 54, 43 and 32. Default is 43
+
 \usepackage[utf8]{inputenc}
-\usepackage{amsmath, amssymb}
-\renewcommand\qedsymbol{$\blacksquare$}
+\usepackage[spanish]{babel}
+\usepackage{ragged2e} %justifying
+\usepackage{caption}
+%\usepackage{subcaption}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{subfig}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{spy,calc}
+\usepackage{hyperref}
+\usepackage{dirtytalk}
+\usepackage{listings}
+\usepackage{tikzpagenodes}
+\usepackage[absolute,overlay]{textpos}
+\usepackage[breakable,many, listings, skins]{tcolorbox}
+\tcbuselibrary{theorems}
+\usepackage{UERJpresentation}
+
+\uselanguage{Spanish}
+\languagepath{Spanish}
+\deftranslation[to=Spanish]{Theorem}{Teorema}
+
+%New Commands
+\newcommand{\Bi}{\mathrm{Bi}}
+\newcommand{\nmax}{n_{\max}}
+\newcommand{\dd}{\mathrm{d}}
+
 \newtheorem{definicion}{Definición}
 \newtheorem{criterio}{Criterio}
 \newtheorem{demostracion}{Demostración}
 
 
-\title{Aritmetización del Análisis y su papel en la fundamentación de las matemáticas}
-\author[E. Marte, G. Marte]{
-	Eliandra Isabel Marte Florentino \\ 
-	Giancarlo Marte Peralta\\ 
+\newcommand{\event}{Fundamentos de las Matemáticas}
+\newcommand{\eventdate}{Diciembre 2026}
+\newcommand{\mytitle}{Aritmetización del Análisis y su papel en la fundamentación de las matemáticas}
+
+
+
+\author[\scriptsize 
+E. Marte, G. Marte
+]
+{
+	\textbf{Eliandra Isabel Marte Florentino} \\
+	\textbf{Giancarlo Marte Peralta}
 }
-\date{\today}
+
+\institute[UASD]{
+	
+	\begin{minipage}{\textwidth}
+		\begin{columns}
+			\column{1\textwidth}
+			\centering
+			Escuela de Matemáticas, Facultad de Ciencias,\\
+			Universidad Autónoma de Sánto Domingo, \\
+			Santo Domingo - República Dominicana
+		\end{columns}
+	\end{minipage}
+	
+	
+	\begin{minipage}{\textwidth}
+		\vspace{1em}
+		\begin{columns}
+			\column{0.15\textwidth}
+			\column{0.15\textwidth}
+			\centering
+			\includegraphics[height=3.5em]{Institutional/Logo-UASD.png}
+			\column{0.2\textwidth}
+			\centering
+			\includegraphics[height=4em]{Institutional/Logo-FC.jpg}
+			\column{0.2\textwidth}
+			\centering
+			\includegraphics[height=3.0em]{Institutional/Logo-MSE.png}
+			\column{0.1\textwidth}
+		\end{columns}
+	\end{minipage}
+	
+	\begin{minipage}{\textwidth}
+		\vspace{1em}
+		\begin{columns}
+			\column{1\textwidth}
+			\centering
+			\normalsize \emph{\event{} -- \eventdate}
+		\end{columns}
+	\end{minipage}
+	
+}
+
+\DeclarePairedDelimiter\abs{\lvert}{\rvert}
+\newcommand{\bigslant}[2]{{\raisebox{.2em}{$#1$}\left/\raisebox{-.2em}{$#2$}\right.}}
+
+\renewcommand\qedsymbol{$\blacksquare$}
 
 \begin{document}
 	\let\oldproofname=\proofname
 	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	
 	\frame{\titlepage}
-	\begin{frame}[allowframebreaks]{Contenido} 
-		\tableofcontents 
-	\end{frame}
+	\begin{frame}{Contenido I} \tableofcontents[sections=1-4] \end{frame} \begin{frame}{Contenido II} \tableofcontents[sections=5-7] \end{frame}
 	
 	%==========================================================================
 	%Sección 1
 	%==========================================================================
 	
-	\section{Características de una buena definición matemática.}
+	\section[Buena Definición]{Características de una buena definición matemática.}
 	
 	\input{1_0-Caracteristicas-de-una-buena-definicion-matematica.tex}
 	
@@ -43,7 +117,7 @@
 	%Sección 2
 	%==========================================================================
 	
-	\section{El rigor matemático: La vuelta al rigor.}
+	\section[Rigor Matemático]{El rigor matemático: La vuelta al rigor.}
 	
 	\input{2_0-El-rigor-matematico.tex}
 	
@@ -52,7 +126,7 @@
 	%Sección 3
 	%==========================================================================
 	
-	\section{Evolución del concepto de función.}
+	\section[Función]{Evolución del concepto de función.}
 	
 	\input{3_0-Evolucion-concepto-de-funcion.tex}
 	
@@ -60,7 +134,7 @@
 	%Sección 4
 	%==========================================================================
 	
-	\section{La formalización del concepto de función continua. Aportes de Cauchy.}
+	\section[Función Continua]{La formalización del concepto de función continua. Aportes de Cauchy.}
 	
 	\input{4_0-Formalizacion-concepto-de-funcion-continua.tex}
 	
@@ -68,7 +142,7 @@
 	%Sección 5
 	%==========================================================================
 	
-	\section{El continuo real según Cantor y Weierstrass.}
+	\section[Cantor y Weierstraß]{El continuo real según Cantor y Weierstrass.}
 	
 	\input{5_0-Continuo-real-segun-cantor-y-weierstrass.tex}
 	
@@ -76,7 +150,7 @@
 	%Sección 6
 	%==========================================================================
 	
-	\section{El continuo real según Dedekind.}
+	\section[Dedekind]{El continuo real según Dedekind.}
 	
 	\input{6_0-Continuo-real-segun-dedekind.tex}
 	
@@ -84,7 +158,7 @@
 	%Sección 7
 	%==========================================================================
 	
-	\section{Consecuencias de la aritmetización del análisis en la fundamentación de las matemáticas.} 
+	\section[Aritmetización]{Consecuencias de la aritmetización del análisis en la fundamentación de las matemáticas.} 
 	
 	\input{7_0-Consecuencias-de-la-aritmetizacion-del-analisis.tex}
 	

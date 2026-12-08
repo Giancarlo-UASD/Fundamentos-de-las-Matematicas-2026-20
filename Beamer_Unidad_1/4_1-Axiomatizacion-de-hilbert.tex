@@ -1,4 +1,82 @@
-\begin{frame}
+% ---------- Frame 1 ----------
+\begin{frame}{La axiomatización de Hilbert: panorama general}
+	Hilbert organiza los postulados de los que pueden partir las geometrías elementales en cinco grupos: incidencia, orden, congruencia, continuidad y paralelas. La idea central de esta organización es que una buena parte de los grupos es común a las tres geometrías elementales (euclídea, hiperbólica y elíptica), de modo que lo que distingue a unas de otras queda aislado en muy pocos postulados.
 	
+	\medskip
+	Esta separación permite ver con claridad qué se hereda de los \emph{Elementos} de Euclides y qué es nuevo. Los grupos de incidencia y congruencia ya estaban formulados, más o menos explícitamente, por Euclides, mientras que los postulados de orden no aparecían en su obra y fueron una de las grandes aportaciones del enfoque de Hilbert.
+\end{frame}
+
+% ---------- Frame 2 ----------
+\begin{frame}{Primer grupo: los postulados de incidencia}
+	Los postulados de incidencia se reducen a tres afirmaciones muy sencillas: por dos puntos pasa una única recta, toda recta contiene al menos dos puntos, y existen al menos tres puntos no alineados. Estas condiciones coinciden con las que Euclides utiliza en sus \emph{Elementos}.
 	
+	\medskip
+	Lo más relevante de este grupo es su generalidad: el mismo conjunto de postulados de incidencia sirve para definir tanto la geometría euclídea como la hiperbólica y la elíptica. Por tanto, la incidencia no es lo que distingue a una geometría de otra, sino la base común sobre la que se construyen las demás.
+\end{frame}
+
+% ---------- Frame 3 ----------
+\begin{frame}{Segundo grupo: los postulados de orden}
+	Los postulados de orden faltan en los \emph{Elementos} y no pueden ser los mismos para la geometría elíptica que para las otras dos. La razón es que una recta elíptica tiene longitud finita y es cerrada como una circunferencia, de manera que, dados tres puntos distintos sobre ella, cualquiera de ellos está entre los otros dos, algo que no sucede en las geometrías euclídea e hiperbólica.
+	
+	\medskip
+	Para la geometría euclídea, Hilbert selecciona como suficientes e independientes los siguientes: si hay tres puntos en una recta, hay uno y solo uno que está entre los otros dos; para todo par de puntos $A$ y $B$ existe un punto $C$ tal que $B$ está entre $A$ y $C$; y si una recta corta un lado de un triángulo, entonces corta otro lado o pasa por el vértice opuesto, que es el axioma de Pasch. Estos mismos postulados sirven para construir la geometría hiperbólica.
+\end{frame}
+
+% ---------- Frame 4 ----------
+\begin{frame}{El orden en la geometría elíptica}
+	Para la geometría elíptica se toman axiomas análogos, pero formulados en términos de separación de pares de puntos, de la misma manera que se hace en geometría proyectiva. Por ejemplo, en lugar del primer postulado de orden se afirma que, si hay cuatro puntos sobre una recta, pueden distribuirse de manera única en dos pares de modo que cada par separe al otro.
+	
+	\medskip
+	El axioma de Pasch también requiere cuidado: como dos puntos $A$ y $B$ determinan dos segmentos sobre una recta elíptica, es necesario definir el triángulo impidiendo que tenga ángulos superiores a dos rectos. Así, $ABC$ es un triángulo, pero $A'B'C'$ no lo es.
+	
+	% IMAGEN SUGERIDA: las figuras 9 y 10 del PDF (triángulo válido vs. no válido).
+	% Se pueden recortar del PDF y colocarlas lado a lado, por ejemplo:
+	% \begin{center}
+		%   \includegraphics[height=0.25\textheight]{fig9.png}\hspace{1cm}
+		%   \includegraphics[height=0.25\textheight]{fig10.png}
+		% \end{center}
+\end{frame}
+
+% ---------- Frame 5 ----------
+\begin{frame}{Tercer grupo: los postulados de congruencia}
+	Los postulados de congruencia, al igual que los de incidencia, están todos en los \emph{Elementos} y sirven simultáneamente para las tres geometrías. Sin embargo, el sentido del postulado de Euclides que establece la igualdad de figuras congruentes (el Axioma 4) deja que desear, y Hilbert lo sustituye por la proposición cuarta del libro primero: si dos triángulos tienen dos lados y el ángulo comprendido iguales, entonces son congruentes.
+	
+	\medskip
+	Este primer teorema de congruencia caracteriza a las geometrías elementales frente a las geometrías riemannianas. En una esfera, un triángulo puede deslizarse sin deformarse hasta coincidir con otro de lados iguales, pero esto no ocurre en cualquier superficie, lo que nos conduce a la noción de curvatura.
+\end{frame}
+
+% ---------- Frame 6 ----------
+\begin{frame}{Congruencia y curvatura de Gauss}
+	Gauss demostró que, sobre una superficie sumergida en el espacio euclídeo de tres dimensiones, la posibilidad de mover cualquier triángulo geodésico, por pequeño que sea, es posible si y solo si la curvatura de Gauss es constante en todos los puntos de la superficie. Esto sucede en la esfera, con curvatura positiva, por lo que existen infinitos planos elípticos caracterizados por el valor de su curvatura, y dos de ellos tienen dominios congruentes solo si comparten la misma curvatura.
+	
+	\medskip
+	El toro ilustra el caso contrario: dos triángulos geodésicos pequeños, uno en la parte exterior y otro en la interior, pueden tener dos lados y el ángulo comprendido iguales y, sin embargo, no ser congruentes, pues uno tiene área mayor y el otro menor que el triángulo plano correspondiente. Por último, el plano euclídeo tiene curvatura nula, mientras que el plano hiperbólico y la seudoesfera tienen curvatura constante negativa.
+	
+	% IMAGEN SUGERIDA: un toro con dos triángulos geodésicos pequeños marcados,
+	% uno en la zona exterior (convexa) y otro en la interior (cóncava).
+	% \begin{center}
+		%   \includegraphics[height=0.28\textheight]{toro_triangulos.png}
+		% \end{center}
+\end{frame}
+
+% ---------- Frame 7 ----------
+\begin{frame}{Cuarto grupo: los postulados de continuidad}
+	El cuarto grupo, en el orden adoptado en el texto, lo constituyen los postulados de continuidad, que son dos. El primero es el postulado de Arquímedes, enunciado por Euclides al comienzo del libro IV; el segundo es el postulado de continuidad de la recta, debido fundamentalmente a Dedekind.
+	
+	\medskip
+	Aunque este segundo postulado se asocia al nombre de Dedekind, su idea clave se encuentra ya en Eudoxo y fue incorporada por Euclides en sus \emph{Elementos} (libro V, Def.~4), lo que muestra que la continuidad es otro ejemplo de una noción antigua que Hilbert precisa y formaliza dentro de su sistema.
+\end{frame}
+
+% ---------- Frame 8 ----------
+\begin{frame}{Quinto grupo: el postulado de las paralelas}
+	El último grupo lo constituye el único postulado de las paralelas, equivalente al quinto postulado de Euclides en el caso euclídeo. Si los postulados de orden se dejan en forma disyuntiva para que sean aptos para las tres clases de geometrías, entonces el postulado de las paralelas es precisamente el que especifica cuál de ellas se tiene: por un punto exterior a una recta se pueden trazar infinitas paralelas (geometría hiperbólica), solo una (euclídea) o ninguna (elíptica).
+	
+	\medskip
+	De aquí se deduce un resultado fundamental: el quinto postulado de Euclides es independiente del conjunto de todos los demás postulados, es decir, no puede demostrarse a partir de ellos. La axiomatización de Hilbert muestra así, con toda claridad, que las tres geometrías elementales comparten casi toda su estructura y se separan únicamente en este último postulado.
+	
+	% IMAGEN SUGERIDA: diagrama de una recta y un punto exterior con
+	% infinitas paralelas / una sola / ninguna (tres paneles).
+	% \begin{center}
+		%   \includegraphics[width=0.85\textwidth]{paralelas_tres_geometrias.png}
+		% \end{center}
 \end{frame}

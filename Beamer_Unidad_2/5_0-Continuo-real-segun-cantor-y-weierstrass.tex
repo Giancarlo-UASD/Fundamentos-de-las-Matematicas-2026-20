@@ -1,4 +1,450 @@
-\begin{frame}
+% ---------- Frame 1 ----------
+\begin{frame}{¿Por qué construir los números reales?}
+	Quien se acerca a las matemáticas elementales puede no darse cuenta de que, comparado con los naturales, los enteros y los racionales, definir los números reales no tiene nada de simple. El salto, tanto conceptual como técnico, que hay que dar al pasar de unos a otros es considerable, y quizás la mejor prueba de ello sea la propia historia.
 	
+	\medskip
+	Hace muchos siglos se descubrió la existencia de segmentos cuya longitud no puede medirse con ningún número racional. Sin embargo, introducir de manera rigurosa entidades matemáticas que bastaran para medir la longitud de cualquier segmento resultó un problema muy difícil. Incluso intentos relativamente modernos de figuras tan destacadas como Bolzano, Hamilton y Weierstrass fueron solo parcialmente rigurosos, y fue con el trabajo de Cantor y Dedekind, a comienzos de la década de 1870, que los reales finalmente llegaron a existir.
+\end{frame}
+
+% ---------- Frame 2 ----------
+\begin{frame}{Qué significa construir los reales y por qué hay más de una construcción}
+	Las dos construcciones más famosas son la de Cantor, mediante sucesiones de Cauchy de números racionales, y la de Dedekind, mediante cortaduras de números racionales. Aun así, estas no han puesto fin a la búsqueda de otras, a pesar de que dos modelos cualesquiera de los axiomas de un cuerpo ordenado completo son isomorfos y, por tanto, no importa con cuál se trabaje. Además, desde un punto de vista constructivo no todos los modelos de los reales son isomorfos, y las diferencias entre las construcciones se vuelven importantes cuando hay que representar los reales en un computador, como ocurre en la demostración automática de teoremas.
+	
+	\medskip
+	Para comparar las construcciones de forma uniforme, se adopta el punto de vista de que toda construcción de los reales se apoya en una \emph{observación} sobre los reales, tratados axiomáticamente, que da una correspondencia biyectiva entre el conjunto de los números reales y un conjunto definido en términos de entidades más simples, normalmente los racionales o los enteros. Ese conjunto se toma entonces como la \emph{definición} de los reales, y sobre él se definen el \emph{orden} y las \emph{operaciones aritméticas}, hasta mostrar finalmente que forma un cuerpo ordenado completo.
+\end{frame}
+
+%==============================================================
+\subsection{Construcción de Weierstraß}
+%==============================================================
+
+% ---------- Frame 3 ----------
+\begin{frame}{La construcción de Weierstrass}
+	Esta construcción no fue publicada por Weierstrass; el documento la parafrasea siguiendo a Tweddle, y se sitúa hacia 1860. Se construyen únicamente los reales positivos $\mathbb{R}_+$.
+	
+	\medskip
+	\textbf{Observación.} Todo número real positivo $a$ puede escribirse como
+	\[
+	a = \sum_{s \in S} s,
+	\]
+	donde $S$ es un multiconjunto (es decir, un conjunto donde los elementos pueden repetirse más de una vez) cuyos elementos son enteros positivos y racionales positivos de la forma $\frac{1}{n}$. Tal presentación no es, por supuesto, única.
+\end{frame}
+
+% ---------- Frame 4 ----------
+\begin{frame}{Weierstrass: los reales}
+	\small
+	\textbf{Los reales.} Consideremos el conjunto $\mathbb{S}$ de todos los multiconjuntos no vacíos $S$ de enteros positivos y racionales positivos de la forma $\frac{1}{n}$ que están \emph{acotados}, en el sentido de que existe $M > 0$ con
+	\[
+	\sum_{s \in S_0} s < M
+	\]
+	para todo submulticonjunto finito $S_0 \subseteq S$ (ser finito significa que el número total de elementos en $S_0$, contando multiplicidades, es finito).
+	
+	\medskip
+	Declaremos que, para dos multiconjuntos $S, T \in \mathbb{S}$, se cumple $S \leq T$ si para todo submulticonjunto finito $S_0 \subseteq S$ existe un submulticonjunto finito $T_0 \subseteq T$ con
+	\[
+	\sum_{s \in S_0} s \leq \sum_{t \in T_0} t.
+	\]
+	
+	\medskip
+	Declaremos $S \sim T$ si se cumplen tanto $S \leq T$ como $T \leq S$. El conjunto $\mathbb{R}_+$ de los números reales positivos se define entonces como $\mathbb{S}/\!\sim$.
+\end{frame}
+
+% ---------- Frame 5 ----------
+\begin{frame}{Weierstrass: orden y aritmética}
+	\small
+	\textbf{Orden.} Para dos números reales $a = [S]$ y $b = [T]$, la relación $a \leq b$ se cumple cuando $S \leq T$.
+	
+	\medskip
+	\textbf{Aritmética.} La suma y la multiplicación de enteros positivos y de racionales positivos de la forma $\frac{1}{n}$ se extienden a $\mathbb{S}$ mediante
+	\[
+	S + T = \{ s + t \mid s \in S,\, t \in T \}
+	\qquad \text{y} \qquad
+	ST = \{ st \mid s \in S,\, t \in T \},
+	\]
+	sujeto a la convención de que se toman en cuenta las multiplicidades y de que cualquier suma o producto que no sea de la forma de un entero o de $\frac{1}{n}$ se reemplaza por un número (necesariamente) finito de elementos de esta forma (no hay una elección canónica, y cualquiera serviría).
+	
+	\medskip
+	La suma y la multiplicación de los números reales $a = [S]$ y $b = [T]$ están dadas por
+	\[
+	a + b = [S + T]
+	\qquad \text{y} \qquad
+	ab = [ST].
+	\]
+	
+	\medskip
+	\textbf{Observación.} Como se señaló, la construcción carece de rigor.
+\end{frame}
+
+%==============================================================
+\subsection{Construcción de Cantor}
+%==============================================================
+
+% ---------- Frame 6 ----------
+\begin{frame}{La idea detrás de la construcción de Cantor}
+	La observación de partida es que todo número real es el límite de una sucesión de números racionales, y que dos sucesiones convergentes $(q_n)$ y $(q_n')$ tienen el mismo límite si y solo si $|q_n - q_n'| \to 0$. De este modo, los números reales pueden pensarse como aquello que las sucesiones de racionales ``alcanzan'' al converger, con la salvedad de que sucesiones distintas pueden describir el mismo número.
+	
+	\medskip
+	Como todavía no disponemos de los reales para hablar de convergencia a un límite, la construcción se apoya en una condición que solo involucra racionales: las sucesiones de Cauchy, en las que $|q_n - q_m|$ se hace menor que cualquier $\varepsilon > 0$ racional cuando $n$ y $m$ son suficientemente grandes. Se identifican entre sí las sucesiones de Cauchy cuya diferencia tiende a $0$, y los números reales se definen como las clases de equivalencia resultantes, $\mathbb{R} = \mathcal{C}/\!\sim$. El orden y las operaciones se definen entonces a partir de las sucesiones, con la suma y el producto realizados término a término.
+\end{frame}
+
+%==============================================================
+\subsubsection{Construcción de $\mathbb{R}$ como anillo}
+%==============================================================
+\begin{frame}
+	\frametitle{Desigualdad triangular y una observación útil}
+	
+	\begin{block}{Observación 1.1 (desigualdad triangular en $\mathbb{Q}$)}
+		Dados $a,b,c\in\mathbb{Q}$, se cumple
+		\[
+		|a-c|\le |a-b|+|b-c|.
+		\]
+	\end{block}
+	
+	\begin{block}{Observación 1.2}
+		Sean $a,b,c\in\mathbb{Q}$ con $a\le c$.
+		\begin{itemize}
+			\item Si $|b-a|\le |c-a|$, entonces $b\le c$.
+			\item Si $|b-a|< |c-a|$, entonces $b< c$.
+		\end{itemize}
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Sucesiones racionales: el anillo $\mathbb{Q}^\infty$}
+	
+	Una \textbf{sucesión en un conjunto $S$} es $(s_n)_n=(s_0,s_1,\dots)$ con cada $s_n\in S$.
+	
+	\medskip
+	Sea $\mathbb{Q}^\infty$ el conjunto de sucesiones en $\mathbb{Q}$. Es un anillo con las operaciones término a término:
+	\[
+	(a_n)_n+(b_n)_n=(a_n+b_n)_n,\qquad (a_n)_n\cdot(b_n)_n=(a_nb_n)_n .
+	\]
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Sucesiones de Cauchy racionales}
+	
+	\begin{definition}[Sucesión de Cauchy racional]
+		Una sucesión $(a_n)_n$ en $\mathbb{Q}$ es \alert{de Cauchy} si
+		\[
+		\forall \varepsilon\in\mathbb{Q},\ \varepsilon>0,\ \ \exists N\in\mathbb{N}\ \ \forall m,n\ge N:\ \ |a_m-a_n|<\varepsilon .
+		\]
+	\end{definition}
+	
+	Equivalentemente: dado $\varepsilon>0$ racional, para todo $m,n$ suficientemente grandes, $|a_m-a_n|<\varepsilon$.
+	
+	\medskip
+	Denotamos por $\mathcal{C}$ el conjunto de sucesiones de Cauchy racionales.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Las sucesiones de Cauchy forman un anillo}
+	
+	\begin{lemma}[Toda sucesión de Cauchy racional está acotada]
+		Dada $(a_n)_n\in\mathcal{C}$, existe $M\in\mathbb{Q}$ tal que $|a_n|\le M$ para todo $n\in\mathbb{N}$.
+	\end{lemma}
+	
+	\begin{block}{Proposición 1.4 (las sucesiones de Cauchy forman un anillo)}
+		$\mathcal{C}$ es un subanillo de $\mathbb{Q}^\infty$.
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Sucesiones nulas y el ideal $\mathcal{N}$}
+	
+	\begin{definition}[Sucesión nula racional]
+		Una sucesión $(a_n)_n$ en $\mathbb{Q}$ es \alert{nula} si
+		\[
+		\forall \varepsilon\in\mathbb{Q},\ \varepsilon>0,\ \ \exists N\in\mathbb{N}\ \ \forall n\ge N:\ \ |a_n|<\varepsilon .
+		\]
+		Denotamos por $\mathcal{N}$ el conjunto de sucesiones nulas racionales.
+	\end{definition}
+	
+	\begin{lemma}
+		Toda sucesión nula racional es de Cauchy: $\mathcal{N}\subset\mathcal{C}$.
+	\end{lemma}
+	
+	\begin{block}{Proposición 1.6 (las sucesiones nulas forman un ideal)}
+		$\mathcal{N}$ es un ideal del anillo $\mathcal{C}$.
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Definición de los números reales}
+	
+	\begin{definition}[Números reales]
+		Definimos el anillo cociente
+		\[
+		\mathbb{R}=\mathcal{C}/\mathcal{N}.
+		\]
+		Un \alert{número real} es un elemento de $\mathbb{R}$, es decir, una clase de la forma $(a_n)_n+\mathcal{N}$ con $(a_n)_n$ sucesión de Cauchy racional.
+	\end{definition}
+	
+	\begin{definition}[Equivalencia de sucesiones de Cauchy]
+		Para $(a_n)_n,(b_n)_n\in\mathcal{C}$ definimos
+		\[
+		(a_n)_n\equiv(b_n)_n \iff (a_n)_n+\mathcal{N}=(b_n)_n+\mathcal{N}.
+		\]
+		Es decir, $(a_n)_n\equiv(b_n)_n$ si y solo si, dado $\varepsilon>0$ racional, $|a_n-b_n|<\varepsilon$ para todo $n$ suficientemente grande. Así, $\mathbb{R}$ es el conjunto de clases de equivalencia bajo $\equiv$.
+	\end{definition}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{$\mathbb{Q}$ dentro de $\mathbb{R}$}
+	
+	Existe una inyección
+	\[
+	\mathbb{Q}\longrightarrow\mathbb{R},\qquad a\longmapsto (a)_n+\mathcal{N},
+	\]
+	donde $(a)_n$ es la sucesión constante cuyos términos son todos iguales a $a$.
+	
+	\medskip
+	Identificando cada $a$ con su imagen, consideramos a $\mathbb{Q}$ como subanillo de $\mathbb{R}$.
+	
+	\medskip
+	El nombre estándar de $\mathbb{R}$ es el \alert{cuerpo de los números reales}; se verifica que es un cuerpo en la sección siguiente.
+	
+\end{frame}
+
+%==============================================================
+\subsubsection{La relación de orden en $\mathbb{R}$}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Tricotomía del orden}
+	
+	\begin{block}{Proposición 2.1 (tricotomía)}
+		Dadas $(a_n)_n,(b_n)_n\in\mathcal{C}$, se cumple \alert{exactamente una} de las siguientes condiciones:
+		\begin{enumerate}
+			\item[(a)] Existe $\varepsilon\in\mathbb{Q}$, $\varepsilon>0$, tal que $a_n+\varepsilon<b_n$ para todo $n$ suficientemente grande.
+			\item[(b)] $(a_n)_n\equiv(b_n)_n$.
+			\item[(c)] Existe $\varepsilon\in\mathbb{Q}$, $\varepsilon>0$, tal que $a_n>b_n+\varepsilon$ para todo $n$ suficientemente grande.
+		\end{enumerate}
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Orden total en $\mathbb{R}$}
+	
+	\begin{definition}[Orden en $\mathbb{R}$]
+		Definimos el orden $\le$ en $\mathbb{R}$ por
+		\[
+		(a_n)_n+\mathcal{N} \;<\; (b_n)_n+\mathcal{N} \iff \text{se cumple (a)}.
+		\]
+		Análogamente, $(a_n)_n+\mathcal{N} > (b_n)_n+\mathcal{N}$ si y solo si se cumple (c), y la igualdad equivale a (b).
+	\end{definition}
+	
+	Este orden está bien definido y es un \alert{orden total}.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{$\mathbb{R}$ es un cuerpo}
+	
+	\begin{theorem}[Teorema 2.2]
+		El anillo $\mathbb{R}$ es un cuerpo.
+	\end{theorem}
+	
+	\medskip
+	Por lo tanto, $\mathbb{R}$ es un conjunto con suma, producto y un orden total; las dos operaciones le dan estructura de cuerpo, y además es un conjunto totalmente ordenado.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Densidad de $\mathbb{Q}$ en $\mathbb{R}$}
+	
+	\begin{theorem}[Teorema 2.3: densidad de los racionales]
+		Dados $x,y\in\mathbb{R}$ con $x<y$, existe $c\in\mathbb{Q}$ tal que
+		\[
+		x<c<y.
+		\]
+	\end{theorem}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Compatibilidad del orden y propiedad arquimediana}
+	
+	\begin{block}{Observación 2.4 (preservación del orden)}
+		Sean $x,y,z\in\mathbb{R}$. Entonces:
+		\begin{enumerate}
+			\item[(1)] Si $x<y$, entonces $x+z<y+z$.
+			\item[(2)] Si $x<y$ y $z\ge 0$, entonces $xz\le yz$.
+		\end{enumerate}
+	\end{block}
+	
+	\begin{theorem}[Teorema 2.5: propiedad arquimediana]
+		Dados números reales positivos $x$ e $y$, existe $n\in\mathbb{N}$ tal que
+		\[
+		nx\ge y.
+		\]
+	\end{theorem}
+	
+\end{frame}
+
+%==============================================================
+\subsubsection{La completitud de $\mathbb{R}$}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Valor absoluto y sucesiones de Cauchy reales}
+	
+	Para $x\in\mathbb{R}$ definimos
+	\[
+	|x|=\begin{cases} x & \text{si } x\ge 0,\\ -x & \text{si } x\le 0.\end{cases}
+	\]
+	
+	\begin{definition}[Sucesión de Cauchy real]
+		Una sucesión $(x_n)_n$ en $\mathbb{R}$ es \alert{de Cauchy} si, para todo $\varepsilon\in\mathbb{R}$ con $\varepsilon>0$, existe $N\in\mathbb{N}$ tal que
+		\[
+		|x_m-x_n|<\varepsilon\quad\text{para todos } m,n\ge N .
+		\]
+	\end{definition}
+	
+	\medskip
+	\textbf{Pregunta:} ¿qué obtenemos si repetimos la construcción con $\mathbb{R}$ en lugar de $\mathbb{Q}$? Resultará ser, otra vez, una copia de $\mathbb{R}$.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Espacios métricos}
+	
+	\begin{definition}[Espacio métrico]
+		Un \alert{espacio métrico} es un conjunto $X$ con una función $d:X\times X\to\mathbb{R}$ (la \emph{distancia}) tal que:
+		\begin{itemize}
+			\item \textbf{Positividad:} $d(x,y)\ge 0$, y $d(x,y)=0$ si y solo si $x=y$.
+			\item \textbf{Simetría:} $d(x,y)=d(y,x)$.
+			\item \textbf{Desigualdad triangular:} $d(x,z)\le d(x,y)+d(y,z)$.
+		\end{itemize}
+		para todos $x,y,z\in X$.
+	\end{definition}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Sucesiones de Cauchy y convergencia en un espacio métrico}
+	
+	Sea $X$ un espacio métrico.
+	
+	\begin{definition}[Cauchy y convergencia]
+		\begin{itemize}
+			\item $(x_n)_n$ es \alert{de Cauchy} en $X$ si, dado $\varepsilon>0$ real, $d(x_m,x_n)<\varepsilon$ para todo $m,n$ suficientemente grandes.
+			\item $(x_n)_n$ \alert{converge} a $x\in X$ si, dado $\varepsilon>0$ real, $d(x_n,x)<\varepsilon$ para todo $n$ suficientemente grande. Se dice entonces que $(x_n)_n$ es convergente.
+		\end{itemize}
+	\end{definition}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Unicidad del límite y convergente $\Rightarrow$ Cauchy}
+	
+	\begin{block}{Observación 3.1 (unicidad del límite)}
+		Dada una sucesión convergente $(x_n)_n$ en un espacio métrico $X$, existe a lo más un $x\in X$ al que converge.
+	\end{block}
+	
+	Cuando $(x_n)_n$ converge a $x$, llamamos a $x$ el \alert{límite} de $(x_n)_n$ y escribimos $x=\lim_n x_n$.
+	
+	\begin{block}{Observación 3.2}
+		En un espacio métrico $X$, toda sucesión convergente es una sucesión de Cauchy.
+	\end{block}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Completitud}
+	
+	\begin{definition}[Espacio métrico completo]
+		Un espacio métrico $X$ es \alert{completo} si toda sucesión de Cauchy en $X$ es convergente.
+	\end{definition}
+	
+	\medskip
+	\textbf{$\mathbb{Q}$ no es completo.} Consideramos a $\mathbb{Q}$ como espacio métrico con $d(a,b)=|a-b|$. Existe una sucesión de Cauchy racional $(a_n)_n$ con $\lim_n a_n=\sqrt{2}$, y como $\sqrt{2}\notin\mathbb{Q}$, el espacio $\mathbb{Q}$ no es completo.
+	
+	\medskip
+	Consideramos también a $\mathbb{R}$ como espacio métrico con $d(x,y)=|x-y|$.
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Completitud de $\mathbb{R}$}
+	
+	\begin{theorem}[Teorema 3.3: completitud de los reales]
+		Como espacio métrico, $\mathbb{R}$ es completo. Es decir, toda sucesión de Cauchy real es convergente.
+	\end{theorem}
+	
+	\begin{corollary}[Corolario 3.4: criterio de Cauchy]
+		Una sucesión $(x_n)_n$ en $\mathbb{R}$ es convergente si y solo si es una sucesión de Cauchy.
+	\end{corollary}
+	
+\end{frame}
+
+%==============================================================
+\subsubsection{La propiedad del supremo}
+%==============================================================
+
+\begin{frame}
+	\frametitle{Cotas superiores e inferiores}
+	
+	\begin{definition}[Cotas]
+		Dado $S\subseteq\mathbb{R}$, una \alert{cota superior} de $S$ es un número real $b$ tal que $s\le b$ para todo $s\in S$. La noción de \alert{cota inferior} se define de forma análoga.
+	\end{definition}
+	
+	\begin{example}
+		El conjunto $T=\{a\in\mathbb{Q} : a^2<2\}$ tiene cotas superiores en $\mathbb{Q}$ (por ejemplo, $2$ y $3/2$), pero \alert{no} tiene cota superior mínima en $\mathbb{Q}$. En $\mathbb{R}$ sí la tiene.
+	\end{example}
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Propiedad de la cota superior mínima}
+	
+	\begin{theorem}[Teorema 4.1: propiedad del supremo]
+		Todo subconjunto no vacío de $\mathbb{R}$ con una cota superior tiene una \alert{cota superior mínima} (supremo).
+	\end{theorem}
+	
+	\medskip
+	Considerando el conjunto $\{-s : s\in S\}$, el teorema implica que todo subconjunto no vacío de $\mathbb{R}$ con una cota inferior tiene una \alert{cota inferior máxima} (ínfimo).
+	
+\end{frame}
+
+%--------------------------------------------------------------
+\begin{frame}
+	\frametitle{Sucesiones monótonas acotadas}
+	
+	\begin{definition}[Sucesiones monótonas]
+		Una sucesión $(x_n)_n$ en $\mathbb{R}$ es
+		\begin{itemize}
+			\item \alert{monótonamente creciente} si $x_m\le x_n$ siempre que $m\le n$;
+			\item \alert{acotada superiormente} si el conjunto $\{x_n : n\in\mathbb{N}\}$ tiene una cota superior.
+		\end{itemize}
+		Los términos \emph{monótonamente decreciente} y \emph{acotada inferiormente} se definen de forma análoga.
+	\end{definition}
+	
+	\begin{theorem}[Teorema 4.2: convergencia de sucesiones monótonas acotadas]
+		Toda sucesión monótonamente creciente y acotada superiormente converge. (Un resultado similar vale para sucesiones decrecientes acotadas inferiormente.)
+	\end{theorem}
 	
 \end{frame}

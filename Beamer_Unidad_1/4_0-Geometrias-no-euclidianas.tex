@@ -1,4 +1,121 @@
-\begin{frame}
+% ---------- Frame 1 ----------
+\begin{frame}{Euclides y los cinco postulados}
+	Hacia el año 300 a.\,C., Euclides escribió los \emph{Elementos}, una de las obras más famosas jamás escritas. Allí parte de cinco postulados: trazar una recta entre dos puntos cualesquiera, prolongar una recta finita de manera continua, describir un círculo con cualquier centro y distancia, y aceptar que todos los ángulos rectos son iguales entre sí.
 	
+	\medskip
+	El quinto postulado tiene un carácter muy distinto. Afirma que si una recta que cae sobre otras dos forma ángulos interiores del mismo lado cuya suma es menor que dos rectos, entonces esas dos rectas, prolongadas indefinidamente, se encuentran de ese lado. Su enunciado es más largo y menos evidente que el de los otros cuatro, y esa diferencia marcará la historia que sigue.
+\end{frame}
+
+% ---------- Frame 2 ----------
+\begin{frame}{Un postulado bajo sospecha}
+	El propio Euclides parece haber percibido que el quinto postulado no era como los demás, pues intentó evitarlo todo lo posible: las primeras 28 proposiciones de los \emph{Elementos} se demuestran sin usarlo. Otra circunstancia llamativa es que muchos intentos posteriores de demostrarlo, hechos durante siglos, suponían de manera tácita que las rectas eran infinitas.
 	
+	\medskip
+	Proclo (410--485) escribió un comentario sobre los \emph{Elementos} en el que criticó los intentos previos, en particular una falsa prueba de Ptolomeo, aunque terminó ofreciendo una demostración errónea propia. Su contribución más duradera fue señalar una proposición equivalente al quinto postulado, que hoy se conoce como axioma de Playfair, por la difusión que le dio John Playfair en 1795.
+	
+	\begin{block}{Axioma de Playfair}
+		Dada una recta y un punto exterior a ella, existe una única recta que pasa por el punto y es paralela a la dada.
+	\end{block}
+\end{frame}
+
+% ---------- Frame 3 ----------
+\begin{frame}{Demostraciones que ocultaban una suposición}
+	Durante largos periodos se creyó haber demostrado el postulado, y casi siempre el error consistía en introducir alguna propiedad aparentemente obvia que resultaba ser, en realidad, equivalente al propio postulado. Un ejemplo es la ``prueba'' de Wallis en 1663, quien supuso que para cada triángulo existe otro semejante de magnitud arbitraria. No demostró el quinto postulado, sino que mostró que era equivalente a esa afirmación.
+	
+	\medskip
+	Aun así, estos intentos fallidos fueron valiosos, porque fueron aclarando qué enunciados dependían realmente del quinto postulado. El trabajo más importante de este tipo apareció con Girolamo Saccheri, quien cambió de estrategia: en lugar de buscar una demostración directa, supuso falso el postulado y trató de llegar a una contradicción.
+\end{frame}
+
+% ---------- Frame 4 ----------
+\begin{frame}{El cuadrilátero de Saccheri}
+	Saccheri consideró un cuadrilátero con dos lados iguales y perpendiculares a la base, y demostró, usando solo resultados válidos sin el quinto postulado (proposiciones 4 y 8 del libro I), que los ángulos de la cima eran iguales. Quedaban entonces tres posibilidades para esos ángulos, que él llamó hipótesis del ángulo obtuso, del ángulo agudo y del ángulo recto.
+	
+	\begin{block}{Las tres hipótesis de Saccheri}
+		Los ángulos de la cima son (a) mayores que $90^\circ$, (b) menores que $90^\circ$ o (c) iguales a $90^\circ$. La hipótesis (c) equivale al quinto postulado de Euclides.
+	\end{block}
+	
+	% IMAGEN SUGERIDA: figura del cuadrilátero de Saccheri (ABCD con base AB y
+	% cima DC, con las diagonales trazadas), como aparece en el PDF de MacTutor.
+	% \begin{center}
+		%   \includegraphics[height=0.3\textheight]{saccheri.png}
+		% \end{center}
+\end{frame}
+
+% ---------- Frame 5 ----------
+\begin{frame}{Saccheri: contradicción y error}
+	Saccheri probó que la hipótesis del ángulo obtuso implicaba el quinto postulado y, por tanto, obtuvo una contradicción. Luego estudió la hipótesis del ángulo agudo y fue deduciendo teoremas de lo que hoy reconocemos como geometría no euclidiana, sin darse cuenta de lo que hacía.
+	
+	\medskip
+	Finalmente creyó haber llegado a una contradicción al afirmar que la hipótesis del ángulo agudo obligaba a la existencia de un ``punto en el infinito'' que estaría a la vez en dos rectas. Su razonamiento no era válido, de modo que dejó pasar, casi sin saberlo, una descripción coherente de una geometría distinta.
+\end{frame}
+
+% ---------- Frame 6 ----------
+\begin{frame}{Lambert y Legendre}
+	En 1766, Lambert siguió un camino similar al de Saccheri, aunque no cayó en su mismo error. Investigó la hipótesis del ángulo agudo y observó un hecho notable: en esa geometría la suma de los ángulos de un triángulo disminuye a medida que crece su área.
+	
+	\medskip
+	Legendre dedicó cuarenta años de su vida al problema de las paralelas y recogió sus trabajos en apéndices a las sucesivas ediciones de sus \emph{Éléments de Géométrie}. Demostró que el quinto postulado equivale a que la suma de los ángulos de un triángulo sea de dos rectos, y probó, como Saccheri, que esa suma no puede ser mayor, apoyándose otra vez en que las rectas son infinitas. Para descartar que fuera menor supuso que por cualquier punto interior a un ángulo pasa una recta que corta ambos lados, otra proposición equivalente al postulado que él no advirtió.
+\end{frame}
+
+% ---------- Frame 7 ----------
+\begin{frame}{El escándalo de la geometría elemental}
+	Hacia 1767, la geometría elemental estaba tan envuelta en el problema de las paralelas que D'Alembert llegó a calificarlo como el escándalo de la geometría elemental. Más de dos mil años después de Euclides, nadie había logrado demostrar el postulado ni mostrar que fuera imposible hacerlo.
+	
+	\medskip
+	Quien comprendió realmente el problema fue Gauss. Empezó a trabajar en el quinto postulado en 1792, con apenas quince años, y hacia 1813 había avanzado poco. Pero en 1817 estaba convencido de que el postulado era independiente de los otros cuatro, y de que podía construirse una geometría con más de una paralela a una recta dada por un punto. Sin embargo, no publicó nada, pues temía la polémica que provocaría contradecir la idea, defendida por Kant, de que la geometría euclídea era una necesidad inevitable del pensamiento.
+\end{frame}
+
+% ---------- Frame 8 ----------
+\begin{frame}{János Bolyai}
+	Gauss discutió la teoría de las paralelas con su amigo Farkas Bolyai, quien había cometido varias pruebas falsas del postulado y enseñó matemáticas a su hijo János. Pese a las advertencias de su padre, János también se dedicó al problema.
+	
+	\medskip
+	En 1823 escribió a su padre que había descubierto cosas tan maravillosas que estaba asombrado, y que de la nada había creado un mundo nuevo. Tardó aún unos años en ponerlo por escrito, y su trabajo apareció como un apéndice de 24 páginas al libro de su padre, publicado en 1832. Cuando Farkas se lo mostró a Gauss, este elogió a János como un genio, pero le dijo que no podía alabar el trabajo porque equivaldría a alabarse a sí mismo, ya que él había llegado mucho antes a los mismos resultados. Aunque seguramente era cierto, esta respuesta devastó a Bolyai, que acabó publicando muy poco más.
+\end{frame}
+
+% ---------- Frame 9 ----------
+\begin{frame}{Lobachevsky}
+	Tampoco Lobachevsky recibió el reconocimiento que merecía. Publicó su trabajo sobre geometría no euclidiana en 1829 en el \emph{Kazan Messenger}, una revista local en ruso, de modo que casi nadie fuera de Kazán llegó a leerlo. Un artículo en francés en el \emph{Journal} de Crelle, en 1837, tampoco ayudó, y su folleto de 1840, \emph{Investigaciones geométricas sobre la teoría de las paralelas}, de 61 páginas, no consiguió que la comunidad matemática aceptara unas ideas tan revolucionarias.
+	
+	\begin{block}{Postulado de las paralelas de Lobachevsky}
+		Existen dos rectas que pasan por un punto dado y son paralelas a una recta dada.
+	\end{block}
+	
+	Lobachevsky sustituyó así el quinto postulado de Euclides y desarrolló una trigonometría coherente en esta geometría, en la que los triángulos tienden a comportarse como en la euclídea cuando son pequeños.
+	
+	% IMAGEN SUGERIDA: el diagrama de Lobachevsky (rectas AC y AD que dividen
+	% las rectas por A en cortantes y no cortantes), del PDF de MacTutor.
+	% \begin{center}
+		%   \includegraphics[height=0.25\textheight]{lobachevsky.png}
+		% \end{center}
+\end{frame}
+
+% ---------- Frame 10 ----------
+\begin{frame}{Riemann y una geometría sin paralelas}
+	En 1854, Riemann, que se había doctorado bajo la supervisión de Gauss, pronunció su conferencia inaugural, en la que reformuló todo el concepto de geometría al verla como un espacio con suficiente estructura para medir longitudes. Esta lección no se publicó hasta 1868, dos años después de su muerte, pero tuvo una enorme influencia en el desarrollo de la matemática.
+	
+	\medskip
+	Riemann también discutió brevemente una geometría ``esférica'' en la que por un punto $P$ exterior a una recta $AB$ no pasa ninguna paralela. De este modo aparecía un segundo tipo de geometría no euclidiana, que se oponía al quinto postulado en el otro sentido, no con muchas paralelas, sino con ninguna.
+\end{frame}
+
+% ---------- Frame 11 ----------
+\begin{frame}{El problema de la consistencia: Beltrami}
+	Quedaba una cuestión por resolver. Ni Bolyai ni Lobachevsky habían demostrado que sus geometrías fueran consistentes, y el hecho de que no apareciera ninguna contradicción no bastaba para excluir que más adelante surgiera una. En 1868, Beltrami dio un paso decisivo al publicar un ensayo con un modelo de la geometría no euclidiana bidimensional en el interior de la geometría euclídea tridimensional.
+	
+	\medskip
+	El modelo se construye sobre la superficie de revolución de una tractriz alrededor de su asíntota, la llamada seudoesfera. Era un modelo incompleto, pero daba una respuesta de fondo: reducía la consistencia de la geometría no euclidiana a la de los axiomas de Euclides, por lo que el quinto postulado no podía demostrarse a partir de los demás.
+	
+	% IMAGEN SUGERIDA: dibujo de la seudoesfera junto con la curva tractriz que
+	% la genera (el PDF de MacTutor incluye un enlace a una imagen de ambas).
+	% \begin{center}
+		%   \includegraphics[height=0.28\textheight]{seudoesfera.png}
+		% \end{center}
+\end{frame}
+
+% ---------- Frame 12 ----------
+\begin{frame}{Klein y las tres geometrías}
+	El trabajo de Beltrami fue completado por Klein en 1871. Basándose en la noción de distancia que Cayley había definido en 1859 mediante una definición proyectiva generalizada, Klein construyó modelos no solo de la geometría de Bolyai y Lobachevsky, sino también de la esférica de Riemann.
+	
+	\medskip
+	Klein mostró que existen básicamente tres tipos de geometría. En el hiperbólico de Bolyai y Lobachevsky, las rectas tienen dos puntos infinitamente distantes; en el esférico de Riemann, no tienen ninguno (o, más precisamente, tienen puntos infinitamente distantes imaginarios); y la geometría euclídea es el caso límite entre ambas, en el que los dos puntos coinciden. Así, la historia que comenzó con la desconfianza de Euclides ante su propio quinto postulado terminó con una visión unificada de las geometrías posibles.
 \end{frame}

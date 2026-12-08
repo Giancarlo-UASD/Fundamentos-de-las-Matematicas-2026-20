@@ -1,229 +1,235 @@
-% ==============================================================================
-\subsubsection{Descripción de un área simple de la matemática pura.}
-% ==============================================================================
-
-\begin{frame}{Elementos Primitivos y Relación}
-	Vamos ahora a explorar un sistema axiomático formal y sus demostraciones.
+% ---------- Frame 1 ----------
+\begin{frame}{Una simple área de la matemática pura}
+	Vamos ahora a explorar un sistema axiomático formal y sus demostraciones. Se entiende $a=b$ como $a$ y $b$ son el mismo elemento.
 	
-	\begin{block}{Elementos Primitivos y Relación}
-		Un conjunto $K$ de elementos no definidos $a, b, c, \dots$ y una relación diádica no definida $R$ conectando ciertos pares de elementos que satisfacen los siguientes $4$ postulados.
+	\begin{itemize}
+		\item Un conjunto $K$ de elementos no definidos $a, b, c, \dots$ y una relación diádica no definida $R$ constando de ciertos pares de elementos que satisfacen los siguientes 4 postulados:
+	\end{itemize}
+	
+	\begin{block}{Postulados}
+		\textbf{(P1)} Si $a \neq b$, entonces $aRb$ o $bRa$.\\[0.4em]
+		\textbf{(P2)} Si $aRb$, entonces $a \neq b$.\\[0.4em]
+		\textbf{(P3)} Si $aRb$ y $bRc$, entonces $aRc$.\\[0.4em]
+		\textbf{(P4)} $K$ consiste de exactamente 4 elementos distintos.
 	\end{block}
 	
-	\begin{alertblock}{Postulados del Sistema}
-		\begin{itemize}
-			\item[\textbf{($P_1$)}] Si $a \neq b$, entonces $aRb$ o $bRa$.
-			\item[\textbf{($P_2$)}] Si $aRb$, entonces $a \neq b$.
-			\item[\textbf{($P_3$)}] Si $aRb$ y $bRc$, entonces $aRc$.
-			\item[\textbf{($P_4$)}] $K$ consiste exactamente de $4$ elementos distintos.
-		\end{itemize}
-	\end{alertblock}
-	\textit{Se entiende $a = b$ como que $a$ y $b$ son el mismo elemento. y $aRb$ como que $a$ está relacionado con $b$}
+	Demostraremos teoremas $T_1, T_2, \dots$ e introduciremos definiciones $D_1, D_2, \dots$
 \end{frame}
 
-% ==============================================================================
-\subsubsection{Teoremas de un área simple de la matemática pura.}
-% ==============================================================================
-
-\begin{frame}{Teorema 1}
-	\begin{block}{Teorema 1 ($T_1$)}
+% ---------- Frame 2 ----------
+\begin{frame}{Teorema $T_1$}
+	\begin{block}{$T_1$}
 		Si $aRb$, entonces $b \cancel{R} a$.
 	\end{block}
 	
-	\begin{proof}
-		Supongamos que $aRb$ y $bRa$.
-		\begin{enumerate}
-			\item Por $P_3$, como $aRb$ y $bRa$, se sigue que $aRa$.
-			\item Sin embargo, por $P_2$, $aRb$ implica que $a \neq b$, y aplicado a $aRa$ exigiría $a \neq a$, lo cual contradice la propiedad reflexiva de la identidad ($a = a$).
-		\end{enumerate}
-		Se sigue el teorema por \textit{reductio ad absurdum}.
-	\end{proof}
+	\begin{block}{Demostración}
+		Supongamos que $aRb$ y $bRa$, entonces por P3 $aRa$, pero esto contradice P2 y se sigue el teorema por \emph{reductio ad absurdum}.
+	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 2}
-	\begin{block}{Teorema 2 ($T_2$)}
-		Si $aRb$ y $c \in K$, entonces $cRb$ o $aRc$.
+% ---------- Frame 3 ----------
+\begin{frame}{Teorema $T_2$}
+	\begin{block}{$T_2$}
+		Si $aRb$ y $c \in K$, entonces $aRc$ o $cRb$.
 	\end{block}
 	
-	\begin{proof}
-		Sea $c \in K$. Si $c = a$, la afirmación es inmediata. Si $c \neq a$ tenemos:
-		\begin{enumerate}
-			\item Por $P_1$, para el par $a, c$ tenemos que $aRc$ o $cRa$.
-			\item Si $aRc$, terminamos la demostración.
-			\item Si $cRa$, puesto que tenemos por hipótesis $aRb$, aplicamos $P_3$ a $cRa$ y $aRb$, lo cual implica $cRb$.
-		\end{enumerate}
-		En ambos casos se cumple $cRb$ o $aRc$, lo cual culmina la demostración.
-	\end{proof}
+	\begin{block}{Demostración}
+		Si $c = a$, entonces $cRb$ y terminamos. Si $c \neq a$, entonces por P1 tenemos $aRc$ o $cRa$. En el segundo caso, como $cRa$ y $aRb$, entonces por P3 $cRb$, lo cual culmina la demostración.
+	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 3 (Parte 1)}
-	\begin{block}{Teorema 3 ($T_3$)}
+% ---------- Frame 4 ----------
+\begin{frame}{Teorema $T_3$}
+	\begin{block}{$T_3$}
 		Hay al menos un elemento en $K$ que no está relacionado mediante $R$ con ningún elemento de $K$.
 	\end{block}
 	
-	\begin{proof}
-		Supongamos con el propósito de llegar a una contradicción que todo elemento de $K$ está $R$-relacionado con alguno.
-		\begin{itemize}
-			\item Sea $a \in K$. Luego existe $b \in K$ con $aRb$. Por $P_2$, $a \neq b$ ($2$ elementos distintos).
-			\item Bajo nuestra suposición, existe $c \in K$ con $bRc$. Como $aRb$ y $bRc$, $P_3$ implica $aRc$. Por $P_2$, $a \neq c$ y $b \neq c$ ($3$ elementos distintos $a, b, c$).
-			\item Nuevamente, existe $d \in K$ con $cRd$. Por $P_3$, $aRc \land cRd \implies aRd$, y $bRc \land cRd \implies bRd$. Por $P_2$, $a \neq d, b \neq d, c \neq d$ ($4$ elementos distintos $a, b, c, d$).
-		\end{itemize}
-	\end{proof}
-\end{frame}
-
-\begin{frame}{Teorema 3 (Parte 2)}
-	\begin{proof}[Demostración (continuación)]
-		\begin{itemize}
-			\item Bajo nuestra suposición, existe $e \in K$ con $dRe$.
-			\item Por $P_3$, $aRd \land dRe \implies aRe$.
-			\item Análogamente por $P_3$, $bRd \land dRe \implies bRe$, y $cRd \land dRe \implies cRe$.
-			\item Luego por $P_2$, tenemos $a \neq e, b \neq e, c \neq e, d \neq e$.
-			\item Por lo que $a, b, c, d$ y $e$ son $5$ elementos distintos de $K$.
-		\end{itemize}
-		¡Contradicción con $P_4$ (que establece que $K$ consiste exactamente de $4$ elementos)!
+	\begin{block}{Demostración}
+		\small
+		Supongamos, con el propósito de llegar a una contradicción, que todo elemento de $K$ está $R$-relacionado con alguno. Sea $a \in K$, luego existe $b \in K$ con $aRb$. P2 implica que $a \neq b$, luego $a$ y $b$ son dos elementos distintos de $K$.
 		
-		Por lo que el teorema queda demostrado por \textit{reductio ad absurdum}.
-	\end{proof}
+		\medskip
+		Nuevamente bajo nuestra suposición, existe $c \in K$ con $bRc$, y como $aRb$ y $bRc$, P3 implica $aRc$, luego P2 implica $a \neq c$ y $b \neq c$, por lo que $a, b$ y $c$ son 3 elementos distintos de $K$.
+	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 4 y Definición 1}
-	\begin{block}{Teorema 4 ($T_4$)}
+% ---------- Frame 5 ----------
+\begin{frame}{Teorema $T_3$ (continuación)}
+	\begin{block}{Demostración (continuación)}
+		\small
+		Bajo nuestra suposición, existe $d \in K$ con $cRd$. Como $aRc$ y $cRd$, P3 implica que $aRd$. Como $bRc$ y $cRd$, P3 implica $bRd$. Luego, por P2 tenemos $a \neq d$, $b \neq d$ y $c \neq d$, por lo que $a, b, c$ y $d$ son 4 elementos distintos de $K$.
+		
+		\medskip
+		Bajo nuestra suposición, existe $e \in K$ con $dRe$. Como $aRd$ y $dRe$, P3 implica $aRe$. Como $bRd$ y $dRe$, tenemos $bRe$. Como $cRd$ y $dRe$, tenemos por P3 $cRe$. Luego por P2 tenemos $a \neq e$, $b \neq e$, $c \neq e$, $d \neq e$, por lo que $a, b, c, d$ y $e$ son 5 elementos distintos de $K$, contradiciendo P4, por lo que el teorema queda demostrado por \emph{reductio ad absurdum}.
+	\end{block}
+\end{frame}
+
+% ---------- Frame 6 ----------
+\begin{frame}{Teorema $T_4$}
+	\begin{block}{$T_4$}
 		Existe exactamente un elemento de $K$ que no está $R$-relacionado con ningún otro.
 	\end{block}
-	\begin{proof}
-		Por $T_3$, existe al menos un elemento no $R$-relacionado con ningún otro. Llamemos $a$ a tal elemento. Luego, si $b \neq a$, por $P_1$ tenemos $aRb$ o $bRa$.
-		Por hipótesis sobre $a$, no puede darse $aRb$, por lo que debemos tener $bRa$. Esto garantiza que el elemento es único.
-	\end{proof}
 	
-	\begin{block}{Definición 1 ($D_1$)}
-		Si $bRa$, decimos $aDb$ ($a$ está en relación $D$ con $b$).
+	\begin{block}{Demostración}
+		Por $T_3$, existe al menos un elemento no $R$-relacionado con ningún otro. Llamemos $a$ a tal elemento, luego si $b \neq a$, por P1 tenemos $aRb$ o $bRa$. Por hipótesis, $a \cancel{R} b$, por lo que debemos tener $bRa$, y esto demuestra el teorema.
 	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 5 y Definición 2}
-	\begin{block}{Teorema 5 ($T_5$)}
+% ---------- Frame 7 ----------
+\begin{frame}{Definiciones $D_1$, $D_2$ y teorema $T_5$}
+	\begin{block}{$D_1$}
+		Si $bRa$, decimos $aDb$.
+	\end{block}
+	
+	\begin{block}{$T_5$}
 		Si $aDb$ y $bDc$, entonces $aDc$.
 	\end{block}
-	\begin{proof}
-		Por $D_1$, $aDb \implies bRa$ y $bDc \implies cRb$. Reordenando, tenemos $cRb$ y $bRa$.
-		Por $P_3$, $cRb \land bRa \implies cRa$. Por $D_1$, $cRa \implies aDc$, como queríamos.
-	\end{proof}
 	
-	\begin{block}{Definición 2 ($D_2$)}
+	\begin{block}{Demostración}
+		Por $D_1$, tenemos $bRa$ y $cRb$, por lo tanto P3 implica $cRa$, y por $D_1$ esto es $aDc$, como queríamos.
+	\end{block}
+	
+	\begin{block}{$D_2$}
 		Si $aRb$ y no hay elemento $c \in K$ tal que $aRc$ y $cRb$, entonces decimos $aFb$.
 	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 6}
-	\begin{block}{Teorema 6 ($T_6$)}
+% ---------- Frame 8 ----------
+\begin{frame}{Teorema $T_6$}
+	\begin{block}{$T_6$}
 		Si $aFc$ y $bFc$, entonces $a = b$.
 	\end{block}
-	\begin{proof}
-		Supongamos $a \neq b$. Por $P_1$ tenemos dos casos:
-		\begin{itemize}
-			\item \textbf{Caso $aRb$:} Puesto que $aFc$, $D_2$ implica que $b \cancel{R} c$, pero $bFc \implies bRc$, contradicción.
-			\item \textbf{Caso $bRa$:} Puesto que $bFc$, $D_2$ implica que $a \cancel{R} c$, pero $aFc \implies aRc$, contradicción.
-		\end{itemize}
-		En ambos casos se llega a contradicción. Queda demostrado por \textit{reductio ad absurdum}.
-	\end{proof}
 	
+	\begin{block}{Demostración}
+		Supongamos $a \neq b$, por P1 tenemos dos casos $aRb$ o $bRa$:
+		
+		\medskip
+		\underline{Caso $aRb$:} Puesto que $bFc$, $D_2$ implica que $bRc$, pero esto contradice $aFc$.
+		
+		\medskip
+		\underline{Caso $bRa$:} Puesto que $aFc$, $D_2$ implica que $aRc$, pero esto contradice $bFc$.
+		
+		\medskip
+		Puesto que en ambos casos se llega a una contradicción, el teorema queda demostrado por \emph{reductio ad absurdum}.
+	\end{block}
 \end{frame}
 
-\begin{frame}{Teorema 7}
-	\begin{block}{Teorema 7 ($T_7$)}
+% ---------- Frame 9 ----------
+\begin{frame}{Teorema $T_7$ y definición $D_3$}
+	\begin{block}{$T_7$}
 		Si $aFb$ y $bFc$, entonces $a \cancel{F} c$.
 	\end{block}
-	\begin{proof}
-		Por $D_2$, $aFb \implies aRb$ y $bFc \implies bRc$. Dado que existe $b \in K$ con $aRb$ y $bRc$, por $D_2$ se concluye que $a \cancel{F} c$.
-	\end{proof}
-\end{frame}
-
-\begin{frame}{Definiciones 3 y 4, y Teoremas 8 y 9}
-	\begin{block}{Definición 3 ($D_3$) y Teorema 8 ($T_8$)}
-		\textbf{$D_3$:} Si $aFb$ y $bFc$, decimos que $aGc$.\\
-		\textbf{$T_8$:} Si $aGc$ y $bGc$, entonces $a = b$.
-		\textit{Demostración:} Por $D_3$, existen $d, e$ tales que $aFd \land dFc$ y $bFe \land eFc$. Por $T_6$, $dFc \land eFc \implies d = e$. Luego $aFd \land bFd \implies a = b$ por $T_6$.
+	
+	\begin{block}{Demostración}
+		Por $D_2$, $aRb$ y $bRc$, y esto implica por $D_2$ que $a \cancel{F} c$.
 	\end{block}
 	
-	\begin{block}{Definición 4 ($D_4$) y Teorema 9 ($T_9$)}
-		\textbf{$D_4$:} La relación triádica $B(abc)$ significa $(aRb \land bRc) \lor (cRb \land bRa)$.\\
-		\textbf{$T_9$:} Si $B(abc)$, entonces $B(acb)$ es falso.
-		\textit{Demostración:} Se analizan los dos casos de $D_4$. Por $T_1$ y $P_3$, se prueba la imposibilidad de la disposición $B(acb)$.
+	\begin{block}{$D_3$}
+		Si $aFb$ y $bFc$, decimos que $aGc$.
 	\end{block}
 \end{frame}
 
-% ==============================================================================
-\subsubsection{Observaciones Metamatemáticas e interpretaciones de un área simple de la matemática pura.}
-% ==============================================================================
-
-\begin{frame}{Observaciones sobre un Sistema Axiomático Abstracto}
-	\begin{block}{Métodos de Demostración}
-		Notemos que un patrón común en las demostraciones vistas fue la demostración por contradicción (\textit{reductio ad absurdum}). Esto se debe a que en las etapas iniciales del desarrollo de un sistema axiomático se tienen muy pocos teoremas y postulados con los que trabajar, por lo que los métodos directos son insuficientes.
+% ---------- Frame 10 ----------
+\begin{frame}{Teorema $T_8$ y definición $D_4$}
+	\begin{block}{$T_8$}
+		Si $aGc$ y $bGc$, entonces $a = b$.
 	\end{block}
 	
-	\begin{block}{Propiedades de la Relación $R$}
-		Algunos de los postulados y teoremas se pueden reescribir usando terminología moderna de relaciones:
-		\begin{columns}
-			\begin{column}{0.5\textwidth}
-				\begin{itemize}
-					\item $P_1$: $R$ es una relación conexa en $K$.
-					\item $P_2$: $R$ es irreflexiva en $K$.
-					\item $P_3$: $R$ es transitiva en $K$.
-				\end{itemize}
-			\end{column}
-			\begin{column}{0.5\textwidth}
-				\begin{itemize}
-					\item $T_1$: $R$ es asimétrica en $K$.
-					\item $T_5$: $D$ es transitiva en $K$.
-					\item $T_7$: $F$ es intransitiva en $K$.
-				\end{itemize}
-			\end{column}
-		\end{columns}
+	\begin{block}{Demostración}
+		Por $D_3$, tenemos que $aFd$ y $dFc$ para algún $d \in K$ y $bFe$ y $eFc$ para algún $e \in K$. Como $dFc$ y $eFc$, $T_6$ implica $d = e$, por lo tanto tenemos $aFd$ y $bFd$, nuevamente por $T_6$ esto implica $a = b$.
+	\end{block}
+	
+	\begin{block}{$D_4$}
+		La relación triádica $B(abc)$ significa $(aRb$ y $bRc)$ o $(cRb$ y $bRa)$.
 	\end{block}
 \end{frame}
 
-\begin{frame}{Interpretación 1: Genealógica}
-	\begin{exampleblock}{Modelo Genealógico}
-		Sean los elementos de $K$ cuatro hombres: un hombre, su padre, su abuelo y su bisabuelo. La relación $R$ significa "\textit{es ancestro de}".
-	\end{exampleblock}
-	Esta interpretación satisface los 4 postulados ($P_1-P_4$), por lo que es un \textbf{modelo}. 
+% ---------- Frame 11 ----------
+\begin{frame}{Teorema $T_9$}
+	\begin{block}{$T_9$}
+		Si $B(abc)$, entonces $\not B(acb)$.
+	\end{block}
 	
-	\textbf{Traducción de proposiciones y definiciones:}
+	\begin{block}{Demostración}
+		\small
+		Por $D_4$, tenemos dos casos:
+		
+		\medskip
+		\underline{Caso $aRb$ y $bRc$:} Luego, por $T_1$ tenemos $b \cancel{R} a$ y $c \cancel{R} b$ y estos implican $\cancel{B}(acb)$.
+		
+		\medskip
+		\underline{Caso $cRb$ y $bRa$:} Por $T_1$ tenemos que $b \cancel{R} c$ y $a \cancel{R} b$ y como $cRb$ y $bRa$, P3 implica $cRa$ y por lo tanto $a \cancel{R} c$. En conjunto, $a \cancel{R} c$ y $b \cancel{R} c$ implican $\cancel{B}(acb)$ por $D_4$.
+		
+		\medskip
+		Como en ambos casos $\cancel{B}(acb)$, esto concluye la demostración.
+	\end{block}
+\end{frame}
+
+% ---------- Frame 12 ----------
+\begin{frame}{Observaciones sobre una simple área de las matemáticas puras}
+	Notemos que un patrón común en las demostraciones vistas fue la demostración por contradicción, es decir, \emph{reductio ad absurdum}. Esto se debe a que, en las etapas iniciales del desarrollo de un sistema axiomático, se tienen muy pocos teoremas o postulados con los que trabajar, por lo que los métodos directos son insuficientes.
+	
+	\medskip
+	Algunos de los postulados y teoremas se pueden reescribir usando terminología de relaciones:
+	
 	\begin{itemize}
-		\item \textbf{$T_1$:} Si $a$ es ancestro de $b$, entonces $b$ no es ancestro de $a$.
-		\item \textbf{$T_3$/$T_4$:} Existe exactamente un hombre en $K$ que no es ancestro de nadie en $K$ (el hombre más joven).
-		\item \textbf{$D_1$:} Si $b$ es ancestro de $a$, $a$ es descendiente de $b$. ($T_5$: la relación descendiente es transitiva).
-		\item \textbf{$D_2$:} Si $a$ es ancestro de $b$ y no hay un intermediario $c$, $a$ es el \textit{padre} de $b$.
-		\item \textbf{$T_6$:} Cada hombre tiene a lo mucho un padre en $K$.
-		\item \textbf{$D_3$:} $aGb$ significa $a$ es el \textit{abuelo} de $b$.
+		\item P1: $R$ es una relación conexa en $K$.
+		\item P2: $R$ es irreflexiva en $K$.
+		\item P3: $R$ es transitiva en $K$.
+		\item $T_1$: $R$ es asimétrica en $K$.
+		\item $T_5$: $D$ es transitiva en $K$.
+		\item $T_7$: $F$ es intransitiva en $K$.
 	\end{itemize}
 \end{frame}
 
-\begin{frame}{Otras Interpretaciones y Economía del Método Axiomático}
-	\begin{block}{Otras Interpretaciones Válidas (Modelos)}
-		\begin{itemize}
-			\item \textbf{Interpretación 2 (Geométrica):} $K = \{4 \text{ puntos distintos en una recta horizontal}\}$, $R = \text{\say{está a la derecha de}}$.
-			\item \textbf{Interpretación 3 (Aritmética):} $K = \{1, 2, 3, 4\}$, $R = \text{\say{es menor que} }$.
-			\item \textbf{Interpretación 4 (Geométrica):} $K = \{4 \text{ círculos concéntricos distintos}\}$, $R = \text{\say{está contenido en}}$.
-		\end{itemize}
-	\end{block}
+% ---------- Frame 13 ----------
+\begin{frame}{Interpretación 1: Genealógica}
+	\small
+	Sean los elementos de $K$ 4 hombres: un hombre, su padre, su abuelo y su bisabuelo. La relación $R$ significa ``es ancestro de''. Se puede ver fácilmente que esta interpretación de los elementos de $K$ y la relación $R$ hace que los 4 postulados sean ciertos, i.e. es un modelo. Los teoremas, que ahora son proposiciones verdaderas de nuestra interpretación, así como las definiciones ahora dicen:
 	
-	\begin{alertblock}{Economía Axiomática}
-		Vemos que el método axiomático moderno permite economizar demostraciones, puesto que una vez demostrado un teorema en el sistema abstracto, será cierto en cualquier interpretación que sea un modelo.
-	\end{alertblock}
+	\medskip
+	\begin{itemize}
+		\item[($T_1$)] Si $a$ es ancestro de $b$, entonces $b$ no es ancestro de $a$.
+		\item[($T_2$)] Si $a$ es ancestro de $b$ y si $c$ es uno de los cuatro hombres, entonces $a$ es ancestro de $c$ o $c$ es ancestro de $b$.
+		\item[($T_3$)] Existe al menos un hombre en $K$ que no es ancestro de nadie en $K$.
+		\item[($T_4$)] Existe exactamente un hombre en $K$ que no es ancestro de nadie en $K$.
+	\end{itemize}
 \end{frame}
 
-\begin{frame}{Análisis del sistema axiomático}
-	Una vez seleccionados los términos indefinidos y las proposiciones primarias o axiomas, de un sistema, se suscitan por lo menos tres preguntas importantes:
+% ---------- Frame 14 ----------
+\begin{frame}{Interpretación 1: Genealógica (continuación)}
+	\small
+	\begin{itemize}
+		\item[($D_1$)] Si $b$ es ancestro de $a$, entonces $a$ es descendiente de $b$.
+		\item[($T_5$)] Si $a$ es descendiente de $b$ y $b$ es descendiente de $c$, entonces $a$ es descendiente de $c$.
+		\item[($D_2$)] Si $a$ es ancestro de $b$ y no hay hombre $c$ en $K$ tal que $a$ es ancestro de $c$ y $c$ es ancestro de $b$, entonces $a$ es el padre de $b$.
+		\item[($T_6$)] Cada hombre tiene a lo mucho un padre en $K$.
+		\item[($T_7$)] Si $a$ es el padre de $b$ y $b$ es el padre de $c$, entonces $a$ no es el padre de $c$.
+	\end{itemize}
+\end{frame}
+
+% ---------- Frame 15 ----------
+\begin{frame}{Interpretación 1: Genealógica (continuación)}
+	\small
+	\begin{itemize}
+		\item[($D_3$)] Si $a$ es el padre de $b$ y $b$ es el padre de $c$, entonces $a$ es un abuelo de $c$.
+		\item[($T_8$)] Cada hombre tiene a lo mucho un abuelo.
+		\item[($D_4$)] Si $a$ es ancestro de $b$ y $b$ es ancestro de $c$, o si $c$ es ancestro de $b$ y $b$ es ancestro de $a$, entonces $b$ está entre $a$ y $c$ en la línea de ascendencia.
+		\item[($T_9$)] Si $b$ está entre $a$ y $c$ en la línea de ascendencia, entonces $c$ no está entre $a$ y $b$ en la línea de ascendencia.
+	\end{itemize}
+\end{frame}
+
+% ---------- Frame 16 ----------
+\begin{frame}{Otras interpretaciones}
+	\small
+	\textbf{Interpretación 2: Geométrica.} Si $K$ consiste de 4 puntos distintos en una recta y $R$ significa ``está a la derecha de'', los postulados también se satisfacen.
 	
-	\begin{enumerate}
-		\item ¿Es adecuado el sistema a los fines para los que se ha formulado?
-		
-		\item ¿Son los axiomas realmente independientes, esto es, son algunos de ellos demostrables a partir de los demás?
-		
-		\item ¿Implica el sistema teoremas contradictorios?
-	\end{enumerate}
+	\medskip
+	\textbf{Interpretación 3: Aritmética.} Si $K$ está compuesto por los enteros $1, 2, 3$ y $4$; $R$ es la relación que significa ``es menor que'', entonces se satisfacen los postulados.
 	
-	\bigskip
-	El estudio de estas interrogantes da lugar a tres propiedades fundamentales de los sistemas axiomáticos: la consistencia, la independencia y la completitud.
+	\medskip
+	\textbf{Interpretación 4: Geométrica.} Si $K$ está compuesto de 4 círculos concéntricos distintos, es decir de distintos radios, y $R$ significa ``está contenido en'', entonces también se satisfacen los postulados.
 	
+	\medskip
+	Vemos entonces que el método axiomático moderno permite economizar demostraciones, puesto que una vez demostrado un teorema en el sistema abstracto, este será cierto en cualquier interpretación que sea un modelo.
 \end{frame}
