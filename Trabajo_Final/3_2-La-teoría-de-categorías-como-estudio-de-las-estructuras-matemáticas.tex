@@ -1,0 +1,58 @@
+\subsubsection{Teoría de categorías}
+Las categorías son estructuras algebraicas con múltiples naturalezas complementarias, como geométricas, lógicas, computacionales y combinatorias, al igual que los grupos son estructuras algebraicas multifacéticas. 
+
+\bigskip
+Eilenberg y Mac Lane (1945) introdujeron las categorías de forma puramente auxiliar. Inicialmente, Eilenberg y Mac Lane ofrecieron una definición puramente abstracta de categoría. Otros, comenzando con Grothendieck (1957) y Freyd (1964), optaron, por razones prácticas, por definir las categorías en términos de teoría de conjuntos.
+
+\bigskip
+Veamos la definición original de una categoría:
+
+\textbf{Definición.} Una aplicación \(e\) se llamará una \textit{identidad} si y solo si la existencia de cualquier producto \(e\alpha\) o \(\beta e\) implica que \(e\alpha=\alpha\) y \(\beta e=\beta\).
+
+\bigskip
+\textbf{Definición} (Eilenberg y Mac Lane, 1945). Una categoría \(C\) es un agregado \(\mathbf{Ob}\) de elementos abstractos, llamados los \textit{objetos} de \(C\), y elementos abstractos \(\mathbf{Map}\), llamados las \textit{aplicaciones} de la categoría. Las aplicaciones están sujetas a los siguientes cinco axiomas:
+
+\begin{itemize}
+	\item[(C1)] Dadas tres aplicaciones \(\alpha_1\), \(\alpha_2\) y \(\alpha_3\), el producto triple
+	\[
+	\alpha_3(\alpha_2\alpha_1)
+	\]
+	está definido si y solo si
+	\[
+	(\alpha_3\alpha_2)\alpha_1
+	\]
+	está definido. Cuando cualquiera de ellos está definido, se cumple la ley asociativa
+	\[
+	\alpha_3(\alpha_2\alpha_1)=(\alpha_3\alpha_2)\alpha_1.
+	\]
+	Este producto triple se escribe \(\alpha_3\alpha_2\alpha_1\).
+	
+	\item[(C2)] El producto triple \(\alpha_3\alpha_2\alpha_1\) está definido siempre que ambos productos \(\alpha_3\alpha_2\) y \(\alpha_2\alpha_1\) estén definidos.
+	
+	\item[(C3)] Para cada aplicación \(\alpha\), existe al menos una identidad \(e_1\) tal que \(\alpha e_1\) está definido, y al menos una identidad \(e_2\) tal que \(e_2\alpha\) está definido.
+	
+	\item[(C4)] La aplicación \(e_X\) correspondiente a cada objeto \(X\) es una identidad.
+	
+	\item[(C5)] Para cada identidad \(e\) existe un único objeto \(X\) de \(C\) tal que \(e_X=e\).
+\end{itemize}
+
+\subsubsection{Estructuralismo categórico}
+La discusión filosófica del estructuralismo categórico fue iniciada por Steve Awodey, Elaine Landry, Jean-Pierre Marquis y Colin McLarty en la década de 1990. Aunque la teoría de categorías, entendida como una rama de las matemáticas, ya había sido descrita como una teoría general de las estructuras matemáticas por Mac Lane. Pero, ¿qué se entiende exactamente por estructura en este contexto? 
+
+\bigskip
+Existen dos nociones principales de estructura. La primera, propia de la teoría de conjuntos y modelos, concibe una estructura como una tupla formada por un dominio, relaciones, funciones y elementos distinguidos. La segunda, propia de la teoría de categorías, se basa en los morfismos entre objetos matemáticos, poniendo el énfasis en las relaciones que preservan la estructura más que en la constitución interna de los objetos.
+
+\bigskip
+\bigskip
+\textbf{¿Por qué podría considerarse la teoría de categorías un marco más adecuado para el estructuralismo matemático que otras disciplinas, en particular la teoría de conjuntos tradicional?} 
+
+Segun Awodey, en primer lugar la teoría de conjuntos no es un marco ideal para capturar una comprensión estructuralista de los objetos matemáticos, puesto que está estrechamente ligada a una concepción modeloteórica de las teorías matemáticas, incluyendo la visión de que dichas teorías estudian sus modelos solo hasta el isomorfismo. 
+
+\bigskip
+Una segunda ventaja es que a diferencia de la teoría de modelos estándar, la especificación categórica de los objetos en términos de sus propiedades de mapeo es independiente de la elección de una asignatura particular utilizada para su descripción. En tercer lugar, la teoría de categorías se caracteriza por centrarse en las relaciones entre objetos matemáticos que preservan su estructura interna. 
+
+\bigskip
+\bigskip
+La teoría de categorías se desarrolló como un marco unificador para el estudio de las relaciones entre diferentes estructuras matemáticas, introduciendo varios tipos de mapeos. Un tipo involucra los morfismos entre objetos de la misma categoría. 
+
+Otro tipo importante de mapeos son los functores entre diferentes categorías (un functor entre dos categorías es un mapeo de objetos a objetos y de flechas a flechas que preserva las propiedades categóricas en cuestión), los cuales son cruciales en la teoría de categorías para comparar objetos de diferentes categorías matemáticas.
