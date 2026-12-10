@@ -16,15 +16,36 @@ no nos referimos a ninguna totalidad de propiedades, y la propiedad «ser corso�
 
 nos referimos a una totalidad de cualidades, y la propiedad «todas las cualidades de un gran general» es \emph{impredicativa}. 
 
-\bigskip 
+\bigskip
 
-Otro ejemplo de Russell muestra cómo las propiedades impredicativas pueden llevar a problemas reminiscentes de la paradoja del mentiroso. Supongamos que definimos: «un inglés típico es aquel que posee todas las propiedades que posee la mayoría de los ingleses». Es claro que la mayoría de los ingleses no posee todas esas propiedades, de modo que un inglés típico, según esta definición, debería ser atípico. El problema, según Russell, es que la palabra «típico» ha sido definida por referencia a todas las propiedades y tratada como si fuese ella misma una propiedad.
+Otro ejemplo de Russell muestra cómo las propiedades impredicativas pueden llevar a problemas reminiscentes de la paradoja del mentiroso. Supongamos que definimos: 
+
+\begin{quote}
+	Un inglés típico es aquel que posee todas las propiedades que poseen la mayoría de los ingleses. 
+\end{quote}
+
+Es claro que la mayoría de los ingleses no posee todas esas propiedades, de modo que un inglés típico, según esta definición, debería ser atípico. El problema, según Russell, es que la palabra «típico» ha sido definida por referencia a todas las propiedades y tratada como si fuese ella misma una propiedad.
+
+\bigskip
 
 Russell introdujo la jerarquía ramificada para lidiar con la aparente circularidad de tales definiciones impredicativas. Se debe distinguir entre las propiedades de primer orden, como ser corso, que no se refieren a la totalidad de las propiedades, y considerar que las propiedades de segundo orden se refieren solo a la totalidad de las propiedades de primer orden. Se pueden introducir entonces propiedades de tercer orden, que pueden referirse a la totalidad de las propiedades de segundo orden, y así sucesivamente. Esto elimina claramente todas las circularidades conectadas con las definiciones impredicativas.
 
-Por la misma época, Poincaré llevó a cabo un análisis similar, enfatizando la importancia de las clasificaciones «predicativas» y de no definir elementos de una clase usando una cuantificación sobre esa misma clase (Poincaré 1909). Su ejemplo es el siguiente. Supongamos una colección con elementos $0, 1$ y una operación $+$ que satisface $x+0=x$ y $x+(y+1)=(x+y)+1$. Una propiedad es \emph{inductiva} si vale para $0$ y, cuando vale para $x$, vale para $x+1$. Una definición impredicativa, y potencialmente «peligrosa», sería definir un elemento como \emph{número} si satisface todas las propiedades inductivas. Es fácil mostrar entonces que «ser número» es ella misma una propiedad inductiva, y que $x+y$ es un número si $x, y$ lo son; pero todo el argumento es circular, ya que «ser número» no es predicativa y debe tratarse con sospecha.
+\bigskip
+
+Por la misma época, Poincaré llevó a cabo un análisis similar, enfatizando la importancia de las clasificaciones «predicativas» y de no definir elementos de una clase usando una cuantificación sobre esa misma clase. Su ejemplo es el siguiente. Supongamos una colección con elementos $0, 1$ y una operación $+$ que satisface 
+
+\begin{gather*}
+	x+0=x \\
+	x+(y+1)=(x+y)+1
+\end{gather*}
+
+Una propiedad es \emph{inductiva} si vale para $0$ y, cuando vale para $x$, vale para $x+1$. Una definición impredicativa, y potencialmente «peligrosa», sería definir un elemento como \emph{número} si satisface todas las propiedades inductivas. Es fácil mostrar entonces que «ser número» es ella misma una propiedad inductiva, y que $x+y$ es un número si $x, y$ lo son; pero todo el argumento es circular, ya que «ser número» no es predicativa y debe tratarse con sospecha.
+
+\bigskip
 
 En su lugar, se debe introducir una jerarquía ramificada: los números de orden 1 son los elementos que satisfacen todas las propiedades inductivas de primer orden (las que no se refieren a una totalidad de propiedades); los de orden 2 satisfacen las propiedades inductivas de segundo orden, que pueden referirse a la colección de las de primer orden, y así sucesivamente. Un número de orden $n+1$ es \emph{a fortiori} de orden $n$, pero ya no es posible demostrar sin más que $x+y$ es de orden $n$ cuando $x, y$ lo son. Este ejemplo ilustra las complejidades que introduce la jerarquía ramificada.
+
+\bigskip
 
 Estas complejidades se amplifican si, como Russell y Frege, se definen incluso los números naturales como clases de clases (el número 2 como la clase de todas las clases de individuos con exactamente dos elementos), pues se obtienen otra vez números naturales de distintos órdenes.
 
