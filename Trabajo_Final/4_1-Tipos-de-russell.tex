@@ -2,10 +2,12 @@ La teoría de tipos fue introducida por Russell para lidiar con ciertas contradi
 \[
 F : X \to \mathrm{Pow}(X)
 \]
-(donde $\mathrm{Pow}(X)$ es la clase de subclases de una clase $X$) puede ser sobreyectiva; es decir, $F$ no puede ser tal que todo miembro $b$ de $\mathrm{Pow}(X)$ sea igual a $F(a)$ para algún elemento $a$ de $X$. Esto puede expresarse «intuitivamente» como el hecho de que hay más subconjuntos de $X$ que elementos de $X$. La demostración de este hecho es tan simple y básica que vale la pena darla aquí. Consideremos el siguiente subconjunto de $X$:
+(donde $\mathrm{Pow}(X)$ es la clase de subclases de una clase $X$) puede ser sobreyectiva; es decir, $F$ no puede ser tal que todo miembro $b$ de $\mathrm{Pow}(X)$ sea igual a $F(a)$ para algún elemento $a$ de $X$. Esto puede expresarse «intuitivamente» como el hecho de que hay más subconjuntos de $X$ que elementos de $X$. La demostración de es bastante sencilla. Consideremos el siguiente subconjunto de $X$:
+
 \[
 A = \{x \in X \mid x \notin F(x)\}.
 \]
+
 Este subconjunto no puede estar en el rango de $F$. En efecto, si $A = F(a)$ para algún $a$, entonces
 \begin{align*}
 	a \in F(a) &\iff a \in A \\
@@ -13,30 +15,48 @@ Este subconjunto no puede estar en el rango de $F$. En efecto, si $A = F(a)$ par
 \end{align*}
 lo cual es una contradicción.
 
-Conviene hacer algunas observaciones. Primero, la demostración no usa la ley del tercero excluido y es, por tanto, válida intuicionistamente. Segundo, el método utilizado, llamado \emph{diagonalización}, ya estaba presente en el trabajo de du Bois-Reymond para construir funciones reales que crecen más rápido que cualquier función de una sucesión dada de funciones.
+\bigskip
+
+La demostración no usa la ley del tercero excluido y es, por tanto, válida intuicionistamente. Además, el método utilizado, llamado \emph{diagonalización}, ya estaba presente en el trabajo de du Bois-Reymond para construir funciones reales que crecen más rápido que cualquier función de una sucesión dada de funciones.
+
+\bigskip
 
 Russell analizó qué sucede si se aplica este teorema al caso en que $X$ es la clase de todas las clases, admitiendo que existe tal clase. Fue llevado entonces a considerar la clase especial de las clases que no pertenecen a sí mismas,
+
 \[
 R = \{w \mid w \notin w\}.
 \]
+
 Se tiene entonces
+
 \[
 R \in R \iff R \notin R.
 \]
+
 Parece, en efecto, que Cantor ya estaba al tanto de que la clase de todos los conjuntos no puede considerarse a su vez un conjunto.
 
-Russell comunicó este problema a Frege, y su carta, junto con la respuesta de Frege, aparece en van Heijenoort (1967). Es importante darse cuenta de que la formulación anterior no se aplica tal cual al sistema de Frege. Como el propio Frege escribió en su respuesta a Russell, la expresión «un predicado se predica de sí mismo» no es exacta. Frege distinguía entre predicados (conceptos) y objetos: un predicado (de primer orden) se aplica a un objeto, pero no puede tener un predicado como argumento. La formulación exacta de la paradoja en el sistema de Frege utiliza la noción de \emph{extensión} de un predicado $P$, que designamos $\varepsilon P$. La extensión de un predicado es, a su vez, un objeto. El axioma V, fundamental en el sistema, es
+\bigskip
+
+Russell comunicó este problema a Frege, pero Frege escribió en su respuesta a Russell que la expresión «un predicado se predica de sí mismo» no es exacta. Frege distinguía entre predicados (conceptos) y objetos: un predicado (de primer orden) se aplica a un objeto, pero no puede tener un predicado como argumento. La formulación exacta de la paradoja en el sistema de Frege utiliza la noción de \emph{extensión} de un predicado $P$, que designamos $\varepsilon P$. La extensión de un predicado es, a su vez, un objeto. El axioma V, fundamental en el sistema, es
+
 \[
 \varepsilon P = \varepsilon Q \;\equiv\; \forall x\,[P(x) \equiv Q(x)] \tag{Axioma V}
 \]
+
 y afirma que la extensión de $P$ es idéntica a la extensión de $Q$ si y solo si $P$ y $Q$ son materialmente equivalentes. Podemos entonces traducir la paradoja de Russell al sistema de Frege definiendo el predicado
+
 \[
 R(x) \iff \exists P\,[x = \varepsilon P \wedge \neg P(x)].
 \]
+
 Usando el axioma V de manera crucial, se verifica que
+
 \[
 R(\varepsilon R) \equiv \neg R(\varepsilon R),
 \]
-y se tiene también una contradicción. (Nótese que para definir el predicado $R$ hemos usado una cuantificación existencial \emph{impredicativa} sobre predicados. Se puede demostrar que la versión predicativa del sistema de Frege es consistente; véanse Heck 1996 y, para refinamientos posteriores, Ferreira y Wehmeier 2002.)
 
-De este recuento se desprende que una idea de tipos ya estaba presente en la obra de Frege: allí encontramos una distinción entre objetos, predicados (o conceptos), predicados de predicados, etc. (Este punto es destacado en Quine 1940.) Esta jerarquía es llamada por Russell (1959) la «jerarquía extensional», y el propio Russell reconoció su necesidad como consecuencia de su paradoja. (Para un panorama de las teorías de tipos de Russell, véase Urquhart 2003.)
+y se tiene también una contradicción. Nótese sin embargo, que para definir el predicado $R$ hemos usado una cuantificación existencial \emph{impredicativa} sobre predicados.
+
+\bigskip
+
+De este recuento se desprende que una idea de tipos ya estaba presente en la obra de Frege: allí encontramos una distinción entre objetos, predicados (o conceptos), predicados de predicados, etc. Esta jerarquía es llamada por Russell (1959) la «jerarquía extensional», y el propio Russell reconoció su necesidad como consecuencia de su paradoja.
