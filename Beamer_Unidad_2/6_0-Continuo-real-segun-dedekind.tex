@@ -1,5 +1,5 @@
 % ---------- Frame 1 ----------
-\begin{frame}{Construcción de Dedekind (1872): la idea y los reales}
+\begin{frame}{Construcción de Dedekind (1872)}
 	\small
 	\textbf{Observación.} Todo número real $a$ determina una partición de $\mathbb{Q}$ en un par $(A, B)$, donde $A = \{q \in \mathbb{Q} \mid q < a\}$ y $B = \{q \in \mathbb{Q} \mid a \leq q\}$. Obviamente, $A$ es no vacío y cerrado hacia abajo, $B$ es no vacío y cerrado hacia arriba, y $A$ no tiene elemento máximo. Toda partición de $\mathbb{Q}$ que satisface estas propiedades se llama una \emph{cortadura de Dedekind}, y esta construcción es una biyección entre los números reales y el conjunto de todas las cortaduras.
 	
@@ -38,15 +38,15 @@
 %========================================================
 
 % ---------- Frame 3 ----------
-\begin{frame}{Comparación de las construcciones: punto de partida}
-	Las construcciones de Cantor, Dedekind y Weierstrass comparten la estrategia de definir los reales a partir de entidades más simples cuya existencia se acepta, pero se apoyan en observaciones distintas. Weierstrass escribe un real positivo como una suma de enteros positivos y racionales de la forma $\frac{1}{n}$, tomada sobre un multiconjunto; Cantor lo ve como el límite de una sucesión de racionales; y Dedekind lo identifica con la manera en que divide a $\mathbb{Q}$ en dos partes. En términos de cronología, la construcción de Weierstrass, que él nunca publicó y que se conoce por paráfrasis (hacia 1860), antecede a las publicadas por Dedekind en 1872 y por Cantor en 1873.
+\begin{frame}{Comparación de las construcciones}
+	Las construcciones de Cantor, Dedekind y Weierstraß comparten la estrategia de definir los reales a partir de entidades más simples cuya existencia se acepta, pero se apoyan en observaciones distintas. Weierstraß escribe un real positivo como una suma de enteros positivos y racionales de la forma $\frac{1}{n}$, tomada sobre un multiconjunto; Cantor lo ve como el límite de una sucesión de racionales; y Dedekind lo identifica con la manera en que divide a $\mathbb{Q}$ en dos partes. En términos de cronología, la construcción de Weierstraß, que él nunca publicó y que se conoce por paráfrasis (hacia 1860), antecede a las publicadas por Dedekind en 1872 y por Cantor en 1873.
 	
 	\medskip
 	Las tres terminan en un conjunto de clases o de objetos que se declara como $\mathbb{R}$, con un orden y unas operaciones, aunque difieren mucho en cuál de esas piezas resulta fácil y cuál resulta delicada.
 \end{frame}
 
 % ---------- Frame 4 ----------
-\begin{frame}{Dedekind: ventajas y desventajas}
+\begin{frame}{Construcción de los reales según Dedekind: ventajas y desventajas}
 	\small
 	La principal ventaja de la construcción de Dedekind es su economía conceptual: no usa sucesiones ni límites, y cada real corresponde a una única cortadura, de modo que la correspondencia es una biyección y no hace falta trabajar con clases de equivalencia. El orden se define simplemente por inclusión de conjuntos, y la propiedad de completitud se obtiene de forma muy directa. Además, la idea se generaliza a la completación de Dedekind--MacNeille de un conjunto ordenado, que es el marco en el que se ve qué ingredientes de $\mathbb{Q}$ son realmente cruciales.
 	
@@ -55,7 +55,7 @@
 \end{frame}
 
 % ---------- Frame 5 ----------
-\begin{frame}{Cantor: ventajas y desventajas}
+\begin{frame}{Construcción de los reales según Cantor: ventajas y desventajas}
 	\small
 	La construcción de Cantor tiene la aritmética más sencilla de las tres: la suma y el producto se definen término a término sobre las sucesiones. Su gran ventaja conceptual es que se puede \textbf{expandir para generalizar el concepto de completitud a espacios métricos}: la noción de sucesión de Cauchy y la identificación de sucesiones cuya distancia tiende a $0$ no dependen del orden de $\mathbb{Q}$, sino solo de una distancia, de modo que el mismo procedimiento permite completar cualquier espacio métrico y no solo construir $\mathbb{R}$ a partir de $\mathbb{Q}$.
 	
@@ -64,10 +64,10 @@
 \end{frame}
 
 % ---------- Frame 6 ----------
-\begin{frame}{Weierstrass: ventajas y desventajas, y balance}
+\begin{frame}{Construcción de los reales según Weierstraß: ventajas y desventajas}
 	\small
-	La construcción de Weierstrass permite repeticiones en el multiconjunto, y eso tiene una ventaja clara: la aritmética es inmediata, pues la suma y el producto se definen directamente a partir de $S + T$ y $ST$. Su desventaja es que identificar el conjunto de los reales exige una noción delicada de equivalencia, basada en comparar sumas finitas de submulticonjuntos, y que al definir las operaciones hay que reemplazar los resultados que no son enteros ni de la forma $\frac{1}{n}$ por un número finito de elementos de esa forma, sin una elección canónica. Más importante aún, tal como se conoce, la construcción carece de rigor, y esto, junto con el hecho de que nunca fue publicada por su autor, hace que no pueda competir con las otras dos como construcción completa.
+	La construcción de Weierstraß permite repeticiones en el multiconjunto, y eso tiene una ventaja clara: la aritmética es inmediata, pues la suma y el producto se definen directamente a partir de $S + T$ y $ST$. Su desventaja es que identificar el conjunto de los reales exige una noción delicada de equivalencia, basada en comparar sumas finitas de submulticonjuntos, y que al definir las operaciones hay que reemplazar los resultados que no son enteros ni de la forma $\frac{1}{n}$ por un número finito de elementos de esa forma, sin una elección canónica. Más importante aún, tal como se conoce, la construcción carece de rigor, y esto, junto con el hecho de que nunca fue publicada por su autor, hace que no pueda competir con las otras dos como construcción completa.
 	
 	\medskip
-	En conjunto, Dedekind ofrece la mayor limpieza conceptual y objetos canónicos, a costa de una aritmética más incómoda; Cantor ofrece la aritmética más simple y la capacidad de generalizarse a espacios métricos, a costa de trabajar con clases de equivalencia; y Weierstrass es el antecedente histórico más temprano, con aritmética inmediata pero con una definición de los reales delicada y poco rigurosa. Por eso las dos primeras son las que se imponen en los textos clásicos.
+	En conjunto, Dedekind ofrece la mayor limpieza conceptual y objetos canónicos, a costa de una aritmética más incómoda; Cantor ofrece la aritmética más simple y la capacidad de generalizarse a espacios métricos, a costa de trabajar con clases de equivalencia; y Weierstraß es el antecedente histórico más temprano, con aritmética inmediata pero con una definición de los reales delicada y poco rigurosa. Por eso las dos primeras son las que se imponen en los textos clásicos.
 \end{frame}
