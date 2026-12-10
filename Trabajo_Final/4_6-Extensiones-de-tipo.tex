@@ -1,23 +1,15 @@
-Hemos visto la analogía entre la operación $A \to \mathsf{o}$ sobre tipos y la operación de conjunto potencia sobre conjuntos. En teoría de conjuntos, la operación de conjunto potencia puede iterarse transfinitamente a lo largo de la jerarquía acumulativa, y es natural buscar versiones transfinitas análogas de la teoría de tipos.
+Girard buscaba extender la interpretación Dialectica de G\"{o}del (1958) a la aritmética de segundo orden, y demostró la normalización con el método de reducibilidad de Tait (1967). Un sistema similar fue introducido independientemente por J. Reynolds (1974) al analizar el polimorfismo en ciencias de la computación.
 
-Una de tales extensiones de la teoría simple de tipos se obtiene agregando \emph{universos} (Martin-Löf 1975 [1973], 1998). Agregar un universo es un proceso de reflexión: se añade un tipo $U$ cuyos objetos son los tipos considerados hasta el momento. Para la teoría simple de tipos de Church se tendrá
-\[
-\mathsf{o} : U, \qquad \mathsf{i} : U \qquad \text{y} \qquad A \to B : U \ \text{ si } A : U,\ B : U,
-\]
-y además $T(A)$ es un tipo si $A : U$. Podemos considerar entonces tipos como $(A : U) \to A \to A$ y funciones como
-\[
-\mathrm{id} = \lambda A.\,\lambda x.\,x \;:\; (A : U) \to A \to A.
-\]
-La función $\mathrm{id}$ toma un tipo «pequeño» $A : U$ y un elemento de tipo $A$, y devuelve un elemento de tipo $A$. Más generalmente, si $T(A)$ es un tipo bajo la hipótesis $A : U$, se puede formar el tipo dependiente $(A : U) \to T(A)$, y $M$ es de este tipo cuando $M\,A : T(A)$ siempre que $A : U$. La fuerza de estas extensiones es similar a la de la teoría de conjuntos de Zermelo (Miquel 2001).
+\bigskip
+La introducción por Martin-L\"{o}f de un tipo de todos los tipos proviene de la identificación de proposición y tipo, sugerida por Curry y Howard. Sus tres puntos motivadores eran: 
+\begin{enumerate}
+	\item[1)] La definición de Russell de los tipos como rangos de significación de funciones proposicionales
 
-Una forma muy fuerte de universo se obtiene agregando el axioma $U : U$. Esto fue sugerido por P.~Martin-Löf en 1971 (Martin-Löf 1971). J.~Y.~Girard mostró que la teoría de tipos resultante es inconsistente como sistema lógico (Girard 1972). Aunque parece que se podría reproducir directamente la paradoja de Russell con un conjunto de todos los conjuntos, esto no es posible debido a la diferencia entre conjuntos y tipos: la derivación de una contradicción es sutil e indirecta (aunque, como notó Miquel 2001, puede reducirse a la paradoja de Russell representando los conjuntos como grafos con punto distinguido). J.~Y.~Girard obtuvo primero su paradoja para un sistema más débil, el sistema $U^-$, y esta paradoja fue refinada más tarde (Coquand 1994 y Hurkens 1995). (La noción de sistema de tipos puro, introducida en Barendregt 1992, es conveniente para obtener una formulación precisa de estas paradojas.) En lugar del axioma $U : U$, se supone solamente
-\[
-(A : U) \to T(A) : U \quad \text{si } T(A) : U \ [A : U].
-\]
-Nótese la circularidad, de hecho del mismo tipo que la que rechaza la jerarquía ramificada: definimos un elemento del tipo $U$ cuantificando sobre todos los elementos de $U$. Por ejemplo, el tipo $(A : U) \to A \to A : U$ será el tipo de la función identidad polimórfica. A pesar de esta circularidad, J.~Y.~Girard pudo mostrar la normalización para sistemas de tipos con esta forma de polimorfismo, como su Sistema F y su extensión de orden superior $F_\omega$, que son por tanto consistentes. En cambio, si se agrega esta forma de polimorfismo a la teoría simple de tipos de Church al nivel de los tipos, permitiendo tipos definidos por cuantificación sobre todos los tipos (el sistema $U^-$ de Girard), el sistema resultante es inconsistente como sistema lógico, es decir, todas las proposiciones (términos de tipo $\mathsf{o}$) son demostrables.
+	\item[2)] La necesidad de cuantificar sobre todas las proposiciones (la impredicatividad de la teoría simple de tipos).
+	
+	\item[3)] La identificación de proposición y tipo
+\end{enumerate}
+Dados 1) y 2) debería haber un tipo de las proposiciones, además por 3) este sería también el tipo de todos los tipos, pero por la paradoja de Girard no se pueden tener 1), 2) y 3) simultáneamente. 
 
-Girard buscaba extender la interpretación Dialectica de Gödel (1958) a la aritmética de segundo orden, y demostró la normalización con el método de reducibilidad de Tait (1967). Un sistema similar fue introducido independientemente por J.~Reynolds (1974) al analizar el polimorfismo en ciencias de la computación.
-
-La introducción por Martin-Löf de un tipo de todos los tipos proviene de la identificación de proposición y tipo, sugerida por Curry y Howard (Howard 1980). Sus tres puntos motivadores eran: (1) la definición de Russell de los tipos como rangos de significación de funciones proposicionales; (2) la necesidad de cuantificar sobre todas las proposiciones (la impredicatividad de la teoría simple de tipos); y (3) la identificación de proposición y tipo. Dados (1) y (2) debería haber un tipo de las proposiciones, y dado (3) este sería también el tipo de todos los tipos; pero la paradoja de Girard muestra que no se pueden tener (1), (2) y (3) simultáneamente. Martin-Löf eligió eliminar (2), restringiendo la teoría de tipos a ser predicativa; la alternativa de eliminar (3) se discute en Coquand (1986).
-
-La teoría de tipos es también la base de los asistentes de demostración, comenzando con el proyecto Automath de N.~G.~de Bruijn (de Bruijn 1980), donde la identificación de proposiciones y tipos se encontró de manera independiente. Muchos asistentes de demostración actuales se basan en teorías de tipos dependientes del tipo descrito en esta sección, lo que explica gran parte de la importancia actual de la teoría de tipos.
+\bigskip
+La teoría de tipos es también la base de los asistentes de demostración, comenzando con el proyecto Automath de N.G. de Bruijn, donde la identificación de proposiciones y tipos se encontró de manera independiente. Muchos asistentes de demostración actuales se basan en teorías de tipos.
