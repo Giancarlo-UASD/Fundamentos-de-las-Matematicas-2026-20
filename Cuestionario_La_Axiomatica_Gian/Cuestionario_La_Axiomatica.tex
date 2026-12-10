@@ -1,0 +1,271 @@
+\documentclass[a4paper,12pt, dvipsnames, titlepage]{article}
+
+\input{definiciones_personalizadas}
+
+\pagestyle{plain}
+\pagenumbering{arabic}
+
+\begin{document}
+	\input{titulo_personalizado}
+	\let\oldproofname=\proofname
+	\renewcommand{\proofname}{\bfseries{\oldproofname}}
+	
+	\tableofcontents
+	
+	\section{Preguntas}
+	
+	
+	\begin{question}{Objetivo}{pregunta-uno}
+		Explicar cuál es el objetivo del artículo.
+	\end{question}
+	
+	El objetivo del artículo es presentar la axiomática como método de estructuración de la matemática, con su importancia y sus limitaciones. Se muestra cómo ocurrió la evolución de la axiomática material griega a la formal moderna. También hace énfasis en que la axiomática no es un método didáctico, sino la forma de presentar, de manera final, una teoría ya construida.
+	
+	\medskip
+	
+	Para destacar la importancia de la axiomática formal, el artículo usa como caso de estudio el área de la geometría, formalizada originalmente por los griegos, quienes la veían como una ciencia del espacio. Cuestiones sobre el quinto postulado hicieron que muchos siglos después surgieran nuevas geometrías (geometrías «no euclidianas») las cuales pusieron en duda estas concepciones iniciales. Fue con el estudio de estas geometrías modernas que se desveló el poder de la axiomática formal moderna.
+	
+	\medskip
+	
+	Para las limitaciones, el artículo introduce tres conceptos importantes para cualquier sistema formal: Independencia, consistencia y completitud. Luego, muestra que en sistemas formales lo «suficientemente fuertes» no es posible tener las tres al mismo tiempo, a pesar de que esto es lo que nos gustaría. 
+	
+	\begin{question}{Naturaleza de los Objetos Matemáticos}{pregunta-dos}
+		¿De qué forma contribuye a comprender la naturaleza de los objetos matemáticos?
+	\end{question}
+	
+	Muestra que la matemática actual se entiende como un conjunto de sistemas lógicos y no como ciencia de objetos del mundo sensible. En un sistema axiomático formal, los términos primitivos no tienen contenido propio. El sentido de un objeto matemático es otorgado a este mediante interpretaciones semánticas de la teoría. Veremos más adelante en la \cref{ques:pregunta-siete} cómo se puede interpretar una teoría de forma que los objetos cobren vida. 
+	
+	\medskip
+	
+	Lejos de limitar el alcance de la axiomática formal, esta perspectiva donde los objetos matemáticos no tienen contenido de hecho expande el rango de aplicaciones que puede tener un sistema axiomático formal. Por ejemplo, la geometría ya no ha de estar limitada al plano, sino que puede adaptarse a otras superficies con otras curvaturas, simplemente reinterpretando qué objeto en concreto representará el objeto matemático descrito en el sistema formal. Por ejemplo, si queremos adaptar el sistema formal de la geometría del plano a la esfera, podemos especificar que un punto (objeto matemático) será un par de puntos diametralmente opuestos en la esfera (objeto concreto) y una recta (objeto matemático) será un círculo mayor en la esfera (objeto concreto), etc.
+	
+	\begin{question}{Matemáticas Vistas como una Creación Intelectual}{pregunta-tres}
+		¿Cómo explican Russell y Boyer la naturaleza intangible de las matemáticas, vista como creación intelectual sin conexión con la realidad?
+	\end{question}
+	
+	Para Russell, la matemática es aquello en lo que nunca sabemos de qué hablamos ni si lo que decimos es verdad. Esto hace referencia a que en un sistema formal las definiciones carecen de significado propio y los axiomas no son verdaderos ni falsos, simplemente son los puntos desde los cuales se parte para desarrollar el resto de la teoría. Los teoremas son verdaderos únicamente en el sentido condicional de que se siguen de los axiomas, pero no son verdades absolutas.
+	
+	\medskip
+	
+	Por otro lado, Boyer dice que uno de los hallazgos decisivos del siglo XIX fue ver que la matemática no es una ciencia natural, sino una creación intelectual del ser humano. Ese descubrimiento vino del surgimiento de las geometrías no euclidianas. Cabe aclarar que a pesar de que las matemáticas tienen una naturaleza intangibles (al menos desde la perspectiva moderna), esto no quiere decir que no tenga aplicaciones al mundo real. Las aplicaciones vienen cuando se interpreta una teoría formal para un contexto específico.
+	
+	\begin{question}{Evolución del Método Axiomático: Desde Grecia hasta la Actualidad}{pregunta-cuatro}
+		Elabore una reseña histórica de la evolución del método axiomático en Grecia hasta la época actual. Investigue para ello las corrientes surgidas posterior a las geometrías no euclídeas y describa brevemente cada etapa.
+	\end{question}
+	
+	\begin{itemize}
+	
+		\item Grecia (siglos IV-III a. C.): los griegos organizaron el saber práctico anterior en ciencia deductiva. Aristóteles fijó sus postulados (deductividad, evidencia, realidad) y Euclides escribió los Elementos. Era una axiomática material: los axiomas describían el espacio real y se aceptaban por evidentes. El V postulado, menos evidente, generó dudas.
+		
+		\item Siglos XVII-XVIII: Wallis, Lambert y Legendre intentaron deducir el V postulado de los otros cuatro. Saccheri lo negó buscando una contradicción. Halló consecuencias extrañas, pero por ortodoxia las rechazó y no vio que había creado otra geometría.
+		
+		\item Siglo XIX, geometrías no euclidianas: Lobachevski, Bolyai, Gauss y Riemann mostraron que el V postulado es independiente y que se pueden construir geometrías consistentes sin él. La geometría deja de ser “la ciencia del espacio” y pasa a ser un sistema lógico.
+		
+		\item Hilbert (1899): Grundlagen der Geometrie da la axiomatización rigurosa de la geometría, ya formal y sin apoyo en la intuición.
+		
+		\item Axiomatización de los números: Dedekind y Peano (1889) axiomatizaron los naturales. Cantor creó la teoría de conjuntos, y Weierstrass y otros fundamentaron los reales.
+		
+		\item Crisis de fundamentos y tres corrientes: las paradojas de la teoría de conjuntos (Russell, 1901) abrieron la discusión. El logicismo (Frege, Russell, Whitehead) quiso reducir la matemática a lógica. El intuicionismo (Brouwer) la basó en la construcción mental y rechazó parte de la lógica clásica. El formalismo (Hilbert) la entendió como sistemas formales cuya consistencia debía demostrarse por métodos finitistas.
+		
+		\item Siglo XX: Zermelo-Fraenkel axiomatiza los conjuntos. Gödel (1931) prueba que los sistemas consistentes que contienen la aritmética son incompletos y no pueden demostrar su propia consistencia. Cohen (1963) muestra que la hipótesis del continuo es independiente de ZF. Bourbaki organiza la matemática por estructuras.
+	
+	\end{itemize}
+	
+	\begin{question}{Axiomatización de una Teoría Matemática}{pregunta-cinco}
+		Explique en detalle qué significa axiomatizar una teoría matemática.
+	\end{question}
+	
+	\begin{quote}
+		El método axiomático consiste sencillamente en coleccionar todos aquellos conceptos básicos así como, todos aquellos hechos básicos a partir de los cuales se han de derivar por definición y deducción respectivamente todos los conceptos y teoremas de una ciencia. (Weyl 1965)
+	\end{quote}
+	
+	Por lo tanto, axiomatizar una teoría tiene dos procesos distintos pero complementarios: 
+	
+	\begin{enumerate}
+		\item \textbf{Conceptualización:} En este paso, se identifican los conceptos primitivo de la teoría, es decir, los conceptos que no pueden reducirse a otros más simples. Todos los demás conceptos, los conceptos nominales, deberán ser definidos en base a los conceptos primitivos. 
+		
+		\medskip
+		
+		Por ejemplo, en la teoría de conjuntos de ZFC, un concepto primitivo es el conjunto, pero este concepto puede ser luego utilizado para definir, por ejemplo, el par ordenado. En los conjuntos no importa el orden de los elementos, por lo que el conjunto $\{a, b\}$ es igual al conjunto $\{b, a\}$. Sin embargo, podemos partir del concepto de conjunto para construir el de par ordenado, definiéndolo de la siguiente manera $(a, b) = \{a, \{a, b\}\}$. Esta definición cumple con la característica esperada del par ordenado:
+		
+		$$(a, b) = (c, d) \qquad \iff \qquad a = c \enspace \text{y} \enspace b = d$$
+		
+		Notemos que, siempre que usemos el par ordenado, podemos eliminarlo y reemplazarlo por su definición basada en conjuntos sin alterar nada. Es decir, los conceptos no primitivos siempre pueden ser eliminados y reemplazados por una cadena más grande de términos primitivos.
+		
+		\item \textbf{Demostración:} Este paso consiste en la validación de las proposiciones de la teoría mediante la deducción, partiendo del conjunto de axiomas explícitos, así como de sus reglas de formación y de transformación. Las proposiciones demostrables se llaman teoremas, aunque también se les puede llamar lema o corolario, en contextos específicos.
+	\end{enumerate}
+	
+	Por lo tanto, podemos decir que axiomatizar un teoría matemática consiste en organizar un conjunto de enunciados de modo que, partiendo de unos pocos (los axiomas) y aplicando reglas de formación y de transformación, se puedan derivar todos los demás (los teoremas).
+	
+	\begin{question}{Axiomatización Formal vs Axiomatización Material}{pregunta-seis}
+		Establezca la diferencia entre axiomatización formal y axiomatización material.
+	\end{question}
+	
+	En la axiomatización \textbf{material}, los axiomas y sus consecuencias tienen contenido y sentido porque se refieren a una parte de la realidad. Es la que usaban los griegos para deducir su teoría de la geometría del plano y del espacio. Sus axiomas parecían evidentes porque describían un mundo familiar.
+	
+	\medskip
+	
+	En la axiomatización \textbf{formal}, desde Hilbert, los axiomas y teoremas no tienen contenido y son solo símbolos y reglas de deducción. Los términos primitivos son piezas de un juego cuyo sentido lo fijan las reglas, y los enunciados son esqueletos lógicos sin verdad o falsedad propia hasta que se interpretan.
+	
+	\begin{question}{Propiedades de un Sistema Axiomático}{pregunta-siete}
+		Explique cuáles propiedades tiene un sistema axiomático y muestre un ejemplo distinto al del artículo. 
+	\end{question}
+	
+	Según el artículo, las propiedades son tres:
+	
+	\begin{itemize}
+		\item Consistencia: no se puede deducir a la vez una proposición $p$ y su negación $\not p$. Si se pudiera, cualquier proposición sería demostrable.
+		
+		\item Independencia: ningún axioma se deduce de los demás, como el V postulado respecto de los otros cuatro.
+		
+		\item Completitud o categoricidad: toda proposición del sistema es decidible a partir de los axiomas. El autor señala que, por Gödel, no es compatible con la consistencia en teorías que incluyen la aritmética.
+	\end{itemize}
+	
+	Ejemplo distinto (axiomas de grupo): un grupo es un conjunto $G$ con una operación $\star$ tal que (1) es cerrada, (2) es asociativa, (3) existe un elemento neutro e, y (4) todo elemento tiene inverso.
+	
+	\begin{itemize}
+		\item \textbf{Consistente:} tiene modelos, como $(\mathbb{Z}, +)$.
+		
+		\item \textbf{Independiente:} se puede mostrar un conjunto con una operación que cumple tres axiomas pero no el cuarto, por ejemplo $(\mathbb{N}, +)$ sin inversos.
+		
+		\item \textbf{No completa:} la conmutatividad no se puede demostrar ni refutar. $(\mathbb{Z}, +)$ la cumple y $S_3$ no.
+	\end{itemize}
+	
+	\begin{question}{Rigor Matemático}{pregunta-ocho}
+		Explique qué es el rigor matemático. Dé ejemplos de falta de rigor.
+	\end{question}
+	
+	Es la exigencia de que las definiciones sean precisas, los supuestos explícitos y cada paso se justifique por reglas lógicas o resultados ya demostrados, sin apelar a la intuición, a la evidencia o a la analogía. Existen muchos ejemplo de falta de rigor, he aquí unos cuantos populares:
+	
+	\begin{itemize}
+		\item \textbf{Euclides}, en sus Elementos, comete varios paralogismos. La primera demostración del primer libro de los Elementos es técnicamente incorrecta, ya que asume propiedades sobre círculos que no se pueden demostrar con los axiomas dados. La proposición en sí es cierta y el argumento sería válido de agregar los axiomas faltantes, como lo hizo Hilbert más adelante. Más adelante en la proposición 16 comete otro de estos paralogismos, nuevamente su argumento sería válido si se hubiesen agregado los axiomas correspondientes, pero de la forma dada, existen modelos de la geometría Euclidiana donde las rectas tienen longitud finita y por lo tanto esa proposición no es válida.
+		
+		\item Newton, Leibniz y otros contemporáneos como Fermat, usaron \textbf{infinitesimales} que a veces se podían comportar como una multiplicación por $0$, pero en otras ocasiones se podía dividir entre ellos. No había explicación clara y detallada de por qué era esto permitido. 
+		
+		\item \textbf{Las series} también tuvieron falta de rigor durante muchos siglos. Desde Newton, donde se manipulaban algebraicamente como polinomios infinitos sin tomar en cuenta la convergencia o divergencia de esta, o incluso en el siglo XIX. Durante este tiempo, Cauchy intentó formalizar, con nuevos estándares de rigor, la teoría de series. Publicó en su \textit{Cours d'analyse} un teorema donde afirmaba que una serie infinita convergente de funciones continuas debe converger a una función continua. Sin embargo, Abel mostró como contraejemplo la serie infinita 
+		
+		$$\sum_{n=1}^{\infty} \frac{(-1)^{n-1} \sin nx}{n} = \sin \phi - \frac{1}{2} \sin 2\phi + \frac{1}{3} \sin 3\phi - \dots$$
+		
+		que converge	 a una función que no es continua en valores de $x$ de la forma $(2m+1)\pi$, contradiciendo el teorema de continuidad de Cauchy. También estaba la llamada «Paradoja de Poisson», donde la serie
+		
+		$$\sum_{n=0}^{\infty} \frac{\prod_{k=0}^{n-1} (m - k)}{n!} \cos((m - 2n)x),$$
+		
+		Representa la expansión de $(2\cos x)^m$, sin embargo para ciertos valores de $m$ y de $x$, la serie convergía a algo distinto de $(2\cos x)^m$. Esto mostró que se necesitaba estudiar a más profundidad la formalización de las series infinitas.
+	\end{itemize}
+	
+	\begin{question}{Aritmetización del Análisis}{pregunta-nueve}
+		Explique en qué consistió la aritmetización del análisis.
+	\end{question}
+	
+	La aritmetización del análisis fue un esfuerzo colectivo del siglo XIX (Cauchy, Weierstraß, Dedekind, Cantor y otros) para fundamentar el análisis solo en el concepto de número natural, eliminando la intuición geométrica y cinemática. Los números naturales, axiomatizados por Peano, son una buena base en la que construir el fundamento teórico del cálculo. Esto se debe a que sus axiomas son relativamente sencillos y es fáciles aceptarlos como no contradictorios, puesto que están en correspondencia con fenómenos que observamos en la naturaleza. Sin embargo, para aritmetización el análisis también se requirió de la teoría de conjuntos, cuyos acciones no tienen la misma aceptación universal.
+	
+	\medskip
+	
+	Con el fin de lograr este propósito, se definieron varios conceptos comunes en el análisis moderno: límite, continuidad, convergencia, derivadas e integrales; muchas de estas usando las desigualdades $\epsilon-\delta$, o similares. Los números reales se construyeron a partir de los racionales (mediante cortaduras de Dedekind, aunque también se usaron sucesiones de Cauchy), puesto que estos ya se habían construido a partir de los naturales.
+	
+	\medskip
+	
+	Una pregunta común relacionada al último punto es: «¿Por qué es necesario construir los números reales a partir de los naturales?», «¿Qué se gana con esto?». Para mí, la respuesta está conectada con lo discutido antes sobre el desarrollo de las geometrías no euclidianas. Al pasar de la axiomatización material a la formal, se gana mucho en términos de lo que s puede demostrar, sin embargo también ser pierde confianza de que el sistema axiomático esté libre de contradicciones. Los números naturales, al ser tan simples y evidentes, proveen una buena base para justificar, por ejemplo, el axioma de completitud de los números reales, que era el axioma que le faltaba a los racionales para poder «rellenar» la recta. 
+	
+	\medskip 
+	
+	Al día de hoy, sigue habiendo críticos del concepto moderno de número real. La propiedad de completitud, que asegura que todo conjunto de números reales acotado superiormente tienen un supremo, no nos dice nada sobre cómo obtener dicho supremo, solo asegura su existencia y esto hace que entre en conflicto con filosofías de la matemática que con constructivistas. 
+	
+	\begin{question}{Cálculo Infinitesimal de Newton}{pregunta-diez}
+		¿Qué aspectos caracterizaron al cálculo infinitesimal creado por Newton que denotan una falta de rigor matemático?
+	\end{question}
+	
+	El cálculo de Newton se apoyaba en dos conceptos fundamentales: fluentes y fluxiones. Estos eran concebidos con intuición cinemática del movimiento y del tiempo, y no tenían una definición precisa. En notación moderna, un fluente es una cantidad que varía con el tiempo y por lo tanto es una función que depende del tiempo; mientras que por otros lado el fluxión representa la razón de cambio de un fluente, lo que conocemos hoy en día como la derivada.
+	
+	\medskip
+	
+	A la hora de hacer cálculos se utilizaban incrementos “evanescentes” o infinitesimales, lo cuales se trataban como no nulos para dividir y como nulos al descartarlos, lo que generó muchas críticas por parte de filósofos. Newton no era el único que utilizaba estas cantidades infinitesimales, otros como Fermat usaban métodos análogos para encontrar derivadas. Hoy entendemos que estas cantidades infinitesimales realmente representaban un límite. Incluso existe existe otra forma de formalizar esta concepción que no requiere de límites, se llamada el análisis no estándar de Abraham Robinson, quien desarrolló la teoría de infinitesimales: Cantidades cuyo valor absoluto es menor que cualquier número positivo, pero no son cero.
+	
+	\medskip
+	
+	Otro aspecto del cálculo de Newton donde había falta de rigor fue en le tratamiento de series infinitas. Para Newton, a diferencia de Leibniz que se enfocaba muchos en encontrar formas cerradas para las integrales, el cálculo integral se hacía por medio de series infinitas y manipulaciones de estas. Newton trataba las series infinitas como si fuesen polinomios infinitos, los cuales podía manipular algebraicamente sin preocupaciones, de la misma manera que con un polinomio finito. Sabemos hoy que el tratamiento de series requiere de mucho cuidado para no llegar a resultados absurdos. Incluso si la serie es convergente y las funciones de la series son continuas, esto no garantiza que se pueda integrar o derivar término a término como lo hacía Newton.
+	
+	\begin{question}{Principales Contribuyentes al Rigor Matemático}{pregunta-once}
+		Señale los principales exponentes del siglo XVIII y XIX que contribuyeron con la construcción de una matemática rigurosa. Indique el aporte de cada uno a la vuelta al rigor.
+	\end{question}
+	
+	\begin{itemize}
+		\item \textbf{d’Alembert (XVIII):} propuso el límite como fundamento del cálculo.
+		
+		\item \textbf{Lagrange (XVIII):} intentó fundamentar el cálculo algebraicamente con series de potencias.
+		
+		\item \textbf{Bolzano (1817):} definió continuidad sin infinitesimales y demostró el teorema del valor intermedio.
+		
+		\item \textbf{Cauchy (1821):} fundó el análisis sobre límites, con definiciones de continuidad, derivada, integral y convergencia de series.
+		
+		\item \textbf{Abel:} criticó la falta de rigor en series y encontró el error en el teorema de Cauchy sobre límites de funciones continuas.
+		
+		\item \textbf{Dirichlet:} dio condiciones de convergencia de las series de Fourier y la definición moderna de función.
+		
+		\item \textbf{Riemann:} definió con precisión la integral.
+		
+		\item \textbf{Weierstraß:} introdujo el lenguaje $\epsilon-\delta$ y la convergencia uniforme, y construyó una función continua en todas partes pero derivable en ninguna.
+		
+		\item \textbf{Dedekind y Cantor:} construyeron los números reales (1872).
+	\end{itemize}
+	
+	\begin{question}{Función, de Acuerdo con Euler y Bernoulli}{pregunta-doce}
+		Señale, usando el criterio discutido en clase, qué aspectos de la definición de Euler y Bernoulli del concepto de función pueden considerarse incorrectos.
+	\end{question}
+	
+	Aplicando criterios generales, los puntos débiles son estos. Para Euler (1748), una función es una expresión analítica formada con variables y constantes, y para Johann Bernoulli, una cantidad formada de cualquier manera con una variable y constantes.
+	
+	\begin{itemize}
+		\item Dependen de términos sin definir (“expresión analítica”, “cantidad”, “de cualquier manera”).
+		
+		\item Confunden la función con su representación, la fórmula.
+		
+		\item Son poco generales, porque excluyen correspondencias arbitrarias, aunque Euler admitía curvas “discontinuas” en el problema de la cuerda vibrante.
+		
+		\item Su idea de continuidad dependía de que hubiera una sola expresión.
+		
+		\item No distinguen entre funciones univaluadas y multivaluadas.
+	\end{itemize}
+	
+	\begin{question}{Función Real vs Función Multívoca Compleja}{pregunta-trece}
+		Establezca la diferencia precisa entre una función real y una función multívoca del análisis complejo.
+	\end{question}
+	
+	Una función real asigna a cada elemento del dominio exactamente un valor, así que es univaluada. Una función multívoca del análisis complejo asocia a un mismo z varios valores. Por ejemplo, $\sqrt{z}$ tiene dos valores y $\log z = \ln \abs{z} + i(\theta + 2\pi k)$ tiene infinitos. Esto ocurre porque funciones como la exponencial compleja no son inyectivas. Para tratarlas se eligen ramas o se usan superficies de Riemann. En sentido estricto no son funciones, sino relaciones.
+	
+	\begin{question}{Función de Acuerdo con Dirichlet}{pregunta-catorce}
+		Señale las objeciones que tiene la formulación del concepto de función moderno dado por Dirichlet.
+	\end{question}
+	
+	La palabra “correspondencia” queda sin definir con rigor; luego se formalizó como conjunto de pares ordenados.
+	
+	Está limitada a variable real en un intervalo, sin dominio ni codominio explícitos.
+	
+	Admite correspondencias totalmente arbitrarias, lo que generó la discusión constructivista (Borel, Baire, Lebesgue) sobre si una función debe estar dada por una regla.
+	
+	Su ejemplo (1 en racionales, 0 en irracionales) mostró que existen funciones no integrables según Riemann, lo que exigió ampliar la teoría de la integral.
+	
+	\begin{question}{El Continuo Según Cantor y Bolzano}{pregunta-quince}
+		Compare las concepciones sobre el continuo real de Cantor y Bolzano. ¿Qué ventajas y debilidades tenía cada una?
+	\end{question}
+	
+	Estos puntos conviene contrastarlos con tus apuntes. Bolzano aceptó el infinito actual y vio que un conjunto infinito se puede corresponder con una parte propia. Sin embargo, no concluyó que tuvieran el mismo tamaño, porque defendía el principio de que el todo es mayor que la parte. Anticipó la propiedad de completitud, pero no construyó los reales y su obra se difundió poco. Cantor construyó los reales como sucesiones de Cauchy de racionales y creó los cardinales con la correspondencia biunívoca, demostrando que el continuo no es numerable. Su ventaja es la construcción rigurosa y la comparación de infinitos. Sus debilidades son que depende del infinito actual, que Kronecker rechazaba, que la teoría de conjuntos generó paradojas y que la hipótesis del continuo no se pudo resolver.
+	
+	\begin{question}{El Continuo Según Dedekind}{pregunta-dieciseis}
+		Explique en detalle en qué consistió la concepción del continuo real según Dedekind.
+	\end{question}
+	
+	Dedekind partió de que la recta es continua y exigió definir con precisión esa continuidad en términos puramente aritméticos. Definió una cortadura como una partición de los racionales en dos clases no vacías A y B, con todo elemento de A menor que todo elemento de B. Si A tiene máximo o B tiene mínimo, la cortadura corresponde a un racional. Si no, define un número irracional. Los reales son el conjunto de todas las cortaduras, con orden y operaciones definidos a partir de ellas. Así quedó probada la completitud: toda cortadura de los reales está producida por un único número real. Dedekind señaló que la continuidad de la recta es un postulado y no se puede demostrar.
+	
+	\begin{question}{Consecuencias de las Críticas}{pregunta-diecisiete}
+		¿Qué consecuencias tuvieron las críticas de las matemáticas realizadas en el siglo XIX?
+	\end{question}
+	
+	La principal fue la aritmetización del análisis, que dio definiciones y demostraciones rigurosas. También hubo un giro hacia lo abstracto: las geometrías no euclidianas y los contraejemplos como la función de Weierstraß mostraron que la intuición engaña. Nació la teoría de conjuntos y, con sus paradojas, la crisis de fundamentos que produjo el logicismo, el intuicionismo y el formalismo. Se consolidó la axiomática formal de Hilbert. La matemática dejó de verse como descripción de la realidad y pasó a verse como creación lógica.
+	
+	\begin{question}{Buena Definición Matemática}{pregunta-dieciocho}
+		Explique las características que debe tener una buena definición matemática.
+	\end{question}
+	
+	Una buena definición matemática debe ser precisa y no ambigua, de modo que lo definido quede identificado sin duda. Usa solo términos primitivos o definidos antes, sin circularidad. Incluye todo lo que debe incluir y nada más. Es correcta o bien definida, es decir, que no depende de la representación elegida. Un ejemplo donde no se cumple esto último sería una definición basada en un conjunto cociente de clases de equivalencia, donde la definición depende del representante de la clase de equivalencia. Por último, una buena definición es mínima, sin condiciones redundantes, y consistente con el resto de la teoría.
+\end{document}

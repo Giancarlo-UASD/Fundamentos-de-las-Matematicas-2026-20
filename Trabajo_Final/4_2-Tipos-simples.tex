@@ -1,0 +1,60 @@
+Como vimos, la distinción entre objetos, predicados, predicados de predicados, etc., parece bastar para bloquear la paradoja de Russell (y esto fue reconocido por Chwistek y Ramsey). Describimos primero la estructura de tipos tal como aparece en \emph{Principia} y, más adelante en esta sección, la elegante formulación de Church (1940) basada en el cálculo $\lambda$. Los tipos pueden definirse así: $\mathsf{i}$ es el tipo de los individuos; $()$ es el tipo de las proposiciones; y si $A_1,\dots,A_n$ son tipos, entonces $(A_1,\dots,A_n)$ es el tipo de las relaciones $n$-arias sobre objetos de tipos respectivos $A_1,\dots,A_n$. Por ejemplo, el tipo de las relaciones binarias sobre individuos es $(\mathsf{i},\mathsf{i})$, el de los conectivos binarios es $((),())$ y el de los cuantificadores sobre individuos es $((\mathsf{i}))$.
+
+Para formar proposiciones se usa esta estructura de tipos: $R(a_1,\dots,a_n)$ es una proposición si $R$ es de tipo $(A_1,\dots,A_n)$ y $a_i$ es de tipo $A_i$ para $i=1,\dots,n$. Esta restricción hace imposible formar una proposición de la forma $P(P)$: el tipo de $P$ debería ser de la forma $(A)$, y $P$ solo puede aplicarse a argumentos de tipo $A$, de modo que no puede aplicarse a sí mismo, pues $A$ no es lo mismo que $(A)$.
+
+Sin embargo, la teoría simple de tipos no es predicativa: podemos definir un objeto $Q$ de tipo $(\mathsf{i},\mathsf{i})$ mediante
+\[
+Q(x,y) \;\equiv\; \forall P\,[P(x) \supset P(y)].
+\]
+Supongamos que tenemos dos individuos $a, b$ tales que se cumple $Q(a,b)$. Podemos definir $P(x)$ como $Q(x,a)$. Es claro entonces que se cumple $P(a)$, pues es $Q(a,a)$. Por tanto se cumple también $P(b)$, es decir, $Q(b,a)$. Hemos demostrado, de manera impredicativa, que $Q(a,b)$ implica $Q(b,a)$.
+
+Formulaciones alternativas más simples, que retienen solo la noción de clases, clases de clases, etc., fueron dadas por Gödel y Tarski; esta versión fue la usada por Gödel en su artículo de 1931 sobre proposiciones formalmente indecidibles. Se tienen así objetos de tipo 0 (individuos), de tipo 1 (clases de individuos), de tipo 2 (clases de clases de individuos), y así sucesivamente. Las relaciones no necesitan incluirse entre los objetos primitivos, ya que pueden definirse como clases de pares ordenados, y los pares ordenados como clases de clases: por ejemplo, el par ordenado de $a, b$ puede definirse como $\{\{a\},\{a,b\}\}$ (Wiener 1914 había sugerido una reducción similar). En este sistema todas las proposiciones tienen la forma $a(b)$, donde $a$ es un signo de tipo $n+1$ y $b$ un signo de tipo $n$. El sistema se construye así sobre el concepto de subconjunto arbitrario de un dominio dado y sobre el hecho de que la colección de todos los subconjuntos puede formar un nuevo dominio del siguiente tipo; como enfatiza Scott (1993), en teoría de conjuntos este proceso se itera hasta lo transfinito.
+
+En estas versiones, como en teoría de conjuntos, las funciones no son objetos primitivos, sino que se representan como relaciones funcionales: la suma, por ejemplo, se representa mediante un objeto de tipo $(\mathsf{i},\mathsf{i},\mathsf{i})$. Church dio en 1940 una formulación elegante de la teoría simple de tipos que introduce las funciones como objetos primitivos y usa la notación del cálculo $\lambda$ (Barendregt 1997). Por su importancia en ciencias de la computación, en la conexión con la teoría de categorías y en la teoría de tipos de Martin-Löf, la describimos con cierto detalle. En ella los predicados son una clase especial de funciones (funciones proposicionales), idea que se remonta a Frege, y la noción de función es más primitiva que la de relación. Los tipos de este sistema se definen inductivamente: hay dos tipos básicos, $\mathsf{i}$ (el tipo de los individuos) y $\mathsf{o}$ (el tipo de las proposiciones), y si $A, B$ son tipos, entonces $A \to B$, el tipo de las funciones de $A$ en $B$, es un tipo. Podemos formar así los tipos
+\[
+\mathsf{i} \to \mathsf{o} \ \text{(tipo de los predicados)}, \qquad
+(\mathsf{i} \to \mathsf{o}) \to \mathsf{o} \ \text{(tipo de los predicados de predicados)},
+\]
+que corresponden a los tipos $(\mathsf{i})$ y $((\mathsf{i}))$, pero también los nuevos tipos $\mathsf{i} \to \mathsf{i}$ (tipo de las funciones) y $(\mathsf{i} \to \mathsf{i}) \to \mathsf{i}$ (tipo de los funcionales). Es conveniente escribir $A_1,\dots,A_n \to B$ para $A_1 \to (A_2 \to \cdots \to (A_n \to B))$, de modo que $A_1,\dots,A_n \to \mathsf{o}$ corresponde al tipo $(A_1,\dots,A_n)$. Nótese que $A \to B \to C$ significa $A \to (B \to C)$ (asociación a la derecha).
+
+Para los términos no seguiremos la presentación de Church, sino una ligera variación debida a Curry, presentada en detalle en Hindley (1997). Como Church, usamos el cálculo $\lambda$, que provee una notación general para funciones:
+\[
+M ::= x \mid M\,M \mid \lambda x.\,M.
+\]
+Aquí se ha usado la notación BNF, que da una especificación sintáctica de los $\lambda$-términos: toda variable es un término, toda yuxtaposición de dos términos es un término, todo $\lambda x.\,M$ es un término, y no hay otros. La notación para la aplicación de funciones es un poco distinta de la matemática usual, que sería $M(N)$: en general, $M_1\,M_2\,M_3$ significa $(M_1\,M_2)\,M_3$ (asociación a la izquierda). El término $\lambda x.\,M$ representa la función que a $x$ asocia $M$. La ecuación principal del cálculo $\lambda$ es la ($\beta$-conversión)
+\[
+(\lambda x.\,M)\,N = M[x := N],
+\]
+que expresa el significado de $\lambda x.\,M$ como función; aquí $M[x:=N]$ denota el valor de la expresión que resulta al sustituir $N$ por la variable $x$ en la matriz $M$. Normalmente esta ecuación se ve como una regla de reescritura ($\beta$-reducción)
+\[
+(\lambda x.\,M)\,N \to M[x := N].
+\]
+En el cálculo $\lambda$ sin tipos puede ocurrir que esta reescritura no termine. El ejemplo canónico es el término $\Delta = \lambda x.\,x\,x$ y la aplicación $\Delta\,\Delta \to \Delta\,\Delta$ (nótese la similitud con la paradoja de Russell).
+
+La idea de Curry es entonces mirar los tipos como predicados sobre $\lambda$-términos, escribiendo $M : A$ para expresar que $M$ satisface el predicado o tipo $A$. El significado de $N : A \to B$ es entonces «para todo $M$, si $M : A$ entonces $N\,M : B$», lo cual justifica las reglas
+\[
+\frac{N : A \to B \qquad M : A}{N\,M : B}
+\qquad\qquad
+\frac{M : B \quad [x : A]}{\lambda x.\,M : A \to B}.
+\]
+En general se trabaja con juicios de la forma $x_1 : A_1,\dots,x_n : A_n \vdash M : A$, donde $x_1,\dots,x_n$ son variables distintas y $M$ es un término cuyas variables libres están entre $x_1,\dots,x_n$. Para obtener el sistema de Church se agregan constantes que permiten formar proposiciones; típicamente,
+\[
+\mathrm{not} : \mathsf{o} \to \mathsf{o}, \quad
+\mathrm{imply} : \mathsf{o} \to \mathsf{o} \to \mathsf{o}, \quad
+\mathrm{and} : \mathsf{o} \to \mathsf{o} \to \mathsf{o}, \quad
+\mathrm{forall} : (A \to \mathsf{o}) \to \mathsf{o}.
+\]
+El término $\lambda x.\,\neg(x\,x)$ representa el predicado de los predicados que no se aplican a sí mismos. Sin embargo, este término no tiene tipo; es decir, no es posible encontrar $A$ tal que $\lambda x.\,\neg(x\,x) : (A \to \mathsf{o}) \to \mathsf{o}$, lo cual es la expresión formal del hecho de que la paradoja de Russell no puede expresarse. La igualdad de Leibniz se define como
+\[
+Q : \mathsf{i} \to \mathsf{i} \to \mathsf{o}, \qquad
+Q = \lambda x.\,\lambda y.\,\forall(\lambda P.\,\mathrm{imply}\,(P\,x)\,(P\,y)).
+\]
+Se escribe usualmente $\forall x\,[M]$ en lugar de $\forall(\lambda x.\,M)$, y la definición de $Q$ se reescribe entonces como $Q = \lambda x.\,\lambda y.\,\forall P\,[\mathrm{imply}\,(P\,x)\,(P\,y)]$.
+
+El uso de $\lambda$-términos y de la $\beta$-reducción es muy conveniente para representar las reglas de sustitución complejas de la teoría simple de tipos. En resumen, esta teoría prohíbe la autoaplicación, pero no la circularidad presente en las definiciones impredicativas.
+
+El formalismo del cálculo $\lambda$ también permite un análisis más claro de la paradoja de Russell. Podemos verla como la definición del predicado $R\,x = \neg(x\,x)$. Si pensamos en la $\beta$-reducción como el proceso de desplegar una definición, vemos que hay un problema ya con entender la definición de $R\,R$:
+\[
+R\,R \to \neg(R\,R) \to \neg(\neg(R\,R)) \to \cdots
+\]
+En cierto sentido, tenemos una definición no bien fundada, tan problemática como una contradicción (una proposición equivalente a su negación). Un teorema importante, el teorema de normalización, dice que esto no puede ocurrir con tipos simples: si $M : A$, entonces $M$ es normalizable en un sentido fuerte (toda sucesión de reducciones que comienza en $M$ termina). Para más información sobre este tema, remitimos a la entrada sobre la teoría simple de tipos de Church.
