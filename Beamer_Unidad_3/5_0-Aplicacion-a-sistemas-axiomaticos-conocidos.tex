@@ -3,18 +3,18 @@
 		Un \textbf{grupo} es un par ordenado $(G, \cdot)$ compuesto por un conjunto no vacío $G$ y una operación binaria $\cdot: G \times G \to G$ que satisface los siguientes postulados:
 	\end{block}
 	
-	\begin{alertblock}{Postulados de Grupo}
+	\begin{block}{Postulados de Grupo}
 		\begin{itemize}
 			\item[\textbf{($G_1$)}] \textbf{Clausura:} $\forall a, b \in G$, $a \cdot b \in G$.
 			\item[\textbf{($G_2$)}] \textbf{Asociatividad:} $\forall a, b, c \in G$, $(a \cdot b) \cdot c = a \cdot (b \cdot c)$.
 			\item[\textbf{($G_3$)}] \textbf{Elemento Neutro:} $\exists e \in G$ tal que $\forall a \in G$, $a \cdot e = e \cdot a = a$.
 			\item[\textbf{($G_4$)}] \textbf{Elemento Inverso:} $\forall a \in G$, $\exists a^{-1} \in G$ tal que $a \cdot a^{-1} = a^{-1} \cdot a = e$.
 		\end{itemize}
-	\end{alertblock}
+	\end{block}
 \end{frame}
 
 \begin{frame}{Consistencia del Sistema Axiomático de la Teoría de Grupos}	
-	\begin{exampleblock}{Demostración de Consistencia de la Teoría de Grupos}
+	\begin{block}{Demostración de Consistencia de la Teoría de Grupos}
 		Consideremos la estructura $M = (\mathbb{Z}, +)$, donde $\mathbb{Z}$ es el conjunto de los números enteros y $+$ es la suma aritmética usual:
 		\begin{enumerate}
 			\item \textbf{Clausura:} La suma de dos enteros es un entero.
@@ -23,13 +23,13 @@
 			\item \textbf{Inverso:} Para cada $a \in \mathbb{Z}$, $-a \in \mathbb{Z}$ satisface $a+(-a) = (-a)+a = 0$.
 		\end{enumerate}
 		Al ser $(\mathbb{Z}, +)$ un modelo válido, la Teoría de Grupos es \textbf{consistente}, relativo a los enteros con adición.
-	\end{exampleblock}
+	\end{block}
 \end{frame}
 
 \begin{frame}{Independencia de los Axiomas de la Teoría de Grupos}
 	Para la independencia de $G_3, G_4$, puesto que dependen uno del otro, haremos que la definición de grupo sea igual pero ahora es una terna $(G, \cdot, e)$ donde $e$ es un elemento de $G$ que hace de neutro y se debe especificar en la interpretación.
 	
-	\begin{exampleblock}{Prueba de Independencia para $G_1, G_2, G_3, G_4$}
+	\begin{block}{Prueba de Independencia para $G_1, G_2, G_3, G_4$}
 		\small
 		\begin{itemize}
 			\item \textbf{Independencia de $G_1$ (Clausura):} Tomar $G = \{1, 0, -1\}$ con la suma $+$. Cumple $\neg G_1, G_2, G_3, G_4$.
@@ -37,7 +37,7 @@
 			\item \textbf{Independencia de $G_3$ (Neutro):} La terna $(\mathbb{Z}, +, 1)$. Es claro que esta cumple $G_1, G_2, \neg G_3, G_4$.
 			\item \textbf{Independencia de $G_4$ (Inverso):} La terna $(\mathbb{N}, +, 0)$. Es claro que esta cumple $G_1, G_2, G_3,\neg G_4$.
 		\end{itemize}
-	\end{exampleblock}
+	\end{block}
 \end{frame}
 
 \begin{frame}{Incompletitud I: Independencia de la Conmutatividad (Teoría de Grupos)}	
