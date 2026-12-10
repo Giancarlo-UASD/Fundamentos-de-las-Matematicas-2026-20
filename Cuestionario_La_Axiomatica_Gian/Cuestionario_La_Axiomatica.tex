@@ -21,11 +21,11 @@
 	
 	El objetivo del artículo es presentar la axiomática como método de estructuración de la matemática, con su importancia y sus limitaciones. Se muestra cómo ocurrió la evolución de la axiomática material griega a la formal moderna. También hace énfasis en que la axiomática no es un método didáctico, sino la forma de presentar, de manera final, una teoría ya construida.
 	
-	\medskip
+	\bigskip
 	
 	Para destacar la importancia de la axiomática formal, el artículo usa como caso de estudio el área de la geometría, formalizada originalmente por los griegos, quienes la veían como una ciencia del espacio. Cuestiones sobre el quinto postulado hicieron que muchos siglos después surgieran nuevas geometrías (geometrías «no euclidianas») las cuales pusieron en duda estas concepciones iniciales. Fue con el estudio de estas geometrías modernas que se desveló el poder de la axiomática formal moderna.
 	
-	\medskip
+	\bigskip
 	
 	Para las limitaciones, el artículo introduce tres conceptos importantes para cualquier sistema formal: Independencia, consistencia y completitud. Luego, muestra que en sistemas formales lo «suficientemente fuertes» no es posible tener las tres al mismo tiempo, a pesar de que esto es lo que nos gustaría. 
 	
@@ -35,7 +35,7 @@
 	
 	Muestra que la matemática actual se entiende como un conjunto de sistemas lógicos y no como ciencia de objetos del mundo sensible. En un sistema axiomático formal, los términos primitivos no tienen contenido propio. El sentido de un objeto matemático es otorgado a este mediante interpretaciones semánticas de la teoría. Veremos más adelante en la \cref{ques:pregunta-siete} cómo se puede interpretar una teoría de forma que los objetos cobren vida. 
 	
-	\medskip
+	\bigskip
 	
 	Lejos de limitar el alcance de la axiomática formal, esta perspectiva donde los objetos matemáticos no tienen contenido de hecho expande el rango de aplicaciones que puede tener un sistema axiomático formal. Por ejemplo, la geometría ya no ha de estar limitada al plano, sino que puede adaptarse a otras superficies con otras curvaturas, simplemente reinterpretando qué objeto en concreto representará el objeto matemático descrito en el sistema formal. Por ejemplo, si queremos adaptar el sistema formal de la geometría del plano a la esfera, podemos especificar que un punto (objeto matemático) será un par de puntos diametralmente opuestos en la esfera (objeto concreto) y una recta (objeto matemático) será un círculo mayor en la esfera (objeto concreto), etc.
 	
@@ -45,7 +45,7 @@
 	
 	Para Russell, la matemática es aquello en lo que nunca sabemos de qué hablamos ni si lo que decimos es verdad. Esto hace referencia a que en un sistema formal las definiciones carecen de significado propio y los axiomas no son verdaderos ni falsos, simplemente son los puntos desde los cuales se parte para desarrollar el resto de la teoría. Los teoremas son verdaderos únicamente en el sentido condicional de que se siguen de los axiomas, pero no son verdades absolutas.
 	
-	\medskip
+	\bigskip
 	
 	Por otro lado, Boyer dice que uno de los hallazgos decisivos del siglo XIX fue ver que la matemática no es una ciencia natural, sino una creación intelectual del ser humano. Ese descubrimiento vino del surgimiento de las geometrías no euclidianas. Cabe aclarar que a pesar de que las matemáticas tienen una naturaleza intangibles (al menos desde la perspectiva moderna), esto no quiere decir que no tenga aplicaciones al mundo real. Las aplicaciones vienen cuando se interpreta una teoría formal para un contexto específico.
 	
@@ -84,7 +84,7 @@
 	\begin{enumerate}
 		\item \textbf{Conceptualización:} En este paso, se identifican los conceptos primitivo de la teoría, es decir, los conceptos que no pueden reducirse a otros más simples. Todos los demás conceptos, los conceptos nominales, deberán ser definidos en base a los conceptos primitivos. 
 		
-		\medskip
+		\bigskip
 		
 		Por ejemplo, en la teoría de conjuntos de ZFC, un concepto primitivo es el conjunto, pero este concepto puede ser luego utilizado para definir, por ejemplo, el par ordenado. En los conjuntos no importa el orden de los elementos, por lo que el conjunto $\{a, b\}$ es igual al conjunto $\{b, a\}$. Sin embargo, podemos partir del concepto de conjunto para construir el de par ordenado, definiéndolo de la siguiente manera $(a, b) = \{a, \{a, b\}\}$. Esta definición cumple con la característica esperada del par ordenado:
 		
@@ -103,7 +103,7 @@
 	
 	En la axiomatización \textbf{material}, los axiomas y sus consecuencias tienen contenido y sentido porque se refieren a una parte de la realidad. Es la que usaban los griegos para deducir su teoría de la geometría del plano y del espacio. Sus axiomas parecían evidentes porque describían un mundo familiar.
 	
-	\medskip
+	\bigskip
 	
 	En la axiomatización \textbf{formal}, desde Hilbert, los axiomas y teoremas no tienen contenido y son solo símbolos y reglas de deducción. Los términos primitivos son piezas de un juego cuyo sentido lo fijan las reglas, y los enunciados son esqueletos lógicos sin verdad o falsedad propia hasta que se interpretan.
 	
@@ -114,19 +114,19 @@
 	Según el artículo, las propiedades son tres:
 	
 	\begin{itemize}
-		\item Consistencia: no se puede deducir a la vez una proposición $p$ y su negación $\not p$. Si se pudiera, cualquier proposición sería demostrable.
+		\item \textbf{Consistencia:} no se puede deducir a la vez una proposición $p$ y su negación $\neg p$. Si se pudiera, cualquier proposición sería demostrable.
 		
-		\item Independencia: ningún axioma se deduce de los demás, como el V postulado respecto de los otros cuatro.
+		\item \textbf{Independencia:} ningún axioma se deduce de los demás, como el V postulado respecto de los otros cuatro.
 		
-		\item Completitud o categoricidad: toda proposición del sistema es decidible a partir de los axiomas. El autor señala que, por Gödel, no es compatible con la consistencia en teorías que incluyen la aritmética.
+		\item \textbf{Completitud o categoricidad:} toda proposición del sistema es decidible a partir de los axiomas. El autor señala que, por Gödel, no es compatible con la consistencia en teorías que incluyen la aritmética.
 	\end{itemize}
 	
-	Ejemplo distinto (axiomas de grupo): un grupo es un conjunto $G$ con una operación $\star$ tal que (1) es cerrada, (2) es asociativa, (3) existe un elemento neutro e, y (4) todo elemento tiene inverso.
+	Un ejemplo distinto sería la Teoría de Grupos: un grupo es un conjunto $G$ con una operación $\star$ tal que (1) es cerrada, (2) es asociativa, (3) existe un elemento neutro e, y (4) todo elemento tiene inverso.
 	
 	\begin{itemize}
 		\item \textbf{Consistente:} tiene modelos, como $(\mathbb{Z}, +)$.
 		
-		\item \textbf{Independiente:} se puede mostrar un conjunto con una operación que cumple tres axiomas pero no el cuarto, por ejemplo $(\mathbb{N}, +)$ sin inversos.
+		\item \textbf{Independiente:} se puede mostrar un conjunto con una operación que cumple tres axiomas pero no el cuarto, por ejemplo $(\mathbb{N}, +)$ cumple todo menos lo de tener inversos.
 		
 		\item \textbf{No completa:} la conmutatividad no se puede demostrar ni refutar. $(\mathbb{Z}, +)$ la cumple y $S_3$ no.
 	\end{itemize}
@@ -159,15 +159,15 @@
 	
 	La aritmetización del análisis fue un esfuerzo colectivo del siglo XIX (Cauchy, Weierstraß, Dedekind, Cantor y otros) para fundamentar el análisis solo en el concepto de número natural, eliminando la intuición geométrica y cinemática. Los números naturales, axiomatizados por Peano, son una buena base en la que construir el fundamento teórico del cálculo. Esto se debe a que sus axiomas son relativamente sencillos y es fáciles aceptarlos como no contradictorios, puesto que están en correspondencia con fenómenos que observamos en la naturaleza. Sin embargo, para aritmetización el análisis también se requirió de la teoría de conjuntos, cuyos acciones no tienen la misma aceptación universal.
 	
-	\medskip
+	\bigskip
 	
 	Con el fin de lograr este propósito, se definieron varios conceptos comunes en el análisis moderno: límite, continuidad, convergencia, derivadas e integrales; muchas de estas usando las desigualdades $\epsilon-\delta$, o similares. Los números reales se construyeron a partir de los racionales (mediante cortaduras de Dedekind, aunque también se usaron sucesiones de Cauchy), puesto que estos ya se habían construido a partir de los naturales.
 	
-	\medskip
+	\bigskip
 	
 	Una pregunta común relacionada al último punto es: «¿Por qué es necesario construir los números reales a partir de los naturales?», «¿Qué se gana con esto?». Para mí, la respuesta está conectada con lo discutido antes sobre el desarrollo de las geometrías no euclidianas. Al pasar de la axiomatización material a la formal, se gana mucho en términos de lo que s puede demostrar, sin embargo también ser pierde confianza de que el sistema axiomático esté libre de contradicciones. Los números naturales, al ser tan simples y evidentes, proveen una buena base para justificar, por ejemplo, el axioma de completitud de los números reales, que era el axioma que le faltaba a los racionales para poder «rellenar» la recta. 
 	
-	\medskip 
+	\bigskip 
 	
 	Al día de hoy, sigue habiendo críticos del concepto moderno de número real. La propiedad de completitud, que asegura que todo conjunto de números reales acotado superiormente tienen un supremo, no nos dice nada sobre cómo obtener dicho supremo, solo asegura su existencia y esto hace que entre en conflicto con filosofías de la matemática que con constructivistas. 
 	
@@ -177,11 +177,11 @@
 	
 	El cálculo de Newton se apoyaba en dos conceptos fundamentales: fluentes y fluxiones. Estos eran concebidos con intuición cinemática del movimiento y del tiempo, y no tenían una definición precisa. En notación moderna, un fluente es una cantidad que varía con el tiempo y por lo tanto es una función que depende del tiempo; mientras que por otros lado el fluxión representa la razón de cambio de un fluente, lo que conocemos hoy en día como la derivada.
 	
-	\medskip
+	\bigskip
 	
 	A la hora de hacer cálculos se utilizaban incrementos “evanescentes” o infinitesimales, lo cuales se trataban como no nulos para dividir y como nulos al descartarlos, lo que generó muchas críticas por parte de filósofos. Newton no era el único que utilizaba estas cantidades infinitesimales, otros como Fermat usaban métodos análogos para encontrar derivadas. Hoy entendemos que estas cantidades infinitesimales realmente representaban un límite. Incluso existe existe otra forma de formalizar esta concepción que no requiere de límites, se llamada el análisis no estándar de Abraham Robinson, quien desarrolló la teoría de infinitesimales: Cantidades cuyo valor absoluto es menor que cualquier número positivo, pero no son cero.
 	
-	\medskip
+	\bigskip
 	
 	Otro aspecto del cálculo de Newton donde había falta de rigor fue en le tratamiento de series infinitas. Para Newton, a diferencia de Leibniz que se enfocaba muchos en encontrar formas cerradas para las integrales, el cálculo integral se hacía por medio de series infinitas y manipulaciones de estas. Newton trataba las series infinitas como si fuesen polinomios infinitos, los cuales podía manipular algebraicamente sin preocupaciones, de la misma manera que con un polinomio finito. Sabemos hoy que el tratamiento de series requiere de mucho cuidado para no llegar a resultados absurdos. Incluso si la serie es convergente y las funciones de la series son continuas, esto no garantiza que se pueda integrar o derivar término a término como lo hacía Newton.
 	
@@ -249,13 +249,87 @@
 		Compare las concepciones sobre el continuo real de Cantor y Bolzano. ¿Qué ventajas y debilidades tenía cada una?
 	\end{question}
 	
-	Estos puntos conviene contrastarlos con tus apuntes. Bolzano aceptó el infinito actual y vio que un conjunto infinito se puede corresponder con una parte propia. Sin embargo, no concluyó que tuvieran el mismo tamaño, porque defendía el principio de que el todo es mayor que la parte. Anticipó la propiedad de completitud, pero no construyó los reales y su obra se difundió poco. Cantor construyó los reales como sucesiones de Cauchy de racionales y creó los cardinales con la correspondencia biunívoca, demostrando que el continuo no es numerable. Su ventaja es la construcción rigurosa y la comparación de infinitos. Sus debilidades son que depende del infinito actual, que Kronecker rechazaba, que la teoría de conjuntos generó paradojas y que la hipótesis del continuo no se pudo resolver.
+	\textbf{Construcción de Cantor.}
+	
+	\bigskip
+	
+	\textit{Observación.} Todo número real $a$ es el límite de una sucesión $(q_n)$ de racionales. Además, dos sucesiones convergentes $(q_n)$ y $(q_n')$ convergen al mismo valor $a$ si, y solo si, $|q_n - q_n'| \xrightarrow[n\to\infty]{} 0$.
+	
+	\bigskip
+	\textit{Los reales.} Declaramos que una sucesión $(q_n)$ de racionales es una \emph{sucesión de Cauchy} si para todo $\varepsilon > 0$ existe $k_0 \in \mathbb{N}$ con $|q_n - q_m| < \varepsilon$, siempre que $n, m > k_0$. Sea $\mathcal{C}$ el conjunto de todas las sucesiones de Cauchy de números racionales y sea $\sim$ la relación de equivalencia en $\mathcal{C}$ dada por $(q_n) \sim (q_n')$ precisamente cuando $|q_n - q_n'| \to 0$. El conjunto de los números reales es entonces $\mathbb{R} = \mathcal{C}/{\sim}$, el conjunto de todas las clases de equivalencia de sucesiones de Cauchy módulo $\sim$.
+	
+	\bigskip
+	\textit{Orden.} Declaramos que dos números reales $a = [(q_n)]$ y $b = [(q_n')]$ satisfacen $a < b$ cuando $a \neq b$ y cuando existe $k_0 \in \mathbb{N}$ con $q_n < q_n'$ para todo $n > k_0$.
+	
+	\bigskip
+	\textit{Aritmética.} La suma y la multiplicación están dadas por $a + b = [(q_n + q_n')]$ y $ab = [(q_n q_n')]$, respectivamente.
+	
+	\bigskip
+	
+	\textbf{Construcción de Bolzano.}
+	
+	\bigskip
+	
+	Hacia comienzos de la década de 1830, Bolzano escribió en Praga un manuscrito, la \emph{Reine Zahlenlehre}, cuya última sección desarrolla lo que él llamó \emph{expresiones numéricas infinitas} y \emph{números medibles}. Su motivación era demostrar la suficiencia del criterio de convergencia que hoy llamamos de Bolzano--Cauchy, lo cual exigía construir o definir los números reales a partir de los racionales. Una expresión numérica infinita es una expresión que contiene infinitas operaciones de suma, resta, multiplicación o división, como $\frac{1}{2} - \frac{1}{4} + \frac{1}{8} - \cdots$. La idea central es que un número se \emph{mide} por aproximación: una expresión $S$ es \emph{medible} si, para todo entero positivo $q$, existe un entero $p$ tal que
+	
+	\[
+	S = \frac{p}{q} + P_1 \qquad \text{y} \qquad S = \frac{p+1}{q} - P_2,
+	\]
+	
+	donde $P_1$ y $P_2$ son expresiones estrictamente positivas (la primera posiblemente nula), es decir, $\frac{p}{q} \leq S < \frac{p+1}{q}$. Se puede visualizar como medir un segmento de longitud $S$ con reglas cuya unidad está dividida en $q$ partes iguales. De este modo, cada número medible queda asociado a una colección infinita de intervalos racionales que lo aproximan, y es esta asociación, más que cualquier sucesión particular, lo que según Russ y Trlifajová constituye el núcleo de su teoría.
+	
+	\bigskip
+	
+	Bolzano definió después la igualdad, el orden y las operaciones, y probó que los números medibles cumplen las propiedades de un cuerpo ordenado arquimediano: transitividad y linealidad del orden, densidad, clausura bajo las operaciones aritméticas, etc. Con ello pudo demostrar por fin la suficiencia del criterio de Bolzano--Cauchy, lo que equivale a decir que el cuerpo de los números medibles es completo y, por tanto, isomorfo al de los reales. En su definición de igualdad, además, se anticipa la idea de relación de equivalencia: números cuya diferencia es infinitamente pequeña pueden comportarse distinto en el proceso de medición, por lo que Bolzano revisó la definición para identificar aquellos cuya diferencia siempre tiene fracción de medición de la forma $0/q$. El manuscrito, sin embargo, nunca alcanzó una versión definitiva y fue publicado solo parcialmente en 1962 y de manera más completa en 1976. Su recepción ha sido controvertida: la definición original no es cerrada bajo la suma para expresiones oscilantes, defecto que Laugwitz propuso reparar reemplazando las ecuaciones por $\frac{p-1}{q} + P_1 = S = \frac{p+1}{q} - P_2$. Los propios autores advierten que cualquier juicio sobre cómo concebía Bolzano estas ideas tiene un elemento de conjetura.
+	
+	\bigskip
+	
+	Compararemos las tres construcciones al final de la siguiente pregunta.
 	
 	\begin{question}{El Continuo Según Dedekind}{pregunta-dieciseis}
 		Explique en detalle en qué consistió la concepción del continuo real según Dedekind.
 	\end{question}
 	
-	Dedekind partió de que la recta es continua y exigió definir con precisión esa continuidad en términos puramente aritméticos. Definió una cortadura como una partición de los racionales en dos clases no vacías A y B, con todo elemento de A menor que todo elemento de B. Si A tiene máximo o B tiene mínimo, la cortadura corresponde a un racional. Si no, define un número irracional. Los reales son el conjunto de todas las cortaduras, con orden y operaciones definidos a partir de ellas. Así quedó probada la completitud: toda cortadura de los reales está producida por un único número real. Dedekind señaló que la continuidad de la recta es un postulado y no se puede demostrar.
+	\textbf{Construcción de Dedekind.}
+	
+	\textit{Observación.} Todo número real $a$ determina una partición de $\mathbb{Q}$ en un par $(A, B)$, donde $A = \{q \in \mathbb{Q} \mid q < a\}$ y $B = \{q \in \mathbb{Q} \mid a \leq q\}$. Obviamente, $A$ es no vacío y cerrado hacia abajo, $B$ es no vacío y cerrado hacia arriba, y $A$ no tiene elemento máximo. Toda partición de $\mathbb{Q}$ que satisface estas propiedades se llama una \emph{cortadura de Dedekind}, y esta construcción es una biyección entre los números reales y el conjunto de todas las cortaduras.
+	
+	\bigskip
+	\textit{Los reales.} El conjunto $\mathbb{R}$ de los números reales se define como el conjunto de todas las cortaduras de Dedekind.
+	
+	\bigskip
+	\textit{Orden.} Dados los números reales $a_1 = (A_1, B_1)$ y $a_2 = (A_2, B_2)$, la relación $a_1 \leq a_2$ se cumple precisamente cuando $A_1 \subseteq A_2$.
+	
+	\bigskip
+	\textit{Aritmética.} Claramente, en toda cortadura de Dedekind $(A, B)$, cualquiera de $A$ o $B$ determina al otro, y si $A \subsetneq \mathbb{Q}$ satisface las propiedades de la «mitad» izquierda de una cortadura de Dedekind, entonces $(A, \mathbb{Q} \setminus A)$ es una cortadura de Dedekind. Basta entonces concentrarse en $A$. La suma de números reales dados por cortaduras de Dedekind representadas por los conjuntos $A_1$ y $A_2$ se define por
+	\[
+	A_1 + A_2 = \{a_1 + a_2 \mid a_1 \in A_1,\, a_2 \in A_2\}.
+	\]
+	Si $A_1$ y $A_2$ representan reales no negativos, entonces su producto está dado por
+	\[
+	A_1 A_2 = \{q \in \mathbb{Q} \mid q \leq 0\} \cup \{a_1 a_2 \mid a_1 \in A_1,\, a_2 \in A_2,\, a_1 \geq 0,\, a_2 \geq 0\}.
+	\]
+	La multiplicación se extiende luego por casos de signo, de manera que se cumplan las leyes de los signos a las que estamos acostumbrados.
+	
+	\bigskip
+	
+	\textbf{Comparación entre las tres construcciones.}
+	
+	\bigskip
+	
+	Las tres construcciones comparten la estrategia de definir los reales a partir de los racionales, pero lo hacen con herramientas distintas, y de ahí provienen sus ventajas y desventajas. La construcción de Dedekind identifica cada real con una cortadura de $\mathbb{Q}$, un par de conjuntos $(A, B)$ que lo divide. Su principal virtud es la economía conceptual: no necesita sucesiones, límites ni relaciones de equivalencia, pues cada cortadura es un objeto canónico y la correspondencia con los reales es una biyección. El orden se define simplemente por inclusión, y la propiedad de completitud se obtiene de manera muy directa. Además, la idea se generaliza a la completación de Dedekind--MacNeille de un conjunto ordenado. Su desventaja principal es la aritmética: la suma es sencilla, pero el producto exige distinguir casos de signo y una definición algo incómoda, y la construcción depende por completo del orden, por lo que no se extiende de manera natural a espacios sin una estructura de orden.
+	
+	\bigskip
+	
+	La construcción de Cantor, mediante sucesiones de Cauchy de racionales módulo la equivalencia $|q_n - q_n'| \to 0$, tiene una aritmética muy simple, ya que la suma y el producto se definen término a término. Su idea de fondo es además muy flexible y es el modelo de la completación de espacios métricos, que es una de las razones de su peso en el análisis. A cambio, sus representantes no son únicos, así que hay que trabajar con clases de equivalencia, y el orden y la completitud requieren más trabajo que en Dedekind. También requiere manejar la noción de convergencia usando solo $\varepsilon$ racionales, lo que exige cierto cuidado para no suponer ya los reales.
+	
+	\bigskip
+	
+	La construcción de Bolzano comparte con la de Cantor el uso de aproximaciones y con la de Dedekind el hecho de ser una construcción de tipo ``por intervalos racionales'', y se parece a la de los intervalos encajados de Bachmann. Su ventaja es la intuición: la imagen de medir con reglas de $q$ partes es muy concreta, y es notable que surgiera varias décadas antes, motivada directamente por la demostración del criterio de Bolzano--Cauchy. Sus desventajas son, en cambio, serias como construcción: depende de la noción informal de expresión numérica infinita, la definición original requiere reparaciones para que la suma funcione, sus intervalos no están encajados (solo dirigidos en un sentido dual), el manuscrito quedó inconcluso y la prueba central es larga y difícil de seguir. Y, quizás lo más importante históricamente, permaneció prácticamente desconocida hasta el siglo XX, por lo que no pudo influir en el desarrollo posterior del análisis.
+	
+	\bigskip
+	
+	En resumen, Dedekind ofrece la mayor limpieza conceptual y objetos canónicos, a costa de una aritmética más incómoda; Cantor ofrece la aritmética más sencilla y la mayor capacidad de generalización, a costa de trabajar con clases de equivalencia; y Bolzano ofrece una intuición temprana y profunda del problema, a costa de rigor y de una forma inacabada que impidió su aceptación. En ese sentido, las dos primeras son las que se impusieron en los textos porque pueden presentarse de manera completa y rigurosa, mientras que la de Bolzano es valiosa sobre todo como antecedente histórico y como ejemplo de cuán temprano se vio la necesidad de fundamentar los reales.
 	
 	\begin{question}{Consecuencias de las Críticas}{pregunta-diecisiete}
 		¿Qué consecuencias tuvieron las críticas de las matemáticas realizadas en el siglo XIX?
