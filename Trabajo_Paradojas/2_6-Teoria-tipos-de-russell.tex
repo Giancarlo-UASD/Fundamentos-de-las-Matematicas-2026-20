@@ -1,1 +1,139 @@
-Para evitar esta paradoja, Whitehead y Russell introdujeron un sistema complejo conocido actualmente como teoría ramificada de tipos.
+\subsubsection{Paradojas y las teorías de tipos de Russell}
+
+La teoría de tipos fue introducida por Russell para lidiar con ciertas contradicciones que encontró en su exposición de la teoría de conjuntos, y se presentó en el «Apéndice B: La doctrina de los tipos» de Russell (1903). Esta contradicción se obtuvo al analizar un teorema de Cantor según el cual ninguna aplicación
+\[
+F : X \to \mathrm{Pow}(X)
+\]
+(donde $\mathrm{Pow}(X)$ es la clase de subclases de una clase $X$) puede ser sobreyectiva; es decir, $F$ no puede ser tal que todo miembro $b$ de $\mathrm{Pow}(X)$ sea igual a $F(a)$ para algún elemento $a$ de $X$. Esto puede expresarse «intuitivamente» como el hecho de que hay más subconjuntos de $X$ que elementos de $X$. La demostración de es bastante sencilla. Consideremos el siguiente subconjunto de $X$:
+
+\[
+A = \{x \in X \mid x \notin F(x)\}.
+\]
+
+Este subconjunto no puede estar en el rango de $F$. En efecto, si $A = F(a)$ para algún $a$, entonces
+\begin{align*}
+	a \in F(a) &\iff a \in A \\
+	&\iff a \notin F(a),
+\end{align*}
+lo cual es una contradicción.
+
+\bigskip
+
+La demostración no usa la ley del tercero excluido y es, por tanto, válida intuicionistamente. Además, el método utilizado, llamado \emph{diagonalización}, ya estaba presente en el trabajo de du Bois-Reymond para construir funciones reales que crecen más rápido que cualquier función de una sucesión dada de funciones.
+
+\bigskip
+
+Russell analizó qué sucede si se aplica este teorema al caso en que $X$ es la clase de todas las clases, admitiendo que existe tal clase. Fue llevado entonces a considerar la clase especial de las clases que no pertenecen a sí mismas,
+
+\[
+R = \{w \mid w \notin w\}.
+\]
+
+Se tiene entonces
+
+\[
+R \in R \iff R \notin R.
+\]
+
+Parece, en efecto, que Cantor ya estaba al tanto de que la clase de todos los conjuntos no puede considerarse a su vez un conjunto.
+
+\bigskip
+
+Russell comunicó este problema a Frege, pero Frege escribió en su respuesta a Russell que la expresión «un predicado se predica de sí mismo» no es exacta. Frege distinguía entre predicados (conceptos) y objetos: un predicado (de primer orden) se aplica a un objeto, pero no puede tener un predicado como argumento. La formulación exacta de la paradoja en el sistema de Frege utiliza la noción de \emph{extensión} de un predicado $P$, que designamos $\varepsilon P$. La extensión de un predicado es, a su vez, un objeto. El axioma V, fundamental en el sistema, es
+
+\[
+\varepsilon P = \varepsilon Q \;\equiv\; \forall x\,[P(x) \equiv Q(x)] \tag{Axioma V}
+\]
+
+y afirma que la extensión de $P$ es idéntica a la extensión de $Q$ si y solo si $P$ y $Q$ son materialmente equivalentes. Podemos entonces traducir la paradoja de Russell al sistema de Frege definiendo el predicado
+
+\[
+R(x) \iff \exists P\,[x = \varepsilon P \wedge \neg P(x)].
+\]
+
+Usando el axioma V de manera crucial, se verifica que
+
+\[
+R(\varepsilon R) \equiv \neg R(\varepsilon R),
+\]
+
+y se tiene también una contradicción. Nótese sin embargo, que para definir el predicado $R$ hemos usado una cuantificación existencial \emph{impredicativa} sobre predicados.
+
+\bigskip
+
+De este recuento se desprende que una idea de tipos ya estaba presente en la obra de Frege: allí encontramos una distinción entre objetos, predicados (o conceptos), predicados de predicados, etc. Esta jerarquía es llamada por Russell (1959) la «jerarquía extensional», y el propio Russell reconoció su necesidad como consecuencia de su paradoja.
+
+\subsubsection{La jerarquía ramificada y los principios impredicativos}
+
+Russell introdujo otra jerarquía, que no estaba motivada por ninguna paradoja formal expresada en un sistema formal, sino más bien por el temor a la «circularidad» y por paradojas informales similares a la paradoja del mentiroso. Si un hombre dice «estoy mintiendo», tenemos una situación que recuerda la paradoja de Russell: una proposición equivalente a su propia negación. Otra situación paradójica informal se obtiene al definir un entero como «el menor entero no definible en menos de 100 palabras». Para evitar tales paradojas informales, Russell pensó que era necesario introducir otro tipo de jerarquía, la llamada «jerarquía ramificada».
+
+\bigskip
+
+Para motivarla, un ejemplo del propio Russell: si decimos
+
+\begin{quote}
+	Napoleón era corso
+\end{quote}
+
+no nos referimos a ninguna totalidad de propiedades, y la propiedad «ser corso» es \emph{predicativa}; si decimos 
+
+\begin{quote}
+	Napoleón tenía todas las cualidades de un gran general
+\end{quote}
+
+nos referimos a una totalidad de cualidades, y la propiedad «todas las cualidades de un gran general» es \emph{impredicativa}. 
+
+\bigskip
+
+Otro ejemplo de Russell muestra cómo las propiedades impredicativas pueden llevar a problemas reminiscentes de la paradoja del mentiroso. Supongamos que definimos: 
+
+\begin{quote}
+	Un inglés típico es aquel que posee todas las propiedades que poseen la mayoría de los ingleses. 
+\end{quote}
+
+Es claro que la mayoría de los ingleses no posee todas esas propiedades, de modo que un inglés típico, según esta definición, debería ser atípico. El problema, según Russell, es que la palabra «típico» ha sido definida por referencia a todas las propiedades y tratada como si fuese ella misma una propiedad.
+
+\bigskip
+
+Russell introdujo la jerarquía ramificada para lidiar con la aparente circularidad de tales definiciones impredicativas. Se debe distinguir entre las propiedades de primer orden, como ser corso, que no se refieren a la totalidad de las propiedades, y considerar que las propiedades de segundo orden se refieren solo a la totalidad de las propiedades de primer orden. Se pueden introducir entonces propiedades de tercer orden, que pueden referirse a la totalidad de las propiedades de segundo orden, y así sucesivamente. Esto elimina claramente todas las circularidades conectadas con las definiciones impredicativas.
+
+\bigskip
+
+Por la misma época, Poincaré llevó a cabo un análisis similar, enfatizando la importancia de las clasificaciones «predicativas» y de no definir elementos de una clase usando una cuantificación sobre esa misma clase. Su ejemplo es el siguiente. Supongamos una colección con elementos $0, 1$ y una operación $+$ que satisface 
+
+\begin{gather*}
+	x+0=x \\
+	x+(y+1)=(x+y)+1
+\end{gather*}
+
+Una propiedad es \emph{inductiva} si vale para $0$ y, cuando vale para $x$, vale para $x+1$. Una definición impredicativa, y potencialmente «peligrosa», sería definir un elemento como \emph{número} si satisface todas las propiedades inductivas. Es fácil mostrar entonces que «ser número» es ella misma una propiedad inductiva, y que $x+y$ es un número si $x, y$ lo son; pero todo el argumento es circular, ya que «ser número» no es predicativa y debe tratarse con sospecha.
+
+\bigskip
+
+En su lugar, se debe introducir una jerarquía ramificada: los números de orden 1 son los elementos que satisfacen todas las propiedades inductivas de primer orden (las que no se refieren a una totalidad de propiedades); los de orden 2 satisfacen las propiedades inductivas de segundo orden, que pueden referirse a la colección de las de primer orden, y así sucesivamente. Un número de orden $n+1$ es \emph{a fortiori} de orden $n$, pero ya no es posible demostrar sin más que $x+y$ es de orden $n$ cuando $x, y$ lo son. Extrañamente, sí se puede mostrar que $x+y$ es un número de orden $n$ si $x$ y $y$ son números de orden $n+1$. Este ejemplo ilustra las complejidades que introduce la jerarquía ramificada.
+
+\bigskip
+
+Estas complejidades se amplifican si, como Russell y Frege, se definen incluso los números naturales como clases de clases (el número 2 como la clase de todas las clases de individuos con exactamente dos elementos), pues se obtienen otra vez números naturales de distintos órdenes.
+
+\bigskip
+
+Otro ejemplo matemático de una definición impredicativa, que se da a menudo, es la definición de cota superior mínima de una clase acotada de números reales. Si identificamos un real con el conjunto de los racionales que son menores que este real, vemos que esta cota superior mínima puede definirse como la unión de todos los elementos de esta clase. Identifiquemos los subconjuntos de los racionales con predicados. Por ejemplo, para números racionales $q$, $P(q)$ vale si y solo si $q$ es miembro del subconjunto identificado con $P$. Ahora definimos el predicado $L_C$ (un subconjunto de los racionales) como la cota superior mínima de la clase $C$ de la siguiente manera:
+
+\[
+\forall q\,[L_C(q) \leftrightarrow \exists P\,[C(P) \wedge P(q)]]
+\]
+
+lo cual es impredicativo: hemos definido un predicado $L$ mediante una cuantificación existencial sobre todos los predicados. En la jerarquía ramificada, si $C$ es una clase de clases de racionales de primer orden, entonces $L$ será una clase de racionales de segundo orden. Se obtienen entonces no una sola noción de número real, sino números reales de distintos órdenes $1, 2, \dots$ La cota superior mínima de una colección de reales de orden 1 será entonces, en general, de orden al menos 2.
+
+\bigskip
+
+¿Cómo lidiar con las complicaciones que introduce la jerarquía ramificada? Russell mostró, en la introducción a la segunda edición de \emph{Principia Mathematica}, que en algunos casos pueden evitarse, pero en otros no: por ejemplo, la demostración del teorema de Cantor sobre la imposibilidad de funciones inyectivas de la colección de todos los predicados en la de todos los objetos (la versión de la paradoja de Russell en el sistema de Frege) no parece poder hacerse en una jerarquía ramificada, lo cual fue confirmado posteriormente.
+
+\bigskip
+
+Debido a estos problemas, Russell y Whitehead introdujeron en la primera edición de \emph{Principia Mathematica} el siguiente \textbf{axioma de reducibilidad}: la jerarquía de predicados de primer orden, segundo orden, etc., colapsa en el nivel 1. Esto significa que, para todo predicado de cualquier orden, hay un predicado del nivel de primer orden que es equivalente a él. La motivación de este axioma fue puramente pragmática: sin él, todas las nociones matemáticas básicas, como los números reales o naturales, quedan estratificadas en distintos órdenes. Además, a pesar de la aparente circularidad de las definiciones impredicativas, el axioma de reducibilidad no parece llevar a inconsistencias.
+
+\bigskip
+
+Como notaron primero Chwistek y luego Ramsey, en presencia del axioma de reducibilidad no tiene en realidad ningún sentido introducir la jerarquía ramificada. Es mucho más simple aceptar las definiciones impredicativas desde el comienzo: la simple jerarquía «extensional» de individuos, clases, clases de clases, \dots\ es entonces suficiente. Se obtienen así los sistemas más simples formalizados por Gödel (1931) o Church (1940). El axioma de reducibilidad llama la atención sobre el estatus problemático de las definiciones impredicativas. Citando a Weyl (1946), el axioma de reducibilidad «es un axioma audaz, casi fantástico; hay poca justificación para él en el mundo real en que vivimos, y ninguna en la evidencia sobre la cual nuestra mente basa sus construcciones». Hasta ahora no se han encontrado contradicciones usando el axioma de reducibilidad.
